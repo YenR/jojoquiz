@@ -1,0 +1,171 @@
+[
+  {
+    "id": "p1-d1-01",
+    "parts": [1],
+    "difficulty": 1,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What is the name of Jonathan Joestar's loyal Great Dane?",
+    "options": [
+      { "id": "a", "text": "Iggy" },
+      { "id": "b", "text": "Danny" },
+      { "id": "c", "text": "Arnold" },
+      { "id": "d", "text": "Police" }
+    ],
+    "correct": ["b"],
+    "explanation": "Danny was Jonathan's beloved dog in Part 1—and the first victim of Dio's cruelty."
+  },
+  {
+    "id": "p2-d1-01",
+    "parts": [2],
+    "difficulty": 1,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Which JoJo is famous for predicting his opponents' dialogue with \"Your next line is...\"?",
+    "options": [
+      { "id": "a", "text": "Jonathan Joestar" },
+      { "id": "b", "text": "Joseph Joestar" },
+      { "id": "c", "text": "Josuke Higashikata" },
+      { "id": "d", "text": "Giorno Giovanna" }
+    ],
+    "correct": ["b"],
+    "explanation": "Young Joseph's trademark mind-game in Battle Tendency—even the Pillar Men fell for it."
+  },
+  {
+    "id": "p3-d2-01",
+    "parts": [3],
+    "difficulty": 2,
+    "type": "single",
+    "category": "fashion",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "In Stardust Crusaders, what golden pin is attached to the front of Jotaro Kujo's cap?",
+    "options": [
+      { "id": "a", "text": "A golden ladybug" },
+      { "id": "b", "text": "A golden open hand" },
+      { "id": "c", "text": "A golden horseshoe" },
+      { "id": "d", "text": "A golden anchor" }
+    ],
+    "correct": ["b"],
+    "explanation": "Jotaro's iconic Part 3 cap features a gold palm pin alongside a small rectangular gold plate—and famously merges seamlessly into his hair."
+  },
+  {
+    "id": "p4-d3-01",
+    "parts": [4],
+    "difficulty": 3,
+    "type": "single",
+    "category": "fashion",
+    "mangaOnly": true,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Which luxury Italian fashion house collaborated with Hirohiko Araki for an official Rohan Kishibe manga one-shot?",
+    "options": [
+      { "id": "a", "text": "Prada" },
+      { "id": "b", "text": "Versace" },
+      { "id": "c", "text": "Gucci" },
+      { "id": "d", "text": "Balenciaga" }
+    ],
+    "correct": ["c"],
+    "explanation": "Araki created 'Rohan Goes to Gucci' in 2011 for Gucci's 90th anniversary, featuring characters dressed in real Gucci collections."
+  },
+  {
+    "id": "p5-d2-01",
+    "parts": [5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "fashion",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What insect motif appears as three brooches across Giorno Giovanna's jacket?",
+    "options": [
+      { "id": "a", "text": "Butterflies" },
+      { "id": "b", "text": "Ladybugs" },
+      { "id": "c", "text": "Scarabs" },
+      { "id": "d", "text": "Dragonflies" }
+    ],
+    "correct": ["b"],
+    "explanation": "Giorno's three ladybug brooches symbolize life and renewal—fitting his Gold Experience ability (and he even turns one into a spare hand!)."
+  },
+  {
+    "id": "p6-d3-01",
+    "parts": [6],
+    "difficulty": 3,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": true,
+    "image": null,
+    "question": "Which Part introduces the recurring philosophical question: \"Do you believe in 'gravity'?\"?",
+    "options": [
+      { "id": "a", "text": "Part 3 · Stardust Crusaders" },
+      { "id": "b", "text": "Part 4 · Diamond is Unbreakable" },
+      { "id": "c", "text": "Part 5 · Golden Wind" },
+      { "id": "d", "text": "Part 6 · Stone Ocean" }
+    ],
+    "correct": ["d"],
+    "explanation": "First asked by DIO to Enrico Pucci in Part 6 flashbacks, 'gravity' becomes Stone Ocean's central metaphor for fate pulling people together."
+  },
+  {
+    "id": "p234-d2-01",
+    "parts": [2, 3, 4],
+    "difficulty": 2,
+    "type": "true_false",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "True or False: Joseph Joestar appears in the anime across three consecutive Parts (Parts 2, 3, and 4).",
+    "options": [
+      { "id": "t", "text": "True" },
+      { "id": "f", "text": "False" }
+    ],
+    "correct": ["t"],
+    "explanation": "True! He stars in Battle Tendency, travels to Egypt in Stardust Crusaders, and visits Morioh as an elderly man in Diamond is Unbreakable."
+  },
+  {
+    "id": "music-queen-01",
+    "parts": [4, 5, 6],
+    "difficulty": 3,
+    "type": "multi_select",
+    "category": "music",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Select ALL Stands below that are named after a song by the rock band Queen:",
+    "options": [
+      { "id": "a", "text": "Killer Queen", "image": "images/killer-queen.jpg" },
+      { "id": "b", "text": "Metallica", "image": "images/metallica.jpg" },
+      { "id": "c", "text": "Bohemian Rhapsody", "image": "images/bohemian-rhapsody.jpg" },
+      { "id": "d", "text": "Made in Heaven", "image": "images/made-in-heaven.jpg" }
+    ],
+    "correct": ["a", "c", "d"],
+    "explanation": "Killer Queen (Part 4), Bohemian Rhapsody (Part 6), and Made in Heaven (Part 6) are all Queen songs. Metallica (Part 5) is named after the metal band Metallica."
+  },
+  {
+    "id": "p7-d1-01",
+    "parts": [7],
+    "difficulty": 1,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": true,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What is the name of the cross-country horse race across 1890 America in Part 7?",
+    "options": [
+      { "id": "a", "text": "Golden Wind Derby" },
+      { "id": "b", "text": "Steel Ball Run" },
+      { "id": "c", "text": "Stardust Sprint" },
+      { "id": "d", "text": "Phantom Trail" }
+    ],
+    "correct": ["b"],
+    "explanation": "The Steel Ball Run is a 6,000 km race from San Diego to New York City for a $50 million grand prize."
+  }
+]

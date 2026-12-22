@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bizarre Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- START SCREEN -->
+    <main id="screen-start" class="card screen active">
+      <div class="accent-bar"></div>
+      <header class="hero">
+        <span class="eyebrow">Interactive Trivia</span>
+        <h1>Bizarre Quiz</h1>
+        <p class="subtitle">Pick which Parts to include. 20 balanced questions per run, untimed, with two 50/50 lifelines.</p>
+      </header>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Included Parts</h2>
+          <div class="quick-actions">
+            <button type="button" id="btn-anime-only" class="text-btn">Anime (1–6)</button>
+            <button type="button" id="btn-all-parts" class="text-btn">All (1–8)</button>
+          </div>
+        </div>
+        <div id="part-toggles" class="part-grid"></div>
+      </section>
+
+      <section class="panel toggle-row">
+        <div>
+          <div class="toggle-title">Include Manga-Only Trivia</div>
+          <div class="toggle-desc">Adds bonus facts &amp; spin-offs not covered in the anime.</div>
+        </div>
+        <label class="switch">
+          <input type="checkbox" id="toggle-manga" />
+          <span class="slider"></span>
+        </label>
+      </section>
+
+      <div id="pool-status" class="pool-status">Loading questions...</div>
+
+      <div class="start-actions">
+        <button type="button" id="btn-start" class="btn-primary" disabled>Start Quiz</button>
+        <button type="button" id="btn-history" class="btn-secondary hidden">Run History</button>
+      </div>
+    </main>
+
+    <!-- QUIZ SCREEN -->
+    <main id="screen-quiz" class="card screen">
+      <div id="quiz-accent-bar" class="accent-bar"></div>
+
+      <div class="quiz-topbar">
+        <button type="button" id="btn-quit" class="icon-btn" aria-label="Back to menu">✕</button>
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span id="q-counter">1 / 20</span>
+            <span id="q-difficulty" class="diff-dots" title="Difficulty"></span>
+          </div>
+          <div class="progress-track">
+            <div id="progress-fill" class="progress-fill"></div>
+          </div>
+        </div>
+        <button type="button" id="btn-joker" class="joker-btn" title="Remove 2 wrong answers">
+          50/50 <span id="joker-count">2</span>
+        </button>
+      </div>
+
+      <div class="q-badges">
+        <span id="q-part-badge" class="badge">Part 1</span>
+        <span id="q-manga-badge" class="badge badge-manga hidden">Manga</span>
+      </div>
+
+      <div id="q-image-wrap" class="q-image-wrap hidden">
+        <img id="q-image" alt="Question visual" />
+      </div>
+
+      <h2 id="q-text" class="q-text"></h2>
+      <p id="q-hint" class="q-hint hidden"></p>
+
+      <div id="options-container" class="options-list"></div>
+
+      <button type="button" id="btn-submit-multi" class="btn-primary hidden">Check Answer</button>
+
+      <div id="feedback-box" class="feedback-box hidden">
+        <div id="feedback-title" class="feedback-title"></div>
+        <p id="feedback-explanation" class="feedback-explanation hidden"></p>
+        <button type="button" id="btn-next" class="btn-primary">Next Question →</button>
+      </div>
+    </main>
+
+    <!-- RESULTS SCREEN -->
+    <main id="screen-results" class="card screen">
+      <div class="accent-bar"></div>
+
+      <div class="results-header">
+        <span class="eyebrow">Run Complete</span>
+        <div class="rank-row">
+          <div id="res-rank-badge" class="rank-badge">A</div>
+          <div>
+            <h2 id="res-rank-title" class="rank-title">Stand Master</h2>
+            <p id="res-score-line" class="subtitle">16 / 20 Correct (80%)</p>
+          </div>
+        </div>
+      </div>
+
+      <section class="panel stand-panel">
+        <h3 class="section-label">Stand Parameters</h3>
+        <div id="radar-container" class="radar-container"></div>
+        <div id="stat-legend" class="stat-legend"></div>
+      </section>
+
+      <section class="panel">
+        <h3 class="section-label">Accuracy by Part</h3>
+        <div id="part-breakdown" class="breakdown-list"></div>
+      </section>
+
+      <details class="review-details">
+        <summary>Review Answers</summary>
+        <div id="review-list" class="review-list"></div>
+      </details>
+
+      <div class="results-actions">
+        <button type="button" id="btn-play-again" class="tbc-btn">
+          <span class="tbc-arrow">◄</span>
+          <span class="tbc-text">To Be Continued... (Play Again)</span>
+        </button>
+        <button type="button" id="btn-home" class="btn-secondary">Change Settings</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- HISTORY MODAL -->
+  <div id="history-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card card">
+      <div class="panel-header">
+        <h2>Past Runs</h2>
+        <button type="button" id="btn-close-history" class="icon-btn" aria-label="Close">✕</button>
+      </div>
+      <div id="history-list" class="history-list"></div>
+      <button type="button" id="btn-clear-history" class="text-btn danger-text">Clear Saved History</button>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
