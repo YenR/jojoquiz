@@ -556,3 +556,11 @@ h2 { font-size: 1.1rem; font-weight: 700; }
   font-size: 0.86rem;
 }
 .history-meta { color: var(--muted); font-size: 0.76rem; }
+
+.feedback-img-wrap {
+  margin: 10px 0;
+  max-height: 210px;
+}
+.feedback-img-wrap img {
+  max-height: 210px;
+}

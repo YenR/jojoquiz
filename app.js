@@ -14,6 +14,18 @@ const STARTING_JOKERS = 2;
 const STORAGE_SEEN = "jojo_quiz_seen_v1";
 const STORAGE_HISTORY = "jojo_quiz_history_v1";
 
+const QUESTION_FILES = [
+  "./questions/part1.json",
+  "./questions/part2.json",
+  "./questions/part3.json",
+  "./questions/part4.json",
+  "./questions/part5.json",
+  "./questions/part6.json",
+  "./questions/part7.json",
+  "./questions/part8.json",
+  "./questions/cross-part.json"
+];
+
 const state = {
   allQuestions: [],
   selectedParts: new Set(PARTS.filter(p => p.defaultOn).map(p => p.num)),
@@ -50,6 +62,20 @@ async function init() {
   bindEvents();
   updateHistoryButton();
 
+	try {
+    const results = await Promise.all(
+      QUESTION_FILES.map(async (url) => {
+        const res = await fetch(url);
+        return res.ok ? res.json() : [];
+      })
+    );
+    state.allQuestions = results.flat();
+    updatePoolStatus();
+  } catch (err) {
+    $("pool-status").textContent = "Could not load question files.";
+    console.error(err);
+  }
+/*
   try {
     const res = await fetch("./questions.json");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -59,7 +85,7 @@ async function init() {
     $("pool-status").textContent =
       "Could not load questions.json. (Note: opening index.html directly via file:// blocks fetch — host on GitHub Pages or use a local dev server.)";
     console.error(err);
-  }
+  }*/
 }
 
 function renderPartToggles() {
@@ -376,6 +402,17 @@ function submitAnswer(q, pickedIds) {
   const fbTitle = $("feedback-title");
   fbTitle.textContent = isCorrect ? "Correct!" : "Not quite!";
   fbTitle.className = `feedback-title ${isCorrect ? "is-correct" : "is-wrong"}`;
+
+	const fbImgWrap = $("feedback-image-wrap");
+  const fbImg = $("feedback-image");
+  if (q.explanationImage) {
+    fbImg.src = q.explanationImage;
+    fbImg.onerror = () => fbImgWrap.classList.add("hidden");
+    fbImgWrap.classList.remove("hidden");
+  } else {
+    fbImgWrap.classList.add("hidden");
+    fbImg.removeAttribute("src");
+  }
 
   const fbExp = $("feedback-explanation");
   if (q.explanation) {
