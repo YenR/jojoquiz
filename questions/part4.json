@@ -337,5 +337,85 @@
     ],
     "correct": ["c"],
     "explanation": "Araki created Rohan Goes to Gucci in 2011 for Gucci's 90th anniversary, dressing Rohan and other characters in real Gucci collections."
+  },
+  {
+    "id": "p4-17",
+    "parts": [4],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-ryohei.jpg",
+    "imageSource": "jojo:Ryohei Higashikata",
+    "question": "What is the first name of Josuke's police-officer grandfather, who is killed by Angelo at the start of Diamond is Unbreakable?",
+    "options": [
+      { "id": "a", "text": "Ryohei" },
+      { "id": "b", "text": "Kenji" },
+      { "id": "c", "text": "Tomohiro" },
+      { "id": "d", "text": "Takeshi" }
+    ],
+    "correct": ["a"],
+    "explanation": "Ryohei Higashikata served as a beloved Morioh police officer for 35 years before Angelo tricked him into drinking Aqua Necklace."
+  },
+  {
+    "id": "p4-18",
+    "parts": [4],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-toyohiro.jpg",
+    "imageSource": "jojo:Toyohiro Kanedaichi",
+    "question": "What is the name of the self-sufficient loner who lives permanently inside the abandoned electrical tower Stand Super Fly?",
+    "options": [
+      { "id": "a", "text": "Toyohiro Kanedaichi" },
+      { "id": "b", "text": "Terunosuke Miyamoto" },
+      { "id": "c", "text": "Yuya Fungami" },
+      { "id": "d", "text": "Toshikazu Hazamada" }
+    ],
+    "correct": ["a"],
+    "explanation": "Toyohiro built an entire cozy lifestyle high up on the transmission tower, growing vegetables and collecting rainwater because leaving turns him into metal."
+  },
+  {
+    "id": "p4-19",
+    "parts": [4],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-ken-oyanagi.jpg",
+    "imageSource": "jojo:Ken Oyanagi",
+    "question": "What is the name of the young boy who challenges Rohan Kishibe to a high-stakes Rock-Paper-Scissors match using Boy II Man?",
+    "options": [
+      { "id": "a", "text": "Ken Oyanagi" },
+      { "id": "b", "text": "Hayato Kawajiri" },
+      { "id": "c", "text": "Koichi Hirose" },
+      { "id": "d", "text": "Masazo Kinoto" }
+    ],
+    "correct": ["a"],
+    "explanation": "Ken Oyanagi stalks Rohan across Morioh trying to win three out of five rounds and steal Heaven's Door."
+  },
+  {
+    "id": "p4-20",
+    "parts": [4],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-masazo-kinoto.jpg",
+    "imageSource": "jojo:Masazo Kinoto",
+    "question": "What is the name of the nervous architect who visits Rohan Kishibe's house to inspect fire damage and accidentally passes the Stand Cheap Trick onto him?",
+    "options": [
+      { "id": "a", "text": "Masazo Kinoto" },
+      { "id": "b", "text": "Tamami Kobayashi" },
+      { "id": "c", "text": "Toyohiro Kanedaichi" },
+      { "id": "d", "text": "Ken Oyanagi" }
+    ],
+    "correct": ["a"],
+    "explanation": "Masazo Kinoto is terrified of anyone seeing his back, and dies the moment Rohan tricks him into exposing it."
   }
 ]

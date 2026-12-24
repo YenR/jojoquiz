@@ -315,5 +315,85 @@
     ],
     "correct": ["a", "b", "c"],
     "explanation": "Aerosmith, Metallica, and King Crimson are all famous rock bands. Sticky Fingers is the name of a 1971 album by The Rolling Stones (whose original cover even had a real working zipper on it)."
+  },
+  {
+    "id": "p5-17",
+    "parts": [5],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-donatella.jpg",
+    "imageSource": "jojo:Donatella Una",
+    "question": "What is the name of Trish Una's late mother, whom the Boss secretly met years earlier in Sardinia?",
+    "options": [
+      { "id": "a", "text": "Donatella Una" },
+      { "id": "b", "text": "Gabriella Una" },
+      { "id": "c", "text": "Lucia Una" },
+      { "id": "d", "text": "Francesca Una" }
+    ],
+    "correct": ["a"],
+    "explanation": "Donatella Una met the Boss under his alias Solido Naso in Sardinia and raised Trish on her own before passing away."
+  },
+  {
+    "id": "p5-18",
+    "parts": [5],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-sorbet-gelato.jpg",
+    "imageSource": "jojo:Sorbet and Gelato",
+    "question": "What were the names of the two La Squadra members whose gruesome deaths at the Boss's hands sparked Risotto Nero's rebellion?",
+    "options": [
+      { "id": "a", "text": "Sorbet and Gelato" },
+      { "id": "b", "text": "Tiramisu and Cannoli" },
+      { "id": "c", "text": "Espresso and Mocha" },
+      { "id": "d", "text": "Ravioli and Gnocchi" }
+    ],
+    "correct": ["a"],
+    "explanation": "After Sorbet and Gelato tried to investigate the Boss's identity, Gelato suffocated himself in terror and Sorbet's body was mailed to the squad in 36 framed slices."
+  },
+  {
+    "id": "p5-19",
+    "parts": [5],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-pericolo.jpg",
+    "imageSource": "jojo:Pericolo",
+    "question": "What is the name of the elderly Passione executive who accepts Polpo's hidden treasure on Capri, promotes Bucciarati to Capo, and then takes his own life to protect the Boss's secrets?",
+    "options": [
+      { "id": "a", "text": "Pericolo" },
+      { "id": "b", "text": "Carne" },
+      { "id": "c", "text": "Scolippi" },
+      { "id": "d", "text": "Zucchero" }
+    ],
+    "correct": ["a"],
+    "explanation": "Pericolo (\"danger\" in Italian) also leaves behind the crucial photo of the Boss's hometown in Sardinia before dying."
+  },
+  {
+    "id": "p5-20",
+    "parts": [5],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-polpo.jpg",
+    "imageSource": "jojo:Polpo",
+    "question": "In what bizarre hiding spot on the island of Capri did Polpo stash his 10-billion-lire fortune?",
+    "options": [
+      { "id": "a", "text": "Inside a public urinal" },
+      { "id": "b", "text": "Inside a hollow statue in the harbor" },
+      { "id": "c", "text": "Under a loose cobblestone in a church" },
+      { "id": "d", "text": "Inside an abandoned fishing boat" }
+    ],
+    "correct": ["a"],
+    "explanation": "Bruno uses Sticky Fingers to unzip the side of a public urinal at the harbor, pulling out bags of gold bars and jewels."
   }
 ]

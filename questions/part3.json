@@ -316,5 +316,85 @@
     ],
     "correct": ["a", "b", "c"],
     "explanation": "Polnareff (Michel Polnareff), Vanilla Ice (Vanilla Ice), and Avdol (Paula Abdul) are all musical nods. Kakyoin is named after a real neighborhood in Araki's hometown of Sendai."
+  },
+  {
+    "id": "p3-17",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-sherry.jpg",
+    "imageSource": "jojo:Sherry Polnareff",
+    "question": "What is the first name of Jean Pierre Polnareff's murdered younger sister, whom he spends half of Stardust Crusaders trying to avenge?",
+    "options": [
+      { "id": "a", "text": "Sherry" },
+      { "id": "b", "text": "Claire" },
+      { "id": "c", "text": "Camille" },
+      { "id": "d", "text": "Sophie" }
+    ],
+    "correct": ["a"],
+    "explanation": "Sherry Polnareff was murdered by J. Geil (the man with two right hands), setting Polnareff on his quest for vengeance."
+  },
+  {
+    "id": "p3-18",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-arabia-fats.jpg",
+    "imageSource": "jojo:Arabia Fats",
+    "question": "What is the name of the Stand user of The Sun, who hides inside an air-conditioned dune buggy behind a giant mirror in the Arabian desert?",
+    "options": [
+      { "id": "a", "text": "Arabia Fats" },
+      { "id": "b", "text": "Sahara Jack" },
+      { "id": "c", "text": "Mirage Joe" },
+      { "id": "d", "text": "Desert Slim" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after rock-and-roll pioneer Fats Domino, Arabia Fats is quickly knocked out once Jotaro and the others stop laughing long enough to throw a rock at his mirror."
+  },
+  {
+    "id": "p3-19",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-nukesaku.jpg",
+    "imageSource": "jojo:Nukesaku",
+    "question": "What is the name of the bumbling vampire with a woman's face on the back of his head whom DIO later stuffs inside his own coffin as a trap?",
+    "options": [
+      { "id": "a", "text": "Nukesaku" },
+      { "id": "b", "text": "Kenny G" },
+      { "id": "c", "text": "Wang Chan" },
+      { "id": "d", "text": "Steely Dan" }
+    ],
+    "correct": ["a"],
+    "explanation": "Hoping to ambush the Crusaders inside DIO's mansion, Nukesaku is effortlessly beaten and later used by DIO as a cruel decoy inside his coffin."
+  },
+  {
+    "id": "p3-20",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-terence-darby.jpg",
+    "imageSource": "jojo:Telence T. D'Arby",
+    "question": "In the high-stakes baseball video game \"Oh! That's a Baseball!\" against Terence T. D'Arby, which team does Jotaro choose?",
+    "options": [
+      { "id": "a", "text": "The Jaguars" },
+      { "id": "b", "text": "The Red Dragons" },
+      { "id": "c", "text": "The Star Strikers" },
+      { "id": "d", "text": "The Blue Sharks" }
+    ],
+    "correct": ["a"],
+    "explanation": "Jotaro picks the Jaguars while Terence plays as the Red Dragons, with Joseph secretly controlling Jotaro's controller using Hermit Purple."
   }
 ]

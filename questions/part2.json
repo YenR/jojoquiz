@@ -317,5 +317,89 @@
     ],
     "correct": ["a", "b", "c"],
     "explanation": "Kars (The Cars), Wamuu (Wham!), and Esidisi (AC/DC) are all music nods. Rudol von Stroheim is named after silent-film director Erich von Stroheim."
+  },
+  {
+    "id": "p2-17",
+    "parts": [2],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-loggins.jpg",
+    "imageSource": "jojo:Loggins",
+    "explanationImage": "images/p2-messina.jpg",
+    "explanationImageSource": "jojo:Messina",
+    "question": "What are the names of the two masked Hamon instructors who train Joseph and Caesar on Air Supplena Island?",
+    "options": [
+      { "id": "a", "text": "Loggins and Messina" },
+      { "id": "b", "text": "Simon and Garfunkel" },
+      { "id": "c", "text": "Hall and Oates" },
+      { "id": "d", "text": "Lennon and McCartney" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after the pop-rock duo Loggins and Messina, they oversee the brutal Hell Climb Pillar and final combat tests."
+  },
+  {
+    "id": "p2-18",
+    "parts": [2],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-mario-zeppeli.jpg",
+    "imageSource": "jojo:Mario Zeppeli",
+    "question": "What is the first name of Caesar Zeppeli's father, who unknowingly sacrificed himself to save Caesar from the Pillar Men's stone trap in Rome?",
+    "options": [
+      { "id": "a", "text": "Mario" },
+      { "id": "b", "text": "Marco" },
+      { "id": "c", "text": "Matteo" },
+      { "id": "d", "text": "Antonio" }
+    ],
+    "correct": ["a"],
+    "explanation": "Mario Zeppeli abandoned his family to investigate the Pillar Men without telling them, and pushed Caesar away from their wall trap before being absorbed."
+  },
+  {
+    "id": "p2-19",
+    "parts": [2],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-wired-beck.jpg",
+    "imageSource": "jojo:Wired Beck",
+    "question": "What is the name of the spike-covered vampire guard at Kars's Swiss hideout whom Lisa Lisa effortlessly defeats with her scarf?",
+    "options": [
+      { "id": "a", "text": "Wired Beck" },
+      { "id": "b", "text": "Silver Fang" },
+      { "id": "c", "text": "Baron Nails" },
+      { "id": "d", "text": "Iron Jack" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after Jeff Beck's album Wired, Wired Beck boasts about his razor-sharp spikes right before Lisa Lisa knocks him out in seconds."
+  },
+  {
+    "id": "p2-20",
+    "parts": [2],
+    "difficulty": 4,
+    "type": "single",
+    "category": "locations",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-kars.jpg",
+    "imageSource": "jojo:Kars",
+    "explanationImage": "images/p2-vulcano-island.jpg",
+    "explanationImageSource": "wiki:Vulcano",
+    "question": "Which real Italian volcanic island erupts during the climax of Battle Tendency, blasting Ultimate Kars into outer space?",
+    "options": [
+      { "id": "a", "text": "Vulcano Island" },
+      { "id": "b", "text": "Mount Vesuvius" },
+      { "id": "c", "text": "Mount Etna" },
+      { "id": "d", "text": "Stromboli" }
+    ],
+    "correct": ["a"],
+    "explanation": "Joseph hijacks a plane to lure Kars into the crater of Vulcano Island off the coast of Sicily, where the Red Stone of Aja triggers a massive eruption."
   }
 ]

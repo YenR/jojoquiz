@@ -377,7 +377,16 @@ function renderQuestion() {
   const hasOptionImages = q.options.some((o) => Boolean(o.image));
   optContainer.classList.toggle("grid-options", hasOptionImages);
 
-  q.options.forEach((opt) => {
+  //q.options.forEach((opt) => {
+  const displayOptions = [...q.options];
+  if (q.type !== "true_false") {
+    for (let i = displayOptions.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [displayOptions[i], displayOptions[j]] = [displayOptions[j], displayOptions[i]];
+    }
+  }
+
+  displayOptions.forEach((opt) => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "option-btn";

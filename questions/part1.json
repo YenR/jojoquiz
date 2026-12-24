@@ -329,5 +329,85 @@
     ],
     "correct": ["t"],
     "explanation": "True! Araki did not introduce the Joestar birthmark until Part 3 (Stardust Crusaders), so the 2012 anime added it retroactively to Jonathan and Joseph."
+  },
+  {
+    "id": "p1-17",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-poco.jpg",
+    "imageSource": "jojo:Poco",
+    "question": "What is the name of the brave little boy from Windknight's Lot who crawls through a tiny opening to unlock the iron chamber door during Jonathan's fight with Tarkus?",
+    "options": [
+      { "id": "a", "text": "Poco" },
+      { "id": "b", "text": "Leo" },
+      { "id": "c", "text": "Toby" },
+      { "id": "d", "text": "Kip" }
+    ],
+    "correct": ["a"],
+    "explanation": "Poco overcomes his fear to sneak into the chamber and save Jonathan, earning Baron Zeppeli's praise for his courage."
+  },
+  {
+    "id": "p1-18",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-doobie.jpg",
+    "imageSource": "jojo:Doobie",
+    "question": "What is the name of the grotesque zombie in Dio's castle who hides venomous snakes inside a burlap sack over his head?",
+    "options": [
+      { "id": "a", "text": "Doobie" },
+      { "id": "b", "text": "Adams" },
+      { "id": "c", "text": "Styx" },
+      { "id": "d", "text": "Page" }
+    ],
+    "correct": ["a"],
+    "explanation": "Doobie (named after The Doobie Brothers) attacks Poco's sister in Dio's castle before Jonathan defeats him with Hamon."
+  },
+  {
+    "id": "p1-19",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-zeppeli.jpg",
+    "imageSource": "jojo:Will Anthonio Zeppeli",
+    "question": "Before learning Hamon in Tibet, how did Baron Will A. Zeppeli lose his father?",
+    "options": [
+      { "id": "a", "text": "His father put on the Stone Mask aboard a research ship and turned into a vampire" },
+      { "id": "b", "text": "Dio murdered him in London" },
+      { "id": "c", "text": "He fell off a cliff during an archaeological dig in Mexico" },
+      { "id": "d", "text": "He died of illness after touching a cursed artifact" }
+    ],
+    "correct": ["a"],
+    "explanation": "His father slaughtered the entire research crew as a vampire before disintegrating in the morning sun, leaving young Will as the sole survivor."
+  },
+  {
+    "id": "p1-20",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-erina.jpg",
+    "imageSource": "jojo:Erina Pendleton",
+    "question": "Where were newlyweds Jonathan and Erina sailing for their honeymoon when Dio ambushed their ship at the end of Phantom Blood?",
+    "options": [
+      { "id": "a", "text": "America" },
+      { "id": "b", "text": "Italy" },
+      { "id": "c", "text": "France" },
+      { "id": "d", "text": "Australia" }
+    ],
+    "correct": ["a"],
+    "explanation": "They boarded a steamship bound for America, hoping to leave the horrors of England behind."
   }
 ]

@@ -156,5 +156,87 @@
     ],
     "correct": ["b"],
     "explanation": "Formed wherever a piece of the Holy Corpse rests, a Devil's Palm tests travelers and awakens Stands in those who make it out alive."
+  },
+  {
+    "id": "p7a-09",
+    "parts": ["7a"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-nicholas.jpg",
+    "imageSource": "jojo:Nicholas Joestar",
+    "question": "What is the name of Johnny Joestar's older brother, whose tragic death ruined Johnny's relationship with his father?",
+    "options": [
+      { "id": "a", "text": "Nicholas Joestar" },
+      { "id": "b", "text": "George Joestar" },
+      { "id": "c", "text": "Henry Joestar" },
+      { "id": "d", "text": "William Joestar" }
+    ],
+    "correct": ["a"],
+    "explanation": "Nicholas was their father's pride and joy until a sudden horse-riding accident killed him, leaving Johnny haunted by guilt."
+  },
+  {
+    "id": "p7a-10",
+    "parts": ["7a"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-mrs-robinson.jpg",
+    "imageSource": "jojo:Mrs. Robinson",
+    "question": "What is the name of the competitor who ambushes Johnny and Gyro early in Stage 1 using thorny cactus insects hidden inside his eye socket?",
+    "options": [
+      { "id": "a", "text": "Mrs. Robinson" },
+      { "id": "b", "text": "Mountain Tim" },
+      { "id": "c", "text": "Fritz von Stroheim" },
+      { "id": "d", "text": "Dot Han" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after the Simon & Garfunkel song, Mrs. Robinson controls insects that blend into desert cacti."
+  },
+  {
+    "id": "p7a-11",
+    "parts": ["7a"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-ferdinand.jpg",
+    "imageSource": "jojo:Dr. Ferdinand",
+    "question": "What is the name of the scientist who originally owns the dinosaur-transforming Stand Scary Monsters in Stage 3?",
+    "options": [
+      { "id": "a", "text": "Dr. Ferdinand" },
+      { "id": "b", "text": "Dr. Steel" },
+      { "id": "c", "text": "Dr. Brando" },
+      { "id": "d", "text": "Dr. Valentine" }
+    ],
+    "correct": ["a"],
+    "explanation": "Dr. Ferdinand tries to claim the Holy Corpse's Eye in the Rocky Mountains before Diego Brando ends up keeping the Scary Monsters ability for himself."
+  },
+  {
+    "id": "p7a-12",
+    "parts": ["7a"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-diego.jpg",
+    "imageSource": "jojo:Diego Brando",
+    "explanationImage": "images/p7-silver-bullet.jpg",
+    "explanationImageSource": "jojo:Silver Bullet",
+    "question": "What is the name of Diego Brando's prized racehorse in the Steel Ball Run?",
+    "options": [
+      { "id": "a", "text": "Silver Bullet" },
+      { "id": "b", "text": "Hey Ya" },
+      { "id": "c", "text": "Golden Spur" },
+      { "id": "d", "text": "Iron Reign" }
+    ],
+    "correct": ["a"],
+    "explanation": "Silver Bullet is a fast, stubborn stallion that only Diego knows how to ride cleanly."
   }
 ]

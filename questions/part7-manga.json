@@ -156,5 +156,86 @@
     ],
     "correct": ["a", "b"],
     "explanation": "Esidisi (Part 2) sounds out AC/DC phonetically, and Funny Valentine's Stand Dirty Deeds Done Dirt Cheap (Part 7) is named after AC/DC's 1976 hit song and album."
+  },
+  {
+    "id": "p7m-09",
+    "parts": ["7m"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-blackmore.jpg",
+    "imageSource": "jojo:Blackmore",
+    "question": "What is the name of the masked Stand user who works for President Valentine and freezes raindrops in mid-air with his Stand Catch the Rainbow?",
+    "options": [
+      { "id": "a", "text": "Blackmore" },
+      { "id": "b", "text": "Magenta Magenta" },
+      { "id": "c", "text": "Mike O." },
+      { "id": "d", "text": "Wekapipo" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after guitarist Ritchie Blackmore, Blackmore can walk on frozen rain and use droplets like bullets whenever it rains."
+  },
+  {
+    "id": "p7m-10",
+    "parts": ["7m"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-pork-pie-hat-kid.jpg",
+    "imageSource": "jojo:Pork Pie Hat Kid",
+    "question": "What is the name of the bizarre assassin who uses the Stand Wired to dangle hooks through bowls of water in Stage 4?",
+    "options": [
+      { "id": "a", "text": "Pork Pie Hat Kid" },
+      { "id": "b", "text": "Eleven Men" },
+      { "id": "c", "text": "Oyecomova" },
+      { "id": "d", "text": "Disco" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after the Charles Mingus jazz tribute \"Goodbye Pork Pie Hat,\" he tries to reel in Gyro and Johnny from a completely different location."
+  },
+  {
+    "id": "p7m-11",
+    "parts": ["7m"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-axl-ro.jpg",
+    "imageSource": "jojo:Axl RO",
+    "question": "What is the name of the former soldier whose Stand Civil War forces Johnny and Gyro to confront the ghosts of everyone and everything they have ever abandoned?",
+    "options": [
+      { "id": "a", "text": "Axl RO" },
+      { "id": "b", "text": "Ringo Roadagain" },
+      { "id": "c", "text": "Mike O." },
+      { "id": "d", "text": "Soundman" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after Guns N' Roses frontman Axl Rose, Axl RO's Stand turns a target's past sins and regrets into lethal apparitions."
+  },
+  {
+    "id": "p7m-12",
+    "parts": ["7m"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p7-pocoloco.jpg",
+    "explanationImageSource": "jojo:Pocoloco",
+    "question": "After all the chaos in Manhattan at the very end of Steel Ball Run, which racer officially crosses the finish line in 1st place to win the $50 million prize?",
+    "options": [
+      { "id": "a", "text": "Pocoloco" },
+      { "id": "b", "text": "Norisuke Higashikata" },
+      { "id": "c", "text": "Gyro Zeppeli" },
+      { "id": "d", "text": "Hot Pants" }
+    ],
+    "correct": ["a"],
+    "explanation": "After the front-runners are wiped out or disqualified in the final stretch, Pocoloco rides straight across the finish line through sheer absurd luck."
   }
 ]

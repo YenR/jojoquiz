@@ -331,5 +331,87 @@
     ],
     "correct": ["t"],
     "explanation": "True! Anasui debuted looking female in the manga before switching to his familiar male design later on. The anime kept him male from the very start to avoid confusion."
+  },
+  {
+    "id": "p6-17",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-loccobarocco.jpg",
+    "imageSource": "jojo:Loccobarocco",
+    "question": "What is the name of the eccentric warden of Green Dolphin Street Prison who conducts conversations through an alligator hand puppet named Charlotte?",
+    "options": [
+      { "id": "a", "text": "Loccobarocco" },
+      { "id": "b", "text": "Viviano Westwood" },
+      { "id": "c", "text": "Johngalli A" },
+      { "id": "d", "text": "Sports Maxx" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after the Italian fashion designer Rocco Barocco, the warden treats his puppet Charlotte as if she has a mind of her own."
+  },
+  {
+    "id": "p6-18",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-gloria.jpg",
+    "imageSource": "jojo:Gloria Costello",
+    "question": "What is the first name of Ermes Costello's older sister, whose murder by Sports Maxx drove Ermes to get herself arrested for revenge?",
+    "options": [
+      { "id": "a", "text": "Gloria" },
+      { "id": "b", "text": "Sofia" },
+      { "id": "c", "text": "Carmen" },
+      { "id": "d", "text": "Elena" }
+    ],
+    "correct": ["a"],
+    "explanation": "Gloria Costello was killed by Sports Maxx after accidentally witnessing one of his crimes, leading Ermes to commit armed robbery just to follow him into prison."
+  },
+  {
+    "id": "p6-19",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-rikiel.jpg",
+    "imageSource": "jojo:Rikiel",
+    "question": "Which of DIO's three sons in Stone Ocean wears a cow-print jumpsuit and controls the Stand Sky High?",
+    "options": [
+      { "id": "a", "text": "Rikiel" },
+      { "id": "b", "text": "Ungalo" },
+      { "id": "c", "text": "Donatello Versus" },
+      { "id": "d", "text": "Gwess" }
+    ],
+    "correct": ["a"],
+    "explanation": "Initially crippled by panic attacks, Rikiel gains fierce confidence under Pucci's guidance and uses Sky High to command invisible flying rods."
+  },
+  {
+    "id": "p6-20",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-pucci.jpg",
+    "imageSource": "jojo:Enrico Pucci",
+    "explanationImage": "images/p6-green-baby.jpg",
+    "explanationImageSource": "jojo:Green Baby",
+    "question": "Which insect is repeated four separate times inside DIO's bizarre 14-phrase password for reaching \"Heaven\"?",
+    "options": [
+      { "id": "a", "text": "Rhinoceros beetle" },
+      { "id": "b", "text": "Stag beetle" },
+      { "id": "c", "text": "Praying mantis" },
+      { "id": "d", "text": "Monarch butterfly" }
+    ],
+    "correct": ["a"],
+    "explanation": "\"Rhinoceros beetle\" shows up four times in the 14 phrases Pucci recites to the Green Baby (alongside \"Spiral staircase,\" \"Fig tart,\" and \"Via Dolorosa\")."
   }
 ]
