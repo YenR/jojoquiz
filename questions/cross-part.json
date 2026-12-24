@@ -91,7 +91,7 @@
     "hidePartHint": false,
     "image": "images/band-queen.jpg",
     "imageSource": "wiki:Queen (band)",
-    "question": "Select ALL Stands below that are named after a song by the rock band shown above:",
+    "question": "Select ALL Stands below that are named after a song by the rock band Queen:",
     "options": [
       { "id": "a", "text": "Killer Queen", "image": "images/p4-killer-queen.jpg", "imageSource": "jojo:Killer Queen" },
       { "id": "b", "text": "Metallica", "image": "images/p5-metallica.jpg", "imageSource": "jojo:Metallica" },

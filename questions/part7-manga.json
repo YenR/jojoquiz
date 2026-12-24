@@ -147,7 +147,7 @@
     "hidePartHint": false,
     "image": "images/band-acdc.jpg",
     "imageSource": "wiki:AC/DC",
-    "question": "Select ALL JoJo characters or Stands below whose names directly reference the rock band shown above:",
+    "question": "Select ALL JoJo characters or Stands below whose names directly reference the rock band AC/DC:",
     "options": [
       { "id": "a", "text": "Esidisi", "image": "images/p2-esidisi.jpg", "imageSource": "jojo:Esidisi" },
       { "id": "b", "text": "Dirty Deeds Done Dirt Cheap (D4C)", "image": "images/p7-d4c.jpg", "imageSource": "jojo:Dirty Deeds Done Dirt Cheap" },

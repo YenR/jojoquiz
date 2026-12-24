@@ -118,7 +118,7 @@
       { "id": "d", "text": "Torn sleeves held together by safety pins" }
     ],
     "correct": ["b"],
-    "explanation": "Fugo's tailored suit is covered in big round cutouts that reveal his patterned undershirt underneath."
+    "explanation": "Fugo's tailored suit is covered in big round cutouts."
   },
   {
     "id": "p5-07",
@@ -149,7 +149,7 @@
     "hidePartHint": false,
     "image": "images/p5-doppio.jpg",
     "imageSource": "jojo:Vinegar Doppio",
-    "question": "What live animal does Doppio famously pick up and hold to his ear, completely convinced it is a ringing telephone from the Boss?",
+    "question": "What live animal does Doppio pick up and hold to his ear, completely convinced it is a ringing telephone from the Boss?",
     "options": [
       { "id": "a", "text": "A pigeon" },
       { "id": "b", "text": "A frog" },
