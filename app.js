@@ -1,18 +1,27 @@
+/* ---------- Editable Secret Note Settings ---------- */
+const SECRET_NOTE = "I knew you could do it, goober!";
+const SECRET_NOTE_MIN_PCT = 0.70; // Appears as a subtle corner star on Rank B, A, or S (set to 0 for any run)
+
 const PARTS = [
-  { num: 1, name: "Phantom Blood", color: "#5c85d6", defaultOn: true },
-  { num: 2, name: "Battle Tendency", color: "#d95b5b", defaultOn: true },
-  { num: 3, name: "Stardust Crusaders", color: "#7b68ee", defaultOn: true },
-  { num: 4, name: "Diamond is Unbreakable", color: "#e6b84c", defaultOn: true },
-  { num: 5, name: "Golden Wind", color: "#e070b8", defaultOn: true },
-  { num: 6, name: "Stone Ocean", color: "#3fb8a8", defaultOn: true },
-  { num: 7, name: "Steel Ball Run", color: "#78c257", defaultOn: false, spoiler: true },
-  { num: 8, name: "JoJolion", color: "#58b4e3", defaultOn: false, spoiler: true }
+  { id: 1, label: "Part 1", name: "Phantom Blood", color: "#5c85d6", glow: "rgba(92, 133, 214, 0.17)", defaultOn: true },
+  { id: 2, label: "Part 2", name: "Battle Tendency", color: "#d95b5b", glow: "rgba(217, 91, 91, 0.16)", defaultOn: true },
+  { id: 3, label: "Part 3", name: "Stardust Crusaders", color: "#8c75ff", glow: "rgba(140, 117, 255, 0.17)", defaultOn: true },
+  { id: 4, label: "Part 4", name: "Diamond is Unbreakable", color: "#e6b84c", glow: "rgba(230, 184, 76, 0.16)", defaultOn: true },
+  { id: 5, label: "Part 5", name: "Golden Wind", color: "#e070b8", glow: "rgba(224, 112, 184, 0.16)", defaultOn: true },
+  { id: 6, label: "Part 6", name: "Stone Ocean", color: "#3fb8a8", glow: "rgba(63, 184, 168, 0.16)", defaultOn: true },
+  { id: "7a", label: "Part 7 (Anime)", name: "SBR · Stages 1–3", color: "#78c257", glow: "rgba(120, 194, 87, 0.16)", defaultOn: false },
+  { id: "7m", label: "Part 7 (Manga)", name: "SBR · Stage 4+", color: "#58b4e3", glow: "rgba(88, 180, 227, 0.16)", defaultOn: false, spoiler: true }
 ];
 
-const QUIZ_LENGTH = 20;
-const STARTING_JOKERS = 2;
-const STORAGE_SEEN = "jojo_quiz_seen_v1";
-const STORAGE_HISTORY = "jojo_quiz_history_v1";
+const PART_MASTERY_TITLES = {
+  "1": { title: "Gentleman's Resolve", desc: "100% accuracy on Part 1 questions" },
+  "2": { title: "Your Next Line Is...", desc: "100% accuracy on Part 2 questions" },
+  "3": { title: "Walk Like an Egyptian", desc: "100% accuracy on Part 3 questions" },
+  "4": { title: "Crazy Noisy Bizarre Expert", desc: "100% accuracy on Part 4 questions" },
+  "5": { title: "Golden Dreamer", desc: "100% accuracy on Part 5 questions" },
+  "6": { title: "Gravity Believer", desc: "100% accuracy on Part 6 questions" },
+  "7": { title: "Golden Ratio", desc: "100% accuracy on Part 7 questions" }
+};
 
 const QUESTION_FILES = [
   "./questions/part1.json",
@@ -21,27 +30,47 @@ const QUESTION_FILES = [
   "./questions/part4.json",
   "./questions/part5.json",
   "./questions/part6.json",
-  "./questions/part7.json",
-  "./questions/part8.json",
-  "./questions/cross-part.json"
+  "./questions/part7-anime.json",
+  "./questions/part7-manga.json",
+  "./questions/cross-part.json",
+  "./questions/bonus-extras.json"
 ];
+
+const DEFAULT_THEME = {
+  color: "#e6b84c",
+  glow: "rgba(230, 184, 76, 0.14)",
+  border: "rgba(230, 184, 76, 0.22)"
+};
+
+const QUIZ_LENGTH = 20;
+const STARTING_JOKERS = 2;
+const MAX_MANGA_TRIVIA_PER_RUN = 1;
+const MAX_STAND_ID_PER_RUN = 3;
+const STORAGE_SEEN = "jojo_quiz_seen_v1";
+const STORAGE_HISTORY = "jojo_quiz_history_v1";
 
 const state = {
   allQuestions: [],
-  selectedParts: new Set(PARTS.filter(p => p.defaultOn).map(p => p.num)),
-  includeManga: false,
+  selectedParts: new Set(PARTS.filter((p) => p.defaultOn).map((p) => p.id)),
   runQuestions: [],
   currentIndex: 0,
   jokersLeft: STARTING_JOKERS,
   jokerUsedOnCurrent: false,
   answered: false,
   multiSelected: new Set(),
-  answersLog: []
+  answersLog: [],
+  harvestQuestionIndex: -1,
+  harvestFound: false,
+  tetraphobiaTriggered: false,
+  menacingEnabled: false,
+  titleTapCount: 0,
+  titleTapTimer: null,
+  toastTimer: null
 };
 
 const $ = (id) => document.getElementById(id);
 
-/* ---------- Storage Helpers ---------- */
+/* ---------- Storage & UI Helpers ---------- */
 function loadJSON(key, fallback) {
   try {
     return JSON.parse(localStorage.getItem(key)) ?? fallback;
@@ -56,36 +85,69 @@ function saveJSON(key, value) {
   } catch { /* ignore private-mode quota errors */ }
 }
 
+function showToast(msg, duration = 2600) {
+  const el = $("toast");
+  clearTimeout(state.toastTimer);
+  el.textContent = msg;
+  el.classList.remove("hidden");
+  state.toastTimer = setTimeout(() => el.classList.add("hidden"), duration);
+}
+
+function setTheme(accent, glow, border) {
+  const root = document.documentElement.style;
+  root.setProperty("--accent", accent);
+  root.setProperty("--part-glow", glow);
+  root.setProperty("--part-border", border);
+}
+
+function resetTheme() {
+  setTheme(DEFAULT_THEME.color, DEFAULT_THEME.glow, DEFAULT_THEME.border);
+}
+
+function syncMenacingLayer(activeScreenId) {
+  const shouldShow = state.menacingEnabled && activeScreenId === "screen-start";
+  document.body.classList.toggle("menacing-active", shouldShow);
+}
+
 /* ---------- Init ---------- */
 async function init() {
   renderPartToggles();
   bindEvents();
   updateHistoryButton();
+  resetTheme();
+  $("secret-note-text").textContent = SECRET_NOTE;
 
-	try {
+  try {
     const results = await Promise.all(
       QUESTION_FILES.map(async (url) => {
-        const res = await fetch(url);
-        return res.ok ? res.json() : [];
+        try {
+          const res = await fetch(url);
+          return res.ok ? res.json() : [];
+        } catch {
+          return [];
+        }
       })
     );
     state.allQuestions = results.flat();
-    updatePoolStatus();
+    if (state.allQuestions.length === 0) {
+      showStartError("Could not load question files. Make sure your JSON files are inside the questions/ folder.");
+    }
+    updateStartButtonState();
   } catch (err) {
-    $("pool-status").textContent = "Could not load question files.";
+    showStartError("Could not load question files.");
     console.error(err);
   }
-/*
-  try {
-    const res = await fetch("./questions.json");
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    state.allQuestions = await res.json();
-    updatePoolStatus();
-  } catch (err) {
-    $("pool-status").textContent =
-      "Could not load questions.json. (Note: opening index.html directly via file:// blocks fetch — host on GitHub Pages or use a local dev server.)";
-    console.error(err);
-  }*/
+}
+
+function showStartError(msg) {
+  const el = $("start-error");
+  if (!msg) {
+    el.classList.add("hidden");
+    el.textContent = "";
+  } else {
+    el.textContent = msg;
+    el.classList.remove("hidden");
+  }
 }
 
 function renderPartToggles() {
@@ -94,68 +156,71 @@ function renderPartToggles() {
   PARTS.forEach((p) => {
     const btn = document.createElement("button");
     btn.type = "button";
-    btn.className = `part-chip ${state.selectedParts.has(p.num) ? "selected" : ""}`;
+    btn.className = `part-chip ${state.selectedParts.has(p.id) ? "selected" : ""}`;
     btn.style.setProperty("--chip-color", p.color);
-    btn.dataset.part = p.num;
+    btn.dataset.part = String(p.id);
     btn.innerHTML = `
       <span class="part-chip-top">
-        <span>Part ${p.num}</span>
-        ${p.spoiler ? `<span class="spoiler-tag">Manga</span>` : ""}
+        <span>${p.label}</span>
+        ${p.spoiler ? `<span class="spoiler-tag">Spoiler</span>` : ""}
       </span>
       <span class="part-chip-sub">${p.name}</span>
     `;
     btn.addEventListener("click", () => {
-      if (state.selectedParts.has(p.num)) state.selectedParts.delete(p.num);
-      else state.selectedParts.add(p.num);
+      if (state.selectedParts.has(p.id)) state.selectedParts.delete(p.id);
+      else state.selectedParts.add(p.id);
       btn.classList.toggle("selected");
-      updatePoolStatus();
+      updateStartButtonState();
     });
     container.appendChild(btn);
   });
 }
 
 function getEligibleQuestions() {
-  return state.allQuestions.filter((q) => {
-    if (q.mangaOnly && !state.includeManga) return false;
-    // Spoiler-safe: ALL parts referenced by a question must be enabled
-    return q.parts.every((partNum) => state.selectedParts.has(partNum));
-  });
+  return state.allQuestions.filter((q) =>
+    q.parts.every((partId) => state.selectedParts.has(partId))
+  );
 }
 
-function updatePoolStatus() {
+function updateStartButtonState() {
   const eligible = getEligibleQuestions();
-  const statusEl = $("pool-status");
-  const startBtn = $("btn-start");
-
-  if (state.selectedParts.size === 0) {
-    statusEl.textContent = "Select at least one Part to begin.";
-    startBtn.disabled = true;
-    return;
+  const canStart = state.selectedParts.size > 0 && eligible.length > 0;
+  $("btn-start").disabled = !canStart;
+  if (state.allQuestions.length > 0) {
+    showStartError(state.selectedParts.size === 0 ? "Select at least one Part to begin." : "");
   }
-  if (eligible.length === 0) {
-    statusEl.textContent = "No questions match these settings yet.";
-    startBtn.disabled = true;
-    return;
-  }
-
-  const runSize = Math.min(QUIZ_LENGTH, eligible.length);
-  statusEl.textContent = `Pool: ${eligible.length} question${eligible.length === 1 ? "" : "s"} available · ${runSize} per run`;
-  startBtn.disabled = false;
 }
 
 /* ---------- Balanced Weighted Question Picker ---------- */
-function weightedPickOne(items, seenMap) {
-  const weights = items.map((q) => {
-    const rec = seenMap[q.id];
+function isCappedMangaTrivia(q) {
+  return Boolean(q.mangaOnly) && !q.parts.includes("7m");
+}
+
+function isStandIdQuestion(q) {
+  return q.category === "stands";
+}
+
+function weightedPickFromBucket(bucket, seenMap, allowCappedManga, allowStandId) {
+  const validIndices = [];
+  for (let i = 0; i < bucket.length; i++) {
+    const q = bucket[i];
+    if (!allowCappedManga && isCappedMangaTrivia(q)) continue;
+    if (!allowStandId && isStandIdQuestion(q)) continue;
+    validIndices.push(i);
+  }
+  if (validIndices.length === 0) return -1;
+
+  const weights = validIndices.map((idx) => {
+    const rec = seenMap[bucket[idx].id];
     return rec && rec.correctCount > 0 ? 0.2 : 1.0;
   });
   const total = weights.reduce((a, b) => a + b, 0);
   let r = Math.random() * total;
-  for (let i = 0; i < items.length; i++) {
+  for (let i = 0; i < validIndices.length; i++) {
     r -= weights[i];
-    if (r <= 0) return i;
+    if (r <= 0) return validIndices[i];
   }
-  return items.length - 1;
+  return validIndices[validIndices.length - 1];
 }
 
 function buildRunQuestions(eligible) {
@@ -171,25 +236,41 @@ function buildRunQuestions(eligible) {
 
   const chosen = [];
   const baseQuota = Math.floor(target / tiers.length);
+  let mangaTriviaCount = 0;
+  let standIdCount = 0;
 
-  // Pull evenly from each difficulty tier
   tiers.forEach((tier) => {
     const bucket = buckets[tier];
-    const take = Math.min(baseQuota, bucket.length);
-    for (let i = 0; i < take; i++) {
-      const idx = weightedPickOne(bucket, seenMap);
-      chosen.push(bucket.splice(idx, 1)[0]);
+    for (let i = 0; i < baseQuota; i++) {
+      const idx = weightedPickFromBucket(
+        bucket,
+        seenMap,
+        mangaTriviaCount < MAX_MANGA_TRIVIA_PER_RUN,
+        standIdCount < MAX_STAND_ID_PER_RUN
+      );
+      if (idx === -1) break;
+      const picked = bucket.splice(idx, 1)[0];
+      if (isCappedMangaTrivia(picked)) mangaTriviaCount++;
+      if (isStandIdQuestion(picked)) standIdCount++;
+      chosen.push(picked);
     }
   });
 
-  // Top up if any tier ran short or target wasn't divisible by 4
   const leftovers = tiers.flatMap((t) => buckets[t]);
   while (chosen.length < target && leftovers.length > 0) {
-    const idx = weightedPickOne(leftovers, seenMap);
-    chosen.push(leftovers.splice(idx, 1)[0]);
+    const idx = weightedPickFromBucket(
+      leftovers,
+      seenMap,
+      mangaTriviaCount < MAX_MANGA_TRIVIA_PER_RUN,
+      standIdCount < MAX_STAND_ID_PER_RUN
+    );
+    if (idx === -1) break;
+    const picked = leftovers.splice(idx, 1)[0];
+    if (isCappedMangaTrivia(picked)) mangaTriviaCount++;
+    if (isStandIdQuestion(picked)) standIdCount++;
+    chosen.push(picked);
   }
 
-  // Fisher-Yates shuffle
   for (let i = chosen.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [chosen[i], chosen[j]] = [chosen[j], chosen[i]];
@@ -206,32 +287,40 @@ function startQuiz() {
   state.currentIndex = 0;
   state.jokersLeft = STARTING_JOKERS;
   state.answersLog = [];
+  state.harvestFound = false;
+  state.tetraphobiaTriggered = false;
+  state.harvestQuestionIndex = Math.floor(Math.random() * state.runQuestions.length);
 
   showScreen("screen-quiz");
   renderQuestion();
 }
 
-function getPartMeta(partNum) {
-  return PARTS.find((p) => p.num === partNum) || { num: partNum, name: `Part ${partNum}`, color: "#e6b84c" };
+function getPartMeta(partId) {
+  return PARTS.find((p) => String(p.id) === String(partId)) || {
+    id: partId,
+    label: `Part ${partId}`,
+    name: "",
+    color: DEFAULT_THEME.color,
+    glow: DEFAULT_THEME.glow
+  };
 }
 
-function applyAccentColor(q, reveal) {
-  const bar = $("quiz-accent-bar");
+function applyQuestionTheme(q, reveal) {
   const badge = $("q-part-badge");
 
   if (q.hidePartHint && !reveal) {
-    bar.style.background = "var(--gold)";
+    resetTheme();
     badge.textContent = "Mystery Part";
     return;
   }
 
   if (q.parts.length === 1) {
     const meta = getPartMeta(q.parts[0]);
-    bar.style.background = meta.color;
-    badge.textContent = `Part ${meta.num} · ${meta.name}`;
+    setTheme(meta.color, meta.glow, `color-mix(in srgb, ${meta.color} 28%, rgba(255,255,255,0.08))`);
+    badge.textContent = meta.name ? `${meta.label} · ${meta.name}` : meta.label;
   } else {
-    bar.style.background = "var(--gold)";
-    badge.textContent = `Parts ${q.parts.join(" & ")}`;
+    resetTheme();
+    badge.textContent = q.parts.map((id) => getPartMeta(id).label).join(" & ");
   }
 }
 
@@ -243,13 +332,17 @@ function renderQuestion() {
 
   const total = state.runQuestions.length;
   $("q-counter").textContent = `${state.currentIndex + 1} / ${total}`;
-  $("progress-fill").style.width = `${((state.currentIndex) / total) * 100}%`;
+  $("progress-fill").style.width = `${(state.currentIndex / total) * 100}%`;
 
   const diff = Math.min(4, Math.max(1, q.difficulty || 1));
   $("q-difficulty").textContent = "●".repeat(diff) + "○".repeat(4 - diff);
 
-  applyAccentColor(q, false);
-  $("q-manga-badge").classList.toggle("hidden", !q.mangaOnly);
+  applyQuestionTheme(q, false);
+  $("q-manga-badge").classList.toggle("hidden", !isCappedMangaTrivia(q));
+
+  // Hidden Harvest Easter egg
+  const showHarvest = state.currentIndex === state.harvestQuestionIndex && !state.harvestFound;
+  $("btn-harvest").classList.toggle("hidden", !showHarvest);
 
   // Joker button: enabled only on 4-choice single questions
   const canJoker = state.jokersLeft > 0 && q.type === "single" && q.options.length === 4;
@@ -335,7 +428,6 @@ function useJoker() {
   if (q.type !== "single" || q.options.length !== 4) return;
 
   const wrongIds = q.options.map((o) => o.id).filter((id) => !q.correct.includes(id));
-  // Pick 2 random wrong answers to remove
   for (let i = wrongIds.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
     [wrongIds[i], wrongIds[j]] = [wrongIds[j], wrongIds[i]];
@@ -366,10 +458,8 @@ function submitAnswer(q, pickedIds) {
   const isCorrect =
     pickedSet.size === correctSet.size && [...correctSet].every((id) => pickedSet.has(id));
 
-  // Reveal Part badge if it was hidden
-  if (q.hidePartHint) applyAccentColor(q, true);
+  if (q.hidePartHint) applyQuestionTheme(q, true);
 
-  // Style option buttons
   document.querySelectorAll("#options-container .option-btn").forEach((btn) => {
     const id = btn.dataset.id;
     btn.disabled = true;
@@ -382,7 +472,6 @@ function submitAnswer(q, pickedIds) {
     }
   });
 
-  // Save seen memory
   const seenMap = loadJSON(STORAGE_SEEN, {});
   const prev = seenMap[q.id] || { correctCount: 0, lastSeen: 0 };
   seenMap[q.id] = {
@@ -398,12 +487,11 @@ function submitAnswer(q, pickedIds) {
     usedJoker: state.jokerUsedOnCurrent
   });
 
-  // Feedback box
   const fbTitle = $("feedback-title");
   fbTitle.textContent = isCorrect ? "Correct!" : "Not quite!";
   fbTitle.className = `feedback-title ${isCorrect ? "is-correct" : "is-wrong"}`;
 
-	const fbImgWrap = $("feedback-image-wrap");
+  const fbImgWrap = $("feedback-image-wrap");
   const fbImg = $("feedback-image");
   if (q.explanationImage) {
     fbImg.src = q.explanationImage;
@@ -415,10 +503,12 @@ function submitAnswer(q, pickedIds) {
   }
 
   const fbExp = $("feedback-explanation");
-  if (q.explanation) {
-    fbExp.textContent = q.explanation;
+  const cleanExp = typeof q.explanation === "string" ? q.explanation.trim() : "";
+  if (cleanExp) {
+    fbExp.textContent = cleanExp;
     fbExp.classList.remove("hidden");
   } else {
+    fbExp.textContent = "";
     fbExp.classList.add("hidden");
   }
 
@@ -436,7 +526,7 @@ function nextStep() {
   }
 }
 
-/* ---------- Results & Stand Stat Radar ---------- */
+/* ---------- Results, Achievements & Stand Stat Radar ---------- */
 function toStandGrade(ratio) {
   if (ratio >= 0.92) return "A";
   if (ratio >= 0.76) return "B";
@@ -447,26 +537,22 @@ function toStandGrade(ratio) {
 
 function getOverallRank(pct) {
   if (pct >= 0.95) return { letter: "S", title: "Ultimate Lifeform" };
-  if (pct >= 0.85) return { letter: "A", title: "Stand Master" };
-  if (pct >= 0.70) return { letter: "B", title: "Hamon Warrior" };
-  if (pct >= 0.55) return { letter: "C", title: "Passione Recruit" };
-  if (pct >= 0.35) return { letter: "D", title: "Speedwagon Intern" };
-  return { letter: "E", title: "Ordinary Bystander" };
+  if (pct >= 0.85) return { letter: "A", title: "Stardust Crusader" };
+  if (pct >= 0.70) return { letter: "B", title: "Morioh's Golden Heart" };
+  if (pct >= 0.55) return { letter: "C", title: "Passione Capo" };
+  if (pct >= 0.35) return { letter: "D", title: "Green Dolphin Inmate" };
+  return { letter: "E", title: "Speedwagon Intern" };
 }
 
-function computeStandStats() {
+function computeStandStats(effectiveRatio) {
   const log = state.answersLog;
   const total = log.length || 1;
-  const correct = log.filter((x) => x.isCorrect).length;
-  const scoreRatio = correct / total;
 
-  // Hard questions (Tier 3-4)
   const hard = log.filter((x) => (x.question.difficulty || 1) >= 3);
   const precisionRatio = hard.length
     ? hard.filter((x) => x.isCorrect).length / hard.length
-    : scoreRatio;
+    : effectiveRatio;
 
-  // Longest correct streak
   let bestStreak = 0, cur = 0;
   log.forEach((x) => {
     if (x.isCorrect) { cur++; bestStreak = Math.max(bestStreak, cur); }
@@ -474,34 +560,33 @@ function computeStandStats() {
   });
   const staminaRatio = Math.min(1, bestStreak / Math.max(4, total * 0.6));
 
-  // Part coverage accuracy
   const partMap = {};
   log.forEach((x) => {
     x.question.parts.forEach((p) => {
-      if (!partMap[p]) partMap[p] = { ok: 0, total: 0 };
-      partMap[p].total++;
-      if (x.isCorrect) partMap[p].ok++;
+      const key = String(p);
+      if (!partMap[key]) partMap[key] = { ok: 0, total: 0 };
+      partMap[key].total++;
+      if (x.isCorrect) partMap[key].ok++;
     });
   });
   const partAccs = Object.values(partMap).map((v) => v.ok / v.total);
   const rangeRatio = partAccs.length
     ? partAccs.reduce((a, b) => a + b, 0) / partAccs.length
-    : scoreRatio;
+    : effectiveRatio;
 
-  // Easy/Medium + Joker conservation
   const jokersUsed = STARTING_JOKERS - state.jokersLeft;
-  const speedRatio = Math.max(0.15, Math.min(1, scoreRatio + (STARTING_JOKERS - jokersUsed) * 0.08));
+  const speedRatio = Math.max(0.15, Math.min(1, effectiveRatio + (STARTING_JOKERS - jokersUsed) * 0.08));
 
-  // Variety / Multi-select & Visual accuracy
   const special = log.filter((x) => x.question.type === "multi_select" || x.question.image);
   const potentialRatio = special.length
     ? special.filter((x) => x.isCorrect).length / special.length
-    : Math.min(1, scoreRatio + 0.1);
+    : Math.min(1, effectiveRatio + 0.1);
 
   return {
     partMap,
+    bestStreak,
     stats: [
-      { label: "Power", desc: "Overall Score", val: scoreRatio },
+      { label: "Power", desc: "Overall Score", val: effectiveRatio },
       { label: "Speed", desc: "Lifeline Efficiency", val: speedRatio },
       { label: "Range", desc: "Part Breadth", val: rangeRatio },
       { label: "Stamina", desc: `Best Streak (${bestStreak})`, val: staminaRatio },
@@ -509,6 +594,48 @@ function computeStandStats() {
       { label: "Potential", desc: "Visual & Bonus", val: potentialRatio }
     ]
   };
+}
+
+function computeRunAchievements(rawCorrect, total, bestStreak, partMap) {
+  const earned = [];
+
+  if (total > 0 && rawCorrect === total) {
+    earned.push({ icon: "★", title: "Over Heaven", desc: "Flawless 100% run" });
+  }
+  if (bestStreak >= 7) {
+    earned.push({ icon: "◆", title: "Diamond is Unbreakable", desc: `Hit a streak of ${bestStreak} in a row` });
+  }
+  if (state.jokersLeft === STARTING_JOKERS && rawCorrect / (total || 1) >= 0.6) {
+    earned.push({ icon: "✦", title: "True Man's World", desc: "Finished without using a 50/50 lifeline" });
+  }
+
+  // Group 7a + 7m together as Part 7 mastery
+  const masteryBuckets = {};
+  Object.entries(partMap).forEach(([key, val]) => {
+    const groupKey = key === "7a" || key === "7m" ? "7" : key;
+    if (!masteryBuckets[groupKey]) masteryBuckets[groupKey] = { ok: 0, total: 0 };
+    masteryBuckets[groupKey].ok += val.ok;
+    masteryBuckets[groupKey].total += val.total;
+  });
+
+  Object.keys(masteryBuckets)
+    .sort((a, b) => Number(a) - Number(b))
+    .forEach((groupKey) => {
+      const b = masteryBuckets[groupKey];
+      if (b.total >= 2 && b.ok === b.total && PART_MASTERY_TITLES[groupKey]) {
+        const meta = PART_MASTERY_TITLES[groupKey];
+        earned.push({ icon: "♛", title: meta.title, desc: meta.desc });
+      }
+    });
+
+  if (state.harvestFound) {
+    earned.push({ icon: "✧", title: "Shigechi's Stash", desc: "Spotted the hidden Harvest (+1 bonus point)" });
+  }
+  if (state.tetraphobiaTriggered) {
+    earned.push({ icon: "4", title: "Tetraphobia", desc: "Dodged Mista's unlucky number 4" });
+  }
+
+  return earned;
 }
 
 function renderRadarChart(stats) {
@@ -567,33 +694,64 @@ function renderRadarChart(stats) {
 }
 
 function showResults() {
+  resetTheme();
   const total = state.answersLog.length;
-  const correct = state.answersLog.filter((x) => x.isCorrect).length;
-  const pct = total ? correct / total : 0;
-  const rank = getOverallRank(pct);
+  const rawCorrect = state.answersLog.filter((x) => x.isCorrect).length;
+  const bonus = state.harvestFound ? 1 : 0;
+  const effectiveScore = rawCorrect + bonus;
+  const effectiveRatio = total ? Math.min(1, effectiveScore / total) : 0;
+  const rank = getOverallRank(effectiveRatio);
 
   $("res-rank-badge").textContent = rank.letter;
   $("res-rank-title").textContent = rank.title;
-  $("res-score-line").textContent = `${correct} / ${total} Correct (${Math.round(pct * 100)}%)`;
 
-  const { partMap, stats } = computeStandStats();
+  const pctDisplay = Math.round(effectiveRatio * 100);
+  const bonusNote = bonus > 0 ? " · +1 Harvest bonus" : "";
+  $("res-score-line").textContent = `${effectiveScore} / ${total} Correct (${pctDisplay}%)${bonusNote}`;
+
+  // Subtle secret star for personal note
+  $("btn-secret-star").classList.toggle("hidden", effectiveRatio < SECRET_NOTE_MIN_PCT);
+
+  const { partMap, bestStreak, stats } = computeStandStats(effectiveRatio);
   renderRadarChart(stats);
 
+  // Per-run achievements
+  const achievements = computeRunAchievements(rawCorrect, total, bestStreak, partMap);
+  const achPanel = $("achievements-panel");
+  const achList = $("achievements-list");
+  if (achievements.length > 0) {
+    achList.innerHTML = achievements
+      .map(
+        (a) => `
+      <div class="achievement-chip">
+        <span class="achievement-icon" aria-hidden="true">${a.icon}</span>
+        <div>
+          <div class="achievement-title">${a.title}</div>
+          <div class="achievement-desc">${a.desc}</div>
+        </div>
+      </div>`
+      )
+      .join("");
+    achPanel.classList.remove("hidden");
+  } else {
+    achPanel.classList.add("hidden");
+  }
+
   // Per-part breakdown
+  const partOrder = PARTS.map((p) => String(p.id));
   const breakdownEl = $("part-breakdown");
   breakdownEl.innerHTML = "";
   Object.keys(partMap)
-    .map(Number)
-    .sort((a, b) => a - b)
-    .forEach((pNum) => {
-      const meta = getPartMeta(pNum);
-      const { ok, total: pTotal } = partMap[pNum];
+    .sort((a, b) => partOrder.indexOf(a) - partOrder.indexOf(b))
+    .forEach((pKey) => {
+      const meta = getPartMeta(pKey);
+      const { ok, total: pTotal } = partMap[pKey];
       const pPct = Math.round((ok / pTotal) * 100);
       const row = document.createElement("div");
       row.className = "breakdown-row";
       row.innerHTML = `
         <div class="breakdown-meta">
-          <span>Part ${meta.num} · ${meta.name}</span>
+          <span>${meta.label} · ${meta.name}</span>
           <span>${ok}/${pTotal} (${pPct}%)</span>
         </div>
         <div class="breakdown-track">
@@ -633,12 +791,13 @@ function showResults() {
 
   // Save to Run History
   const history = loadJSON(STORAGE_HISTORY, []);
+  const orderedSelected = PARTS.filter((p) => state.selectedParts.has(p.id)).map((p) => p.label);
   history.unshift({
     date: new Date().toLocaleDateString(undefined, { month: "short", day: "numeric" }),
-    score: correct,
+    score: effectiveScore,
     total,
     rank: rank.letter,
-    parts: [...state.selectedParts].sort((a, b) => a - b)
+    parts: orderedSelected
   });
   saveJSON(STORAGE_HISTORY, history.slice(0, 15));
   updateHistoryButton();
@@ -662,7 +821,7 @@ function openHistory() {
       <div class="history-item">
         <div>
           <strong>Rank ${h.rank}</strong> · ${h.score}/${h.total}
-          <div class="history-meta">Parts: ${h.parts.join(", ")}</div>
+          <div class="history-meta">${h.parts.join(", ")}</div>
         </div>
         <span class="history-meta">${h.date}</span>
       </div>`
@@ -676,24 +835,48 @@ function openHistory() {
 function showScreen(id) {
   document.querySelectorAll(".screen").forEach((el) => el.classList.remove("active"));
   $(id).classList.add("active");
+  if (id === "screen-start" || id === "screen-results") resetTheme();
+  syncMenacingLayer(id);
   window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
-function setPartsSelection(nums) {
-  state.selectedParts = new Set(nums);
-  document.querySelectorAll(".part-chip").forEach((btn) => {
-    btn.classList.toggle("selected", state.selectedParts.has(Number(btn.dataset.part)));
-  });
-  updatePoolStatus();
-}
-
 function bindEvents() {
-  $("btn-anime-only").addEventListener("click", () => setPartsSelection([1, 2, 3, 4, 5, 6]));
-  $("btn-all-parts").addEventListener("click", () => setPartsSelection([1, 2, 3, 4, 5, 6, 7, 8]));
+  // Start-screen Menacing gag (tap title 3 times)
+  $("start-title").addEventListener("click", () => {
+    state.titleTapCount++;
+    clearTimeout(state.titleTapTimer);
+    if (state.titleTapCount >= 3) {
+      state.titleTapCount = 0;
+      state.menacingEnabled = !state.menacingEnabled;
+      syncMenacingLayer("screen-start");
+    } else {
+      state.titleTapTimer = setTimeout(() => { state.titleTapCount = 0; }, 1400);
+    }
+  });
 
-  $("toggle-manga").addEventListener("change", (e) => {
-    state.includeManga = e.target.checked;
-    updatePoolStatus();
+  // Hidden Harvest Easter egg
+  $("btn-harvest").addEventListener("click", () => {
+    if (state.harvestFound) return;
+    state.harvestFound = true;
+    $("btn-harvest").classList.add("hidden");
+    showToast("Harvest found a spare point! (+1)");
+  });
+
+  // Mista's Tetraphobia Easter egg (tap "4 / 20" on Question 4)
+  $("q-counter").addEventListener("click", () => {
+    if (state.currentIndex === 3 && !state.tetraphobiaTriggered) {
+      state.tetraphobiaTriggered = true;
+      $("q-counter").textContent = `3.5 / ${state.runQuestions.length}`;
+      showToast("Number 4 is bad luck! Skipping it...");
+    }
+  });
+
+  // Secret note star on Results screen
+  $("btn-secret-star").addEventListener("click", () => {
+    $("secret-modal").classList.remove("hidden");
+  });
+  $("btn-close-secret").addEventListener("click", () => {
+    $("secret-modal").classList.add("hidden");
   });
 
   $("btn-start").addEventListener("click", startQuiz);
@@ -703,7 +886,6 @@ function bindEvents() {
     submitAnswer(q, [...state.multiSelected]);
   });
   $("btn-next").addEventListener("click", nextStep);
-  $("btn-quit").addEventListener("click", () => showScreen("screen-start"));
   $("btn-play-again").addEventListener("click", startQuiz);
   $("btn-home").addEventListener("click", () => showScreen("screen-start"));
 

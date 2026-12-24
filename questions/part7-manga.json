@@ -1,0 +1,160 @@
+[
+  {
+    "id": "p7m-01",
+    "parts": ["7m"],
+    "difficulty": 1,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-gyro.jpg",
+    "imageSource": "jojo:Gyro Zeppeli",
+    "question": "During a campfire break, Gyro tries to invent a smash-hit song for Europe. What ridiculously catchy Italian food chorus does he sing to a baffled Johnny?",
+    "options": [
+      { "id": "a", "text": "\"Pasta Carbonara\"" },
+      { "id": "b", "text": "\"Pizza Mozzarella\"" },
+      { "id": "c", "text": "\"Gelato Pistachio\"" },
+      { "id": "d", "text": "\"Lasagna Bolognese\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "Gyro's nonsensical \"Pizza Mozzarella, rella rella rella\" earworm somehow makes Johnny earnestly say he thinks it will be a huge hit in Europe."
+  },
+  {
+    "id": "p7m-02",
+    "parts": ["7m"],
+    "difficulty": 1,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-valentine.jpg",
+    "imageSource": "jojo:Funny Valentine",
+    "question": "What is the full name of President Funny Valentine's dimension-hopping Stand (shortened to D4C)?",
+    "options": [
+      { "id": "a", "text": "Dirty Deeds Done Dirt Cheap" },
+      { "id": "b", "text": "Dancing Days Done Deeply Cold" },
+      { "id": "c", "text": "Devils Dance Down Deep Canyons" },
+      { "id": "d", "text": "Double Destiny Dual Crown" }
+    ],
+    "correct": ["a"],
+    "explanation": "Named after the classic AC/DC song and album, D4C lets Valentine slip between parallel universes by pressing himself between any two objects."
+  },
+  {
+    "id": "p7m-03",
+    "parts": ["7m"],
+    "difficulty": 2,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-ringo.jpg",
+    "imageSource": "jojo:Ringo Roadagain",
+    "question": "What iconic line does the honorable gunslinger Ringo Roadagain say to welcome challengers into a true duel?",
+    "options": [
+      { "id": "a", "text": "\"Draw your fate.\"" },
+      { "id": "b", "text": "\"Welcome to the True Man's World.\"" },
+      { "id": "c", "text": "\"Time waits for no cowboy.\"" },
+      { "id": "d", "text": "\"Six seconds is all I need.\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "Using his Stand Mandom to rewind time by six seconds, Ringo seeks worthy opponents who possess the resolve of a \"True Man.\""
+  },
+  {
+    "id": "p7m-04",
+    "parts": ["7m"],
+    "difficulty": 2,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "To unlock the true power of the Spin in Stage 5, Gyro teaches Johnny to search the natural world around them for what mathematical shape?",
+    "options": [
+      { "id": "a", "text": "The Fibonacci Star" },
+      { "id": "b", "text": "The Golden Rectangle" },
+      { "id": "c", "text": "The Infinite Spiral" },
+      { "id": "d", "text": "The Sacred Triangle" }
+    ],
+    "correct": ["b"],
+    "explanation": "From seashells to tree branches to his own belt buckle, spotting the Golden Rectangle in nature allows a Spin user to approach infinite rotational energy."
+  },
+  {
+    "id": "p7m-05",
+    "parts": ["7m"],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-johnny.jpg",
+    "imageSource": "jojo:Johnny Joestar",
+    "question": "\"Johnny\" is actually just a nickname. What is Johnny Joestar's real birth name, revealed midway through the manga?",
+    "options": [
+      { "id": "a", "text": "Joseph Joestar" },
+      { "id": "b", "text": "Jonathan Joestar" },
+      { "id": "c", "text": "Johnathan Steel" },
+      { "id": "d", "text": "George Joestar" }
+    ],
+    "correct": ["b"],
+    "explanation": "Revealed in Chapter 42, Johnny's real name is Jonathan Joestar, mirroring the very first JoJo from Phantom Blood."
+  },
+  {
+    "id": "p7m-06",
+    "parts": ["7m"],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "In the eerie Sugar Mountain arc, Johnny and Gyro receive priceless treasures and Corpse Parts from a cursed spring, on what strict condition?",
+    "options": [
+      { "id": "a", "text": "They cannot speak a single word until sunrise" },
+      { "id": "b", "text": "They must spend or trade away everything they received before sunset (without throwing it away or giving it for free)" },
+      { "id": "c", "text": "They must ride 100 miles without stopping" },
+      { "id": "d", "text": "They must defeat the guardian of the tree in a duel" }
+    ],
+    "correct": ["b"],
+    "explanation": "Anyone who still holds even a single coin of the tree's gifts at sunset is absorbed into the tree as its next guardian."
+  },
+  {
+    "id": "p7m-07",
+    "parts": ["7m"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-gyro.jpg",
+    "imageSource": "jojo:Gyro Zeppeli",
+    "question": "Late in Steel Ball Run, Gyro and Johnny trade personal secrets. What does Gyro reveal to be his real birth name?",
+    "options": [
+      { "id": "a", "text": "Will Anthonio Zeppeli" },
+      { "id": "b", "text": "Julius Caesar Zeppeli" },
+      { "id": "c", "text": "Marco Antonio Zeppeli" },
+      { "id": "d", "text": "Gregorio Caesar Zeppeli" }
+    ],
+    "correct": ["b"],
+    "explanation": "In Chapter 76, Gyro confesses that his real name is Julius Caesar Zeppeli, combining a nod to Part 2's Caesar with the Roman general himself."
+  },
+  {
+    "id": "p27m-acdc",
+    "parts": [2, "7m"],
+    "difficulty": 3,
+    "type": "multi_select",
+    "category": "music",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/band-acdc.jpg",
+    "imageSource": "wiki:AC/DC",
+    "question": "Select ALL JoJo characters or Stands below whose names directly reference the rock band shown above (AC/DC):",
+    "options": [
+      { "id": "a", "text": "Esidisi", "image": "images/p2-esidisi.jpg", "imageSource": "jojo:Esidisi" },
+      { "id": "b", "text": "Dirty Deeds Done Dirt Cheap (D4C)", "image": "images/p7-d4c.jpg", "imageSource": "jojo:Dirty Deeds Done Dirt Cheap" },
+      { "id": "c", "text": "Killer Queen", "image": "images/p4-killer-queen.jpg", "imageSource": "jojo:Killer Queen" },
+      { "id": "d", "text": "Wamuu", "image": "images/p2-wamuu.jpg", "imageSource": "jojo:Wamuu" }
+    ],
+    "correct": ["a", "b"],
+    "explanation": "Esidisi (Part 2) sounds out AC/DC phonetically, and Funny Valentine's Stand Dirty Deeds Done Dirt Cheap (Part 7) is named after AC/DC's 1976 hit song and album."
+  }
+]

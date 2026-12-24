@@ -1,0 +1,341 @@
+[
+  {
+    "id": "p4-01",
+    "parts": [4],
+    "difficulty": 1,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-josuke.jpg",
+    "imageSource": "jojo:Josuke Higashikata",
+    "question": "What is the fastest guaranteed way to send the normally friendly Josuke Higashikata into an unstoppable blind rage?",
+    "options": [
+      { "id": "a", "text": "Stealing his lunch" },
+      { "id": "b", "text": "Insulting his hairstyle" },
+      { "id": "c", "text": "Making fun of his height" },
+      { "id": "d", "text": "Teasing him about his mother" }
+    ],
+    "correct": ["b"],
+    "explanation": "Josuke is one of the most laid-back JoJos in the series, unless anyone makes even a slight comment about his pompadour."
+  },
+  {
+    "id": "p4-02",
+    "parts": [4],
+    "difficulty": 1,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-rohan.jpg",
+    "imageSource": "jojo:Rohan Kishibe",
+    "question": "When Highway Star tries to bargain for his life in exchange for Josuke, what blunt line does Rohan Kishibe famously deliver?",
+    "options": [
+      { "id": "a", "text": "\"Try me.\"" },
+      { "id": "b", "text": "\"But I refuse.\"" },
+      { "id": "c", "text": "\"Not happening.\"" },
+      { "id": "d", "text": "\"Drop dead.\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "Rohan's proud \"But I refuse.\" (\"Daga kotowaru.\", often shortened to \"I refuse.\" in subtitles) is one of the most quoted and memed lines in all of JoJo."
+  },
+  {
+    "id": "p4-03",
+    "parts": [4],
+    "difficulty": 1,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-tonio.jpg",
+    "imageSource": "jojo:Tonio Trussardi",
+    "question": "Why does Josuke panic when Okuyasu starts crying buckets, shedding giant balls of dead skin, and popping out a bad tooth at Trattoria Trussardi?",
+    "options": [
+      { "id": "a", "text": "He thinks Okuyasu is allergic to mozzarella" },
+      { "id": "b", "text": "He thinks chef Tonio is poisoning them with an enemy Stand" },
+      { "id": "c", "text": "He thinks they ate spoiled shellfish" },
+      { "id": "d", "text": "He thinks Okuyasu is faking it to dodge the bill" }
+    ],
+    "correct": ["b"],
+    "explanation": "It turns out Tonio is completely harmless and simply uses his Stand, Pearl Jam, to make ridiculously healthy Italian food."
+  },
+  {
+    "id": "p4-04",
+    "parts": [4],
+    "difficulty": 1,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-kira.jpg",
+    "imageSource": "jojo:Yoshikage Kira",
+    "question": "What unsettling obsession drives Morioh's quiet, unassuming salaryman, Yoshikage Kira?",
+    "options": [
+      { "id": "a", "text": "Collecting people's eyes" },
+      { "id": "b", "text": "Severed women's hands" },
+      { "id": "c", "text": "Stealing antique watches" },
+      { "id": "d", "text": "Preserving human voices" }
+    ],
+    "correct": ["b"],
+    "explanation": "Kira claims he just wants a quiet life, except for his compulsion to murder women and carry around their severed hands as \"girlfriends.\""
+  },
+  {
+    "id": "p4-05",
+    "parts": [4],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p4-josuke.jpg",
+    "explanationImageSource": "jojo:Josuke Higashikata",
+    "question": "Josuke decorates his dark school uniform jacket with gold pins. Which pair of large symbols sits on the left and right sides of his chest?",
+    "options": [
+      { "id": "a", "text": "A lightning bolt and a crown" },
+      { "id": "b", "text": "A heart and a peace sign" },
+      { "id": "c", "text": "A star and a horseshoe" },
+      { "id": "d", "text": "A skull and a rose" }
+    ],
+    "correct": ["b"],
+    "explanation": "Josuke wears a heart and a peace sign on his chest (plus smaller hearts and a Prince-inspired anchor on his collar), reflecting his kind-hearted nature."
+  },
+  {
+    "id": "p4-06",
+    "parts": [4],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p4-kira.jpg",
+    "explanationImageSource": "jojo:Yoshikage Kira",
+    "question": "What distinctive repeating pattern is printed across Yoshikage Kira's signature purple necktie?",
+    "options": [
+      { "id": "a", "text": "Tiny pocket watches" },
+      { "id": "b", "text": "Cat-eared skulls" },
+      { "id": "c", "text": "Golden roses" },
+      { "id": "d", "text": "Black chess pieces" }
+    ],
+    "correct": ["b"],
+    "explanation": "Kira's tie is patterned with stylized cat-eared skulls matching his Stand, Killer Queen, and Bandai has even sold official silk replicas of it."
+  },
+  {
+    "id": "p4-07",
+    "parts": [4],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p4-rohan.jpg",
+    "explanationImageSource": "jojo:Rohan Kishibe",
+    "question": "Even though Rohan Kishibe constantly swaps into new high-fashion outfits, what artist-themed earrings does he wear in every appearance?",
+    "options": [
+      { "id": "a", "text": "Tiny paintbrushes" },
+      { "id": "b", "text": "Fountain pen nibs" },
+      { "id": "c", "text": "Miniature scissors" },
+      { "id": "d", "text": "Rolled-up manga scrolls" }
+    ],
+    "correct": ["b"],
+    "explanation": "Alongside his serrated green headband, Rohan's gold fountain pen-nib earrings are his permanent signature accessory."
+  },
+  {
+    "id": "p4-08",
+    "parts": [4],
+    "difficulty": 2,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What is Josuke Higashikata's surprisingly awkward family relationship to Jotaro Kujo?",
+    "options": [
+      { "id": "a", "text": "Josuke is Jotaro's younger cousin" },
+      { "id": "b", "text": "Josuke is Jotaro's uncle" },
+      { "id": "c", "text": "Josuke is Jotaro's half-brother" },
+      { "id": "d", "text": "Josuke is Jotaro's nephew" }
+    ],
+    "correct": ["b"],
+    "explanation": "Because Josuke is Joseph Joestar's illegitimate son, the 16-year-old high schooler is technically the uncle of 28-year-old Jotaro!"
+  },
+  {
+    "id": "p4-09",
+    "parts": [4],
+    "difficulty": 3,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p4-okuyasu.jpg",
+    "explanationImageSource": "jojo:Okuyasu Nijimura",
+    "question": "What currency symbols and bold English word decorate Okuyasu Nijimura's custom school uniform?",
+    "options": [
+      { "id": "a", "text": "A crown, a star, and \"KING\"" },
+      { "id": "b", "text": "Dollar signs, yen signs, and \"BILLION\"" },
+      { "id": "c", "text": "Hearts, diamonds, and \"LUCKY\"" },
+      { "id": "d", "text": "Lightning bolts and \"THUNDER\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "Okuyasu's jacket features gold dollar and yen pins along with the word \"BILLION,\" a nod to the kanji in his name (\"Oku\" means hundred million)."
+  },
+  {
+    "id": "p4-10",
+    "parts": [4],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-shigechi.jpg",
+    "imageSource": "jojo:Shigekiyo Yangu",
+    "question": "What is the name of the Morioh bakery whose lunch bag triggers the fateful mix-up between Shigechi and Yoshikage Kira?",
+    "options": [
+      { "id": "a", "text": "Morioh Boulangerie" },
+      { "id": "b", "text": "St. Gentleman" },
+      { "id": "c", "text": "Kameyu Bakery" },
+      { "id": "d", "text": "Cafe Deux Magots" }
+    ],
+    "correct": ["b"],
+    "explanation": "Shigechi grabs Kira's St. Gentleman sandwich bag by mistake, not realizing it holds a severed hand instead of a pork cutlet sandwich."
+  },
+  {
+    "id": "p4-11",
+    "parts": [4],
+    "difficulty": 3,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "During his famous \"quiet life\" monologue, what nightly routine does Yoshikage Kira say he always does before going to bed at 11 PM?",
+    "options": [
+      { "id": "a", "text": "Reads the newspaper and drinks green tea" },
+      { "id": "b", "text": "Drinks a glass of warm milk and does 20 minutes of stretches" },
+      { "id": "c", "text": "Listens to vinyl records and writes in a diary" },
+      { "id": "d", "text": "Takes a cold shower and polishes his shoes" }
+    ],
+    "correct": ["b"],
+    "explanation": "Kira insists this exact routine lets him sleep \"just like a baby,\" waking up without any fatigue or stress."
+  },
+  {
+    "id": "p4-12",
+    "parts": [4],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-mikitaka.jpg",
+    "imageSource": "jojo:Mikitaka Hazekura",
+    "question": "What everyday sound gives the self-proclaimed alien Mikitaka Hazekura terrible hives and makes him lose control of his shapeshifting?",
+    "options": [
+      { "id": "a", "text": "Barking dogs" },
+      { "id": "b", "text": "Sirens" },
+      { "id": "c", "text": "Church bells" },
+      { "id": "d", "text": "Clapping hands" }
+    ],
+    "correct": ["b"],
+    "explanation": "Any siren (like an ambulance or fire truck) triggers Mikitaka's bizarre allergy, nearly blowing his disguise as Josuke's loaded dice."
+  },
+  {
+    "id": "p4-13",
+    "parts": [4],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What is the title of the hit Weekly Shonen Jump manga series written and drawn by Rohan Kishibe?",
+    "options": [
+      { "id": "a", "text": "Morioh Mysteries" },
+      { "id": "b", "text": "Pink Dark Boy" },
+      { "id": "c", "text": "Heaven's Sketch" },
+      { "id": "d", "text": "Crimson Alley" }
+    ],
+    "correct": ["b"],
+    "explanation": "Rohan's serialized hit Pink Dark Boy made him rich and famous by age 20, and Koichi is a huge fan."
+  },
+  {
+    "id": "p4-14",
+    "parts": [4],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What is the name of Yoshikage Kira's first murder victim, whose ghost guards Morioh's hidden alley alongside her dog Arnold?",
+    "options": [
+      { "id": "a", "text": "Yukako Yamagishi" },
+      { "id": "b", "text": "Reimi Sugimoto" },
+      { "id": "c", "text": "Aya Tsuji" },
+      { "id": "d", "text": "Shinobu Kawajiri" }
+    ],
+    "correct": ["b"],
+    "explanation": "Reimi was killed 15 years before Part 4 begins, after saving a four-year-old Rohan Kishibe by pushing him out a window."
+  },
+  {
+    "id": "p4-15",
+    "parts": [4],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Why does Josuke wear his signature pompadour hairstyle and defend it so fiercely?",
+    "options": [
+      { "id": "a", "text": "His grandfather wore the exact same cut" },
+      { "id": "b", "text": "A bloodied teenage stranger with that hairstyle saved him during a snowstorm when he was a sick child" },
+      { "id": "c", "text": "It was his favorite rock star's signature look" },
+      { "id": "d", "text": "He made a lifelong promise to his mother" }
+    ],
+    "correct": ["b"],
+    "explanation": "When Josuke was dying of a Stand fever as a little boy, an injured delinquent with a pompadour pushed his mother's stuck car out of the snow so they could reach the hospital."
+  },
+  {
+    "id": "p4-16",
+    "parts": [4],
+    "difficulty": 4,
+    "type": "multi_select",
+    "category": "music",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Select ALL Part 4 Stands below that are named after a song or album by the rock band Pink Floyd:",
+    "options": [
+      { "id": "a", "text": "Crazy Diamond", "image": "images/p4-crazy-diamond.jpg", "imageSource": "jojo:Crazy Diamond" },
+      { "id": "b", "text": "Echoes", "image": "images/p4-echoes.jpg", "imageSource": "jojo:Echoes" },
+      { "id": "c", "text": "Atom Heart Father", "image": "images/p4-atom-heart-father.jpg", "imageSource": "jojo:Atom Heart Father" },
+      { "id": "d", "text": "Red Hot Chili Pepper", "image": "images/p4-rhcp.jpg", "imageSource": "jojo:Red Hot Chili Pepper" }
+    ],
+    "correct": ["a", "b", "c"],
+    "explanation": "Crazy Diamond (\"Shine On You Crazy Diamond\"), Echoes (\"Echoes\"), and Atom Heart Father (the album Atom Heart Mother) are all Pink Floyd nods. Red Hot Chili Pepper is named after the band Red Hot Chili Peppers."
+  },
+  {
+    "id": "p4-m1",
+    "parts": [4],
+    "difficulty": 3,
+    "type": "single",
+    "category": "fashion",
+    "mangaOnly": true,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p4-rohan.jpg",
+    "explanationImageSource": "jojo:Rohan Kishibe",
+    "question": "Which luxury Italian fashion house collaborated with Hirohiko Araki for an official Rohan Kishibe manga one-shot?",
+    "options": [
+      { "id": "a", "text": "Prada" },
+      { "id": "b", "text": "Versace" },
+      { "id": "c", "text": "Gucci" },
+      { "id": "d", "text": "Balenciaga" }
+    ],
+    "correct": ["c"],
+    "explanation": "Araki created Rohan Goes to Gucci in 2011 for Gucci's 90th anniversary, dressing Rohan and other characters in real Gucci collections."
+  }
+]

@@ -1,0 +1,601 @@
+[
+  {
+    "id": "name-p1",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-speedwagon.jpg",
+    "imageSource": "jojo:Robert E. O. Speedwagon",
+    "question": "Everyone knows him as \"Robert E. O. Speedwagon.\" What does the \"E.\" in his name stand for?",
+    "options": [
+      { "id": "a", "text": "Edmund" },
+      { "id": "b", "text": "Edward" },
+      { "id": "c", "text": "Ernest" },
+      { "id": "d", "text": "Edgar" }
+    ],
+    "correct": ["b"],
+    "explanation": "His full name is Robert Edward O. Speedwagon. Araki never actually revealed what the \"O.\" stands for."
+  },
+  {
+    "id": "name-p2",
+    "parts": [2],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-smokey.jpg",
+    "imageSource": "jojo:Smokey Brown",
+    "question": "Everyone knows the pickpocket boy Joseph befriends in New York as \"Smokey,\" who later becomes a mayor in Georgia. What is his last name?",
+    "options": [
+      { "id": "a", "text": "Smith" },
+      { "id": "b", "text": "Brown" },
+      { "id": "c", "text": "Green" },
+      { "id": "d", "text": "Jackson" }
+    ],
+    "correct": ["b"],
+    "explanation": "Smokey Brown's name is a nod to soul legends Smokey Robinson and James Brown."
+  },
+  {
+    "id": "name-p3a",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Jotaro Kujo's father is never shown on screen because he is always away on tour as a famous jazz musician. What is his name?",
+    "options": [
+      { "id": "a", "text": "Haruo Kujo" },
+      { "id": "b", "text": "Sadao Kujo" },
+      { "id": "c", "text": "Kenji Kujo" },
+      { "id": "d", "text": "Taro Kujo" }
+    ],
+    "correct": ["b"],
+    "explanation": "Sadao Kujo is a jazz saxophonist whose name references real-life Japanese jazz saxophonist Sadao Watanabe."
+  },
+  {
+    "id": "name-p3b",
+    "parts": [3],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-forever.jpg",
+    "imageSource": "jojo:Forever",
+    "question": "The cigarette-smoking, magazine-reading orangutan who captains the giant freighter Stand Strength actually has a name. What is it?",
+    "options": [
+      { "id": "a", "text": "Forever" },
+      { "id": "b", "text": "Monkey" },
+      { "id": "c", "text": "Captain" },
+      { "id": "d", "text": "Silver" }
+    ],
+    "correct": ["a"],
+    "explanation": "The orangutan's name is Forever, making him one of the strangest Stand users in Stardust Crusaders."
+  },
+  {
+    "id": "name-p4",
+    "parts": [4],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-shigechi.jpg",
+    "imageSource": "jojo:Shigekiyo Yangu",
+    "question": "Everyone in Morioh calls the spiky-headed Harvest user \"Shigechi.\" What is his actual full name?",
+    "options": [
+      { "id": "a", "text": "Shigeru Yamagishi" },
+      { "id": "b", "text": "Shigekiyo Yangu" },
+      { "id": "c", "text": "Shigeo Kobayashi" },
+      { "id": "d", "text": "Shigehiro Oyanagi" }
+    ],
+    "correct": ["b"],
+    "explanation": "\"Shigechi\" is just a nickname for Shigekiyo Yangu (a nod to AC/DC brothers Angus and Malcolm Young)."
+  },
+  {
+    "id": "name-p5",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-coco-jumbo.jpg",
+    "imageSource": "jojo:Coco Jumbo",
+    "question": "What is the official name of the key-carrying Passione turtle whose Stand, Mr. President, hides Bucciarati's team inside a cozy furnished room?",
+    "options": [
+      { "id": "a", "text": "Tarta" },
+      { "id": "b", "text": "Coco Jumbo" },
+      { "id": "c", "text": "Tortellini" },
+      { "id": "d", "text": "Signore Verde" }
+    ],
+    "correct": ["b"],
+    "explanation": "Coco Jumbo is named after the 1996 Eurodance hit \"Coco Jamboo\" by Mr. President."
+  },
+  {
+    "id": "name-p6",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-weather-report.jpg",
+    "imageSource": "jojo:Weather Report",
+    "question": "Before losing his memories and going solely by his Stand's name, Weather Report was raised under what adoptive name?",
+    "options": [
+      { "id": "a", "text": "Wes Bluemarine" },
+      { "id": "b", "text": "West Coast" },
+      { "id": "c", "text": "Wesley Storm" },
+      { "id": "d", "text": "Walter Marine" }
+    ],
+    "correct": ["a"],
+    "explanation": "Born Domenico Pucci, he grew up as Wes Bluemarine after being secretly swapped at birth (referencing the Italian fashion brand Blumarine)."
+  },
+  {
+    "id": "food-p5a",
+    "parts": [5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-fugo.jpg",
+    "imageSource": "jojo:Pannacotta Fugo",
+    "question": "Like most Golden Wind characters, Fugo's first name is an Italian dish. What kind of food is panna cotta?",
+    "options": [
+      { "id": "a", "text": "A creamy tomato pasta sauce" },
+      { "id": "b", "text": "A sweetened cream pudding dessert" },
+      { "id": "c", "text": "A cured pork sausage" },
+      { "id": "d", "text": "A crispy fried rice ball" }
+    ],
+    "correct": ["b"],
+    "explanation": "Panna cotta literally means \"cooked cream\" in Italian and is a classic chilled pudding dessert."
+  },
+  {
+    "id": "food-p5b",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-prosciutto.jpg",
+    "imageSource": "jojo:Prosciutto",
+    "question": "Assassination squad partners Prosciutto and Pesci fight Bruno's team aboard the speeding train to Florence. What do their names mean in Italian?",
+    "options": [
+      { "id": "a", "text": "Cheese and bread" },
+      { "id": "b", "text": "Ham and fish" },
+      { "id": "c", "text": "Garlic and pepper" },
+      { "id": "d", "text": "Wine and ice" }
+    ],
+    "correct": ["b"],
+    "explanation": "Prosciutto is dry-cured Italian ham, and Pesci is the plural of pesce (fish)."
+  },
+  {
+    "id": "food-p5c",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-ghiaccio.jpg",
+    "imageSource": "jojo:Ghiaccio",
+    "question": "The hot-tempered assassin Ghiaccio uses the freezing Stand White Album to skate across Venice's highway. Fittingly, what does \"ghiaccio\" mean in Italian?",
+    "options": [
+      { "id": "a", "text": "Snow" },
+      { "id": "b", "text": "Ice" },
+      { "id": "c", "text": "Frostbite" },
+      { "id": "d", "text": "Mint" }
+    ],
+    "correct": ["b"],
+    "explanation": "Ghiaccio literally translates to \"ice,\" matching both his freezing Stand and his ironic habit of flying into boiling rages over idioms."
+  },
+  {
+    "id": "stand-id-p3a",
+    "parts": [3],
+    "difficulty": 1,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-silver-chariot.jpg",
+    "imageSource": "jojo:Silver Chariot",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Star Platinum" },
+      { "id": "b", "text": "Silver Chariot" },
+      { "id": "c", "text": "Hierophant Green" },
+      { "id": "d", "text": "Magician's Red" }
+    ],
+    "correct": ["b"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p3b",
+    "parts": [3],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-hierophant-green.jpg",
+    "imageSource": "jojo:Hierophant Green",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Hermit Purple" },
+      { "id": "b", "text": "Hierophant Green" },
+      { "id": "c", "text": "The Fool" },
+      { "id": "d", "text": "Cream" }
+    ],
+    "correct": ["b"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p3c",
+    "parts": [3],
+    "difficulty": 1,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-magicians-red.jpg",
+    "imageSource": "jojo:Magician's Red",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Star Platinum" },
+      { "id": "b", "text": "Magician's Red" },
+      { "id": "c", "text": "The World" },
+      { "id": "d", "text": "Silver Chariot" }
+    ],
+    "correct": ["b"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p3d",
+    "parts": [3],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-the-fool.jpg",
+    "imageSource": "jojo:The Fool",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "The Fool" },
+      { "id": "b", "text": "Cream" },
+      { "id": "c", "text": "Anubis" },
+      { "id": "d", "text": "Geb" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p4a",
+    "parts": [4],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-the-hand.jpg",
+    "imageSource": "jojo:The Hand",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Crazy Diamond (Shining Diamond)" },
+      { "id": "b", "text": "The Hand" },
+      { "id": "c", "text": "Heaven's Door" },
+      { "id": "d", "text": "Bad Company (Worse Company)" }
+    ],
+    "correct": ["b"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p4b",
+    "parts": [4],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-heavens-door.jpg",
+    "imageSource": "jojo:Heaven's Door",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Echoes (Reverb)" },
+      { "id": "b", "text": "Heaven's Door" },
+      { "id": "c", "text": "Harvest" },
+      { "id": "d", "text": "Killer Queen (Deadly Queen)" }
+    ],
+    "correct": ["b"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p4c",
+    "parts": [4],
+    "difficulty": 1,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-killer-queen.jpg",
+    "imageSource": "jojo:Killer Queen",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Killer Queen (Deadly Queen)" },
+      { "id": "b", "text": "Crazy Diamond (Shining Diamond)" },
+      { "id": "c", "text": "Red Hot Chili Pepper (Chili Pepper)" },
+      { "id": "d", "text": "Highway Star (Highway Go Go)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p4d",
+    "parts": [4],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p4-crazy-diamond.jpg",
+    "imageSource": "jojo:Crazy Diamond",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Crazy Diamond (Shining Diamond)" },
+      { "id": "b", "text": "Echoes (Reverb)" },
+      { "id": "c", "text": "Bad Company (Worse Company)" },
+      { "id": "d", "text": "Killer Queen (Deadly Queen)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p4e",
+    "parts": [4],
+    "difficulty": 3,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-highway-star.jpg",
+    "imageSource": "jojo:Highway Star",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Highway Star (Highway Go Go)" },
+      { "id": "b", "text": "Red Hot Chili Pepper (Chili Pepper)" },
+      { "id": "c", "text": "Surface (Show Off)" },
+      { "id": "d", "text": "Enigma (Misterioso)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p5a",
+    "parts": [5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-gold-experience.jpg",
+    "imageSource": "jojo:Gold Experience",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Gold Experience (Golden Wind)" },
+      { "id": "b", "text": "Sticky Fingers (Zipper Man)" },
+      { "id": "c", "text": "Moody Blues (Moody Jazz)" },
+      { "id": "d", "text": "Purple Haze (Purple Smoke)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p5b",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-purple-haze.jpg",
+    "imageSource": "jojo:Purple Haze",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "King Crimson (Emperor Crimson)" },
+      { "id": "b", "text": "Purple Haze (Purple Smoke)" },
+      { "id": "c", "text": "Spice Girl (Spicy Lady)" },
+      { "id": "d", "text": "Black Sabbath (Shadow Sabbath)" }
+    ],
+    "correct": ["b"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p5c",
+    "parts": [5],
+    "difficulty": 1,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-sticky-fingers.jpg",
+    "imageSource": "jojo:Sticky Fingers",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Sticky Fingers (Zipper Man)" },
+      { "id": "b", "text": "Gold Experience (Golden Wind)" },
+      { "id": "c", "text": "Moody Blues (Moody Jazz)" },
+      { "id": "d", "text": "Aerosmith (Li'l Bomber)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p5d",
+    "parts": [5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-king-crimson.jpg",
+    "imageSource": "jojo:King Crimson",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "King Crimson (Emperor Crimson)" },
+      { "id": "b", "text": "Sticky Fingers (Zipper Man)" },
+      { "id": "c", "text": "Black Sabbath (Shadow Sabbath)" },
+      { "id": "d", "text": "Spice Girl (Spicy Lady)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p5e",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-moody-blues.jpg",
+    "imageSource": "jojo:Moody Blues",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Moody Blues (Moody Jazz)" },
+      { "id": "b", "text": "Purple Haze (Purple Smoke)" },
+      { "id": "c", "text": "Green Day (Green Tea)" },
+      { "id": "d", "text": "White Album (White Ice)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p6a",
+    "parts": [6],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-stone-free.jpg",
+    "imageSource": "jojo:Stone Free",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Kiss (Smack)" },
+      { "id": "b", "text": "Stone Free (Stone Ocean)" },
+      { "id": "c", "text": "Diver Down (Diver Drive)" },
+      { "id": "d", "text": "Whitesnake (Pale Snake)" }
+    ],
+    "correct": ["b"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p6b",
+    "parts": [6],
+    "difficulty": 3,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-whitesnake.jpg",
+    "imageSource": "jojo:Whitesnake",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "C-Moon (See Moon)" },
+      { "id": "b", "text": "Whitesnake (Pale Snake)" },
+      { "id": "c", "text": "Made in Heaven (Maiden Heaven)" },
+      { "id": "d", "text": "Foo Fighters (F.F.)" }
+    ],
+    "correct": ["b"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p6c",
+    "parts": [6],
+    "difficulty": 3,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-diver-down.jpg",
+    "imageSource": "jojo:Diver Down",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Diver Down (Diver Drive)" },
+      { "id": "b", "text": "Kiss (Smack)" },
+      { "id": "c", "text": "Stone Free (Stone Ocean)" },
+      { "id": "d", "text": "Weather Report (Weather Forecast)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p6d",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-c-moon.jpg",
+    "imageSource": "jojo:C-Moon",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "C-Moon (See Moon)" },
+      { "id": "b", "text": "Made in Heaven (Maiden Heaven)" },
+      { "id": "c", "text": "Whitesnake (Pale Snake)" },
+      { "id": "d", "text": "Jumpin' Jack Flash (Jumpin' Jack Spark)" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p7a",
+    "parts": ["7a"],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/stand-tusk.jpg",
+    "imageSource": "jojo:Tusk",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Tusk" },
+      { "id": "b", "text": "Scary Monsters" },
+      { "id": "c", "text": "Hey Ya!" },
+      { "id": "d", "text": "Oh! Lonesome Me" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  },
+  {
+    "id": "stand-id-p7m",
+    "parts": ["7m"],
+    "difficulty": 2,
+    "type": "single",
+    "category": "stands",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-d4c.jpg",
+    "imageSource": "jojo:Dirty Deeds Done Dirt Cheap",
+    "question": "What is this Stand's name?",
+    "options": [
+      { "id": "a", "text": "Dirty Deeds Done Dirt Cheap (Filthy Acts at a Reasonable Price)" },
+      { "id": "b", "text": "Ball Breaker" },
+      { "id": "c", "text": "Mandom" },
+      { "id": "d", "text": "Catch the Rainbow" }
+    ],
+    "correct": ["a"],
+    "explanation": ""
+  }
+]

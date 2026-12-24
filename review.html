@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Reviewer · ジョジョの奇妙なクイズ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <style>
+    .review-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .review-title {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 1.4rem;
+      color: var(--gold);
+    }
+    .asset-strip {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+    .asset-card {
+      background: rgba(255, 255, 255, 0.03);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+    }
+    .asset-card img {
+      width: 42px;
+      height: 42px;
+      object-fit: contain;
+      background: #0d0e15;
+      border-radius: 6px;
+      flex-shrink: 0;
+    }
+    .asset-status-ok { color: var(--correct); font-weight: 700; }
+    .asset-status-bad { color: var(--wrong); font-weight: 700; }
+
+    .file-chip.has-error {
+      border-color: var(--wrong) !important;
+      background: rgba(224, 90, 109, 0.14) !important;
+      color: #f7a1ae !important;
+    }
+    .filter-select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.9rem;
+      font-family: inherit;
+    }
+    .summary-line {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin: 10px 0 14px;
+    }
+
+    /* Review Screen Controls */
+    .review-topbar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .jump-select {
+      flex: 1;
+      min-width: 0;
+      padding: 8px 10px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.84rem;
+      font-family: inherit;
+    }
+    .flag-btn {
+      padding: 8px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .flag-btn.flagged {
+      border-color: var(--wrong);
+      background: rgba(224, 90, 109, 0.2);
+      color: #ff99a8;
+    }
+
+    .meta-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid var(--border);
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-bottom: 12px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    }
+    .meta-bar strong { color: var(--text); }
+
+    .missing-img-box {
+      width: 100%;
+      padding: 12px;
+      border-radius: 10px;
+      border: 1.5px dashed var(--wrong);
+      background: rgba(224, 90, 109, 0.14);
+      color: #ffb3be;
+      font-size: 0.8rem;
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    .missing-img-box code {
+      display: block;
+      margin-top: 3px;
+      color: #fff;
+      font-size: 0.76rem;
+    }
+    .img-caption-path {
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      margin-top: -10px;
+      margin-bottom: 12px;
+      word-break: break-all;
+    }
+    .empty-exp {
+      font-style: italic;
+      opacity: 0.65;
+    }
+
+    .flag-note-wrap {
+      margin-top: 12px;
+    }
+    .flag-note-input {
+      width: 100%;
+      padding: 9px 11px;
+      border-radius: 10px;
+      border: 1px solid rgba(224, 90, 109, 0.45);
+      background: #141520;
+      color: var(--text);
+      font-size: 0.85rem;
+      font-family: inherit;
+    }
+
+    .nav-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .nav-hint {
+      text-align: center;
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 10px;
+    }
+    .option-btn { cursor: default; }
+  </style>
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <div class="app-shell">
+    <!-- SELECT / FILTER SCREEN -->
+    <main id="screen-select" class="card screen active">
+      <div class="accent-bar"></div>
+      <div class="review-header">
+        <div>
+          <span class="eyebrow">Question &amp; Image Inspector</span>
+          <h1 class="review-title">Quiz Reviewer</h1>
+        </div>
+        <a href="./index.html" class="text-btn">Open Quiz →</a>
+      </div>
+
+      <section class="panel">
+        <h3 class="section-label">Static Assets Check</h3>
+        <div id="asset-checks" class="asset-strip"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Question Files</h2>
+          <div style="display:flex; gap:10px;">
+            <button type="button" id="btn-select-all" class="text-btn">All</button>
+            <button type="button" id="btn-select-none" class="text-btn">None</button>
+          </div>
+        </div>
+        <div id="file-grid" class="part-grid"></div>
+      </section>
+
+      <section class="panel">
+        <h3 class="section-label">Filter Questions</h3>
+        <select id="filter-mode" class="filter-select">
+          <option value="all">All questions in selected files</option>
+          <option value="with-images">Only questions with any image (question, option, or explanation)</option>
+          <option value="stands">Only visual Stand ID questions</option>
+          <option value="multi">Only Multi-Select questions</option>
+          <option value="manga">Only Manga-Only trivia</option>
+          <option value="flagged">Only Flagged questions</option>
+        </select>
+      </section>
+
+      <div id="match-summary" class="summary-line">Loading JSON files...</div>
+
+      <div class="start-actions">
+        <button type="button" id="btn-start-review" class="btn-primary" disabled>Review Questions</button>
+        <button type="button" id="btn-export-start" class="btn-secondary hidden">Copy Flagged List</button>
+      </div>
+    </main>
+
+    <!-- QUESTION REVIEW SCREEN -->
+    <main id="screen-review" class="card screen">
+      <div class="accent-bar"></div>
+
+      <div class="review-topbar">
+        <button type="button" id="btn-back" class="icon-btn" title="Back to file selector">←</button>
+        <select id="jump-select" class="jump-select" aria-label="Jump to question"></select>
+        <button type="button" id="btn-flag" class="flag-btn" title="Flag this question (F)">⚑ Flag</button>
+      </div>
+
+      <div id="meta-bar" class="meta-bar"></div>
+
+      <div class="q-badges">
+        <span id="q-part-badge" class="badge">Part 1</span>
+        <span id="q-diff-badge" class="badge">Tier 1</span>
+        <span id="q-manga-badge" class="badge badge-manga hidden">Manga Trivia</span>
+        <span id="q-hide-badge" class="badge hidden">hidePartHint: ON</span>
+      </div>
+
+      <div id="q-image-slot"></div>
+
+      <h2 id="q-text" class="q-text"></h2>
+      <p id="q-hint" class="q-hint hidden"></p>
+
+      <div id="options-container" class="options-list"></div>
+
+      <div class="feedback-box">
+        <div class="feedback-title is-correct">Explanation &amp; Answer Visual</div>
+        <div id="feedback-image-slot"></div>
+        <p id="feedback-explanation" class="feedback-explanation"></p>
+      </div>
+
+      <div id="flag-note-wrap" class="flag-note-wrap hidden">
+        <input
+          type="text"
+          id="flag-note-input"
+          class="flag-note-input"
+          placeholder="Optional note (e.g., swap manga art for anime screenshot, tweak wording)..."
+        />
+      </div>
+
+      <div class="nav-row">
+        <button type="button" id="btn-prev" class="btn-secondary">← Previous</button>
+        <button type="button" id="btn-next" class="btn-primary">Next →</button>
+      </div>
+
+      <button type="button" id="btn-export-review" class="btn-secondary hidden" style="margin-top:10px;">
+        Copy Flagged List
+      </button>
+
+      <div class="nav-hint">Shortcuts: ← / → to navigate · F to flag for edits</div>
+    </main>
+  </div>
+
+  <script>
+    const PARTS = [
+      { id: 1, label: "Part 1", name: "Phantom Blood", color: "#5c85d6", glow: "rgba(92, 133, 214, 0.17)" },
+      { id: 2, label: "Part 2", name: "Battle Tendency", color: "#d95b5b", glow: "rgba(217, 91, 91, 0.16)" },
+      { id: 3, label: "Part 3", name: "Stardust Crusaders", color: "#8c75ff", glow: "rgba(140, 117, 255, 0.17)" },
+      { id: 4, label: "Part 4", name: "Diamond is Unbreakable", color: "#e6b84c", glow: "rgba(230, 184, 76, 0.16)" },
+      { id: 5, label: "Part 5", name: "Golden Wind", color: "#e070b8", glow: "rgba(224, 112, 184, 0.16)" },
+      { id: 6, label: "Part 6", name: "Stone Ocean", color: "#3fb8a8", glow: "rgba(63, 184, 168, 0.16)" },
+      { id: "7a", label: "Part 7 (Anime)", name: "SBR · Stages 1–3", color: "#78c257", glow: "rgba(120, 194, 87, 0.16)" },
+      { id: "7m", label: "Part 7 (Manga)", name: "SBR · Stage 4+", color: "#58b4e3", glow: "rgba(88, 180, 227, 0.16)" }
+    ];
+
+    const QUESTION_FILES = [
+      { path: "./questions/part1.json", label: "Part 1", sub: "part1.json", color: "#5c85d6" },
+      { path: "./questions/part2.json", label: "Part 2", sub: "part2.json", color: "#d95b5b" },
+      { path: "./questions/part3.json", label: "Part 3", sub: "part3.json", color: "#8c75ff" },
+      { path: "./questions/part4.json", label: "Part 4", sub: "part4.json", color: "#e6b84c" },
+      { path: "./questions/part5.json", label: "Part 5", sub: "part5.json", color: "#e070b8" },
+      { path: "./questions/part6.json", label: "Part 6", sub: "part6.json", color: "#3fb8a8" },
+      { path: "./questions/part7-anime.json", label: "Part 7 Anime", sub: "part7-anime.json", color: "#78c257" },
+      { path: "./questions/part7-manga.json", label: "Part 7 Manga", sub: "part7-manga.json", color: "#58b4e3" },
+      { path: "./questions/cross-part.json", label: "Cross-Part", sub: "cross-part.json", color: "#e6b84c" },
+      { path: "./questions/bonus-extras.json", label: "Bonus & Stands", sub: "bonus-extras.json", color: "#c9922c" }
+    ];
+
+    const STATIC_ASSETS = [
+      { label: "Start Logo", path: "./images/jojo-logo.png" },
+      { label: "Harvest Egg", path: "./images/easter-harvest.png" }
+    ];
+
+    const FLAG_STORAGE = "jojo_review_flags_v1";
+
+    const state = {
+      filesData: [],
+      selectedFiles: new Set(QUESTION_FILES.map((f) => f.sub)),
+      filtered: [],
+      index: 0,
+      flags: loadFlags(),
+      toastTimer: null
+    };
+
+    const $ = (id) => document.getElementById(id);
+
+    function loadFlags() {
+      try { return JSON.parse(localStorage.getItem(FLAG_STORAGE)) || {}; }
+      catch { return {}; }
+    }
+
+    function saveFlags() {
+      try { localStorage.setItem(FLAG_STORAGE, JSON.stringify(state.flags)); }
+      catch { /* ignore */ }
+      updateExportButtons();
+    }
+
+    function showToast(msg) {
+      const el = $("toast");
+      clearTimeout(state.toastTimer);
+      el.textContent = msg;
+      el.classList.remove("hidden");
+      state.toastTimer = setTimeout(() => el.classList.add("hidden"), 2200);
+    }
+
+    function setTheme(accent, glow) {
+      const root = document.documentElement.style;
+      root.setProperty("--accent", accent);
+      root.setProperty("--part-glow", glow);
+      root.setProperty("--part-border", `color-mix(in srgb, ${accent} 28%, rgba(255,255,255,0.08))`);
+    }
+
+    function resetTheme() {
+      setTheme("#e6b84c", "rgba(230, 184, 76, 0.14)");
+    }
+
+    function getPartMeta(partId) {
+      return PARTS.find((p) => String(p.id) === String(partId)) || {
+        label: `Part ${partId}`, name: "", color: "#e6b84c", glow: "rgba(230, 184, 76, 0.14)"
+      };
+    }
+
+    /* ---------- Init ---------- */
+    async function init() {
+      renderStaticAssetChecks();
+      bindEvents();
+
+      state.filesData = await Promise.all(
+        QUESTION_FILES.map(async (meta) => {
+          try {
+            const res = await fetch(meta.path, { cache: "no-store" });
+            if (!res.ok) return { ...meta, questions: [], error: `HTTP ${res.status}` };
+            const raw = await res.json();
+            if (!Array.isArray(raw)) return { ...meta, questions: [], error: "Not an array" };
+            const tagged = raw.map((q) => ({ ...q, _file: meta.sub }));
+            return { ...meta, questions: tagged, error: null };
+          } catch (err) {
+            return { ...meta, questions: [], error: "Invalid JSON / unreadable" };
+          }
+        })
+      );
+
+      renderFileGrid();
+      updateSummary();
+      updateExportButtons();
+    }
+
+    function renderStaticAssetChecks() {
+      const wrap = $("asset-checks");
+      wrap.innerHTML = "";
+      STATIC_ASSETS.forEach((asset) => {
+        const card = document.createElement("div");
+        card.className = "asset-card";
+
+        const img = document.createElement("img");
+        img.src = asset.path;
+        img.alt = asset.label;
+
+        const info = document.createElement("div");
+        const title = document.createElement("div");
+        title.textContent = asset.label;
+        title.style.fontWeight = "600";
+
+        const status = document.createElement("div");
+        status.textContent = "Checking...";
+
+        img.onload = () => {
+          status.textContent = "Loaded OK";
+          status.className = "asset-status-ok";
+        };
+        img.onerror = () => {
+          img.style.opacity = "0.2";
+          status.textContent = `Missing (${asset.path.replace("./", "")})`;
+          status.className = "asset-status-bad";
+        };
+
+        info.appendChild(title);
+        info.appendChild(status);
+        card.appendChild(img);
+        card.appendChild(info);
+        wrap.appendChild(card);
+      });
+    }
+
+    function renderFileGrid() {
+      const grid = $("file-grid");
+      grid.innerHTML = "";
+
+      state.filesData.forEach((f) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        const isSelected = state.selectedFiles.has(f.sub);
+        btn.className = `part-chip file-chip ${isSelected ? "selected" : ""} ${f.error ? "has-error" : ""}`;
+        btn.style.setProperty("--chip-color", f.color);
+        btn.dataset.file = f.sub;
+
+        const countText = f.error ? f.error : `${f.questions.length} Qs`;
+        btn.innerHTML = `
+          <span class="part-chip-top">
+            <span>${f.label}</span>
+            <span style="font-size:0.72rem; opacity:0.85;">${countText}</span>
+          </span>
+          <span class="part-chip-sub">${f.sub}</span>
+        `;
+
+        btn.addEventListener("click", () => {
+          if (state.selectedFiles.has(f.sub)) state.selectedFiles.delete(f.sub);
+          else state.selectedFiles.add(f.sub);
+          btn.classList.toggle("selected");
+          updateSummary();
+        });
+
+        grid.appendChild(btn);
+      });
+    }
+
+    function hasAnyImage(q) {
+      return Boolean(q.image || q.explanationImage || (q.options || []).some((o) => o.image));
+    }
+
+    function getFilteredQuestions() {
+      const mode = $("filter-mode").value;
+      const pool = state.filesData
+        .filter((f) => state.selectedFiles.has(f.sub))
+        .flatMap((f) => f.questions);
+
+      if (mode === "with-images") return pool.filter(hasAnyImage);
+      if (mode === "stands") return pool.filter((q) => q.category === "stands");
+      if (mode === "multi") return pool.filter((q) => q.type === "multi_select");
+      if (mode === "manga") return pool.filter((q) => Boolean(q.mangaOnly));
+      if (mode === "flagged") return pool.filter((q) => Boolean(state.flags[q.id]));
+      return pool;
+    }
+
+    function updateSummary() {
+      const totalLoaded = state.filesData.reduce((acc, f) => acc + f.questions.length, 0);
+      const matched = getFilteredQuestions();
+      const errors = state.filesData.filter((f) => f.error);
+
+      let text = `${matched.length} question${matched.length === 1 ? "" : "s"} selected (${totalLoaded} total loaded)`;
+      if (errors.length > 0) {
+        text += ` · ${errors.length} file(s) had errors`;
+      }
+      $("match-summary").textContent = text;
+      $("btn-start-review").disabled = matched.length === 0;
+    }
+
+    function updateExportButtons() {
+      const count = Object.keys(state.flags).length;
+      const label = `Copy Flagged List (${count})`;
+      [$("btn-export-start"), $("btn-export-review")].forEach((btn) => {
+        btn.textContent = label;
+        btn.classList.toggle("hidden", count === 0);
+      });
+    }
+
+    /* ---------- Review Renderer ---------- */
+    function startReview() {
+      state.filtered = getFilteredQuestions();
+      if (!state.filtered.length) return;
+      state.index = 0;
+      populateJumpSelect();
+      showScreen("screen-review");
+      renderCurrent();
+    }
+
+    function populateJumpSelect() {
+      const sel = $("jump-select");
+      sel.innerHTML = "";
+      state.filtered.forEach((q, i) => {
+        const opt = document.createElement("option");
+        opt.value = i;
+        const flagMark = state.flags[q.id] ? "⚑ " : "";
+        opt.textContent = `${flagMark}${i + 1}/${state.filtered.length} · ${q.id} (${q._file})`;
+        sel.appendChild(opt);
+      });
+    }
+
+    function renderImageSlot(container, imgPath, imgSource, isExplanation) {
+      container.innerHTML = "";
+      if (!imgPath) return;
+
+      const wrap = document.createElement("div");
+      wrap.className = isExplanation ? "q-image-wrap feedback-img-wrap" : "q-image-wrap";
+
+      const img = document.createElement("img");
+      img.src = imgPath;
+      img.alt = imgPath;
+
+      const pathLabel = document.createElement("div");
+      pathLabel.className = "img-caption-path";
+      pathLabel.textContent = `${imgPath}${imgSource ? `  (${imgSource})` : ""}`;
+
+      img.onerror = () => {
+        wrap.remove();
+        pathLabel.remove();
+        const box = document.createElement("div");
+        box.className = "missing-img-box";
+        box.style.marginBottom = "12px";
+        box.innerHTML = `<strong>Missing image file:</strong>`;
+        const code1 = document.createElement("code");
+        code1.textContent = imgPath;
+        box.appendChild(code1);
+        if (imgSource) {
+          const code2 = document.createElement("code");
+          code2.textContent = `imageSource: ${imgSource}`;
+          box.appendChild(code2);
+        }
+        container.appendChild(box);
+      };
+
+      wrap.appendChild(img);
+      container.appendChild(wrap);
+      container.appendChild(pathLabel);
+    }
+
+    function renderCurrent() {
+      const q = state.filtered[state.index];
+      if (!q) return;
+
+      $("jump-select").value = String(state.index);
+
+      // Theme & Part Badge
+      if (q.parts && q.parts.length === 1) {
+        const meta = getPartMeta(q.parts[0]);
+        setTheme(meta.color, meta.glow);
+        $("q-part-badge").textContent = meta.name ? `${meta.label} · ${meta.name}` : meta.label;
+      } else {
+        resetTheme();
+        $("q-part-badge").textContent = (q.parts || []).map((id) => getPartMeta(id).label).join(" & ");
+      }
+
+      const diff = Math.min(4, Math.max(1, q.difficulty || 1));
+      $("q-diff-badge").textContent = `Difficulty ${diff}/4 · ${"●".repeat(diff)}${"○".repeat(4 - diff)}`;
+      $("q-manga-badge").classList.toggle("hidden", !q.mangaOnly);
+      $("q-hide-badge").classList.toggle("hidden", !q.hidePartHint);
+
+      // Metadata bar
+      const metaBar = $("meta-bar");
+      metaBar.innerHTML = "";
+      const entries = [
+        ["id", q.id],
+        ["file", q._file],
+        ["type", q.type || "single"],
+        ["cat", q.category || "-"]
+      ];
+      entries.forEach(([k, v]) => {
+        const span = document.createElement("span");
+        span.innerHTML = `${k}: <strong></strong>`;
+        span.querySelector("strong").textContent = String(v);
+        metaBar.appendChild(span);
+      });
+
+      // Question image
+      renderImageSlot($("q-image-slot"), q.image, q.imageSource, false);
+
+      $("q-text").textContent = q.question || "(Missing question text!)";
+      $("q-hint").textContent = "Multi-select question (all green options required)";
+      $("q-hint").classList.toggle("hidden", q.type !== "multi_select");
+
+      // Options with correct answers pre-highlighted
+      const optContainer = $("options-container");
+      optContainer.innerHTML = "";
+      const options = q.options || [];
+      const correctSet = new Set(q.correct || []);
+      const hasOptionImages = options.some((o) => Boolean(o.image));
+      optContainer.classList.toggle("grid-options", hasOptionImages);
+
+      options.forEach((opt) => {
+        const card = document.createElement("div");
+        card.className = `option-btn ${correctSet.has(opt.id) ? "correct" : ""}`;
+
+        if (opt.image) {
+          const img = document.createElement("img");
+          img.className = "option-img";
+          img.src = opt.image;
+          img.alt = opt.text || opt.id;
+          img.onerror = () => {
+            img.remove();
+            const warn = document.createElement("div");
+            warn.className = "missing-img-box";
+            warn.textContent = `Missing: ${opt.image}`;
+            card.prepend(warn);
+          };
+          card.appendChild(img);
+        }
+
+        const label = document.createElement("span");
+        const prefix = correctSet.has(opt.id) ? "✓ " : "";
+        label.textContent = `${prefix}[${opt.id}] ${opt.text}`;
+        card.appendChild(label);
+
+        optContainer.appendChild(card);
+      });
+
+      // Explanation & explanationImage
+      renderImageSlot($("feedback-image-slot"), q.explanationImage, q.explanationImageSource, true);
+
+      const expEl = $("feedback-explanation");
+      const cleanExp = typeof q.explanation === "string" ? q.explanation.trim() : "";
+      if (cleanExp) {
+        expEl.textContent = cleanExp;
+        expEl.classList.remove("empty-exp");
+      } else {
+        expEl.textContent = "(No explanation — will stay cleanly hidden in the quiz.)";
+        expEl.classList.add("empty-exp");
+      }
+
+      // Flag state
+      const flagRec = state.flags[q.id];
+      const flagBtn = $("btn-flag");
+      flagBtn.classList.toggle("flagged", Boolean(flagRec));
+      flagBtn.textContent = flagRec ? "⚑ Flagged" : "⚑ Flag";
+      $("flag-note-wrap").classList.toggle("hidden", !flagRec);
+      $("flag-note-input").value = flagRec ? flagRec.note || "" : "";
+
+      // Nav buttons
+      $("btn-prev").disabled = state.index === 0;
+      $("btn-next").textContent =
+        state.index === state.filtered.length - 1 ? "Done (Back to Select)" : "Next →";
+
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+
+    function toggleFlagCurrent() {
+      const q = state.filtered[state.index];
+      if (!q) return;
+      if (state.flags[q.id]) {
+        delete state.flags[q.id];
+      } else {
+        state.flags[q.id] = { id: q.id, file: q._file, note: "" };
+      }
+      saveFlags();
+      populateJumpSelect();
+      renderCurrent();
+    }
+
+    async function copyFlaggedList() {
+      const entries = Object.values(state.flags);
+      if (!entries.length) return;
+      const lines = entries.map((e) => `- ${e.id} (${e.file})${e.note ? `: ${e.note}` : ""}`);
+      const text = `Flagged JoJo Quiz Questions (${entries.length}):\n${lines.join("\n")}`;
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(`Copied ${entries.length} flagged question(s) to clipboard!`);
+      } catch {
+        prompt("Copy your flagged list:", text);
+      }
+    }
+
+    function showScreen(id) {
+      document.querySelectorAll(".screen").forEach((el) => el.classList.remove("active"));
+      $(id).classList.add("active");
+      if (id === "screen-select") {
+        resetTheme();
+        updateSummary();
+      }
+    }
+
+    function step(delta) {
+      const nextIdx = state.index + delta;
+      if (nextIdx < 0) return;
+      if (nextIdx >= state.filtered.length) {
+        showScreen("screen-select");
+        return;
+      }
+      state.index = nextIdx;
+      renderCurrent();
+    }
+
+    function bindEvents() {
+      $("btn-select-all").addEventListener("click", () => {
+        state.selectedFiles = new Set(QUESTION_FILES.map((f) => f.sub));
+        renderFileGrid();
+        updateSummary();
+      });
+      $("btn-select-none").addEventListener("click", () => {
+        state.selectedFiles.clear();
+        renderFileGrid();
+        updateSummary();
+      });
+      $("filter-mode").addEventListener("change", updateSummary);
+      $("btn-start-review").addEventListener("click", startReview);
+      $("btn-back").addEventListener("click", () => showScreen("screen-select"));
+
+      $("jump-select").addEventListener("change", (e) => {
+        state.index = Number(e.target.value);
+        renderCurrent();
+      });
+
+      $("btn-prev").addEventListener("click", () => step(-1));
+      $("btn-next").addEventListener("click", () => step(1));
+      $("btn-flag").addEventListener("click", toggleFlagCurrent);
+
+      $("flag-note-input").addEventListener("input", (e) => {
+        const q = state.filtered[state.index];
+        if (q && state.flags[q.id]) {
+          state.flags[q.id].note = e.target.value;
+          saveFlags();
+        }
+      });
+
+      $("btn-export-start").addEventListener("click", copyFlaggedList);
+      $("btn-export-review").addEventListener("click", copyFlaggedList);
+
+      // Keyboard navigation when not typing in the note box
+      document.addEventListener("keydown", (e) => {
+        if (!$("screen-review").classList.contains("active")) return;
+        const tag = document.activeElement?.tagName;
+        if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+
+        if (e.key === "ArrowRight") step(1);
+        else if (e.key === "ArrowLeft") step(-1);
+        else if (e.key.toLowerCase() === "f") toggleFlagCurrent();
+      });
+    }
+
+    init();
+  </script>
+</body>
+</html>

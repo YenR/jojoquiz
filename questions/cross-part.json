@@ -1,0 +1,104 @@
+[
+  {
+    "id": "p12-01",
+    "parts": [1, 2],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p12-straizo.jpg",
+    "explanationImageSource": "jojo:Straizo",
+    "question": "Who actually adopted and raised the orphaned baby girl that Erina saved at the end of Part 1 (who later becomes Lisa Lisa)?",
+    "options": [
+      { "id": "a", "text": "Erina Joestar" },
+      { "id": "b", "text": "Robert E. O. Speedwagon" },
+      { "id": "c", "text": "Straizo" },
+      { "id": "d", "text": "Baron Will A. Zeppeli" }
+    ],
+    "correct": ["c"],
+    "explanation": "Erina handed the rescued baby, Elizabeth, over to Straizo, who raised her and trained her in Hamon before she eventually became Joseph's mother, Lisa Lisa."
+  },
+  {
+    "id": "p34-01",
+    "parts": [3, 4],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p34-jotaro-p4.jpg",
+    "explanationImageSource": "jojo:Jotaro Kujo",
+    "question": "When Jotaro Kujo returns in Part 4, he swaps his dark Part 3 school uniform for a crisp white coat and hat featuring golden pins of what ocean animal?",
+    "options": [
+      { "id": "a", "text": "Sharks" },
+      { "id": "b", "text": "Dolphins" },
+      { "id": "c", "text": "Whales" },
+      { "id": "d", "text": "Sea turtles" }
+    ],
+    "correct": ["b"],
+    "explanation": "Jotaro's Part 4 coat and cap feature dolphin pins (including two dolphins forming a heart on his shoulder), matching his new career as a marine biologist."
+  },
+  {
+    "id": "p135-01",
+    "parts": [1, 3, 5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Why does Giorno Giovanna have the Joestar star birthmark on his shoulder even though DIO is his biological father?",
+    "options": [
+      { "id": "a", "text": "DIO painted it on him as a baby" },
+      { "id": "b", "text": "DIO conceived Giorno while using Jonathan Joestar's stolen body" },
+      { "id": "c", "text": "Giorno's mother was a distant Joestar cousin" },
+      { "id": "d", "text": "The Stand Arrow burned the star onto his skin" }
+    ],
+    "correct": ["b"],
+    "explanation": "Because DIO stole Jonathan's body from the neck down at the end of Part 1, Giorno biologically carries Jonathan Joestar's DNA too."
+  },
+  {
+    "id": "p35-01",
+    "parts": [3, 5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p3-polnareff.jpg",
+    "explanationImageSource": "jojo:Jean Pierre Polnareff",
+    "question": "Which fan-favorite ally from Stardust Crusaders makes a surprise return in Golden Wind (and ends up living inside a turtle)?",
+    "options": [
+      { "id": "a", "text": "Joseph Joestar" },
+      { "id": "b", "text": "Jean Pierre Polnareff" },
+      { "id": "c", "text": "Muhammad Avdol" },
+      { "id": "d", "text": "Noriaki Kakyoin" }
+    ],
+    "correct": ["b"],
+    "explanation": "After losing an eye and both legs fighting Diavolo years earlier, Polnareff returns to help Giorno's team defeat him, with his soul eventually residing inside Coco Jumbo."
+  },
+  {
+    "id": "p456-01",
+    "parts": [4, 5, 6],
+    "difficulty": 3,
+    "type": "multi_select",
+    "category": "music",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/band-queen.jpg",
+    "imageSource": "wiki:Queen (band)",
+    "question": "Select ALL Stands below that are named after a song by the rock band shown above (Queen):",
+    "options": [
+      { "id": "a", "text": "Killer Queen", "image": "images/p4-killer-queen.jpg", "imageSource": "jojo:Killer Queen" },
+      { "id": "b", "text": "Metallica", "image": "images/p5-metallica.jpg", "imageSource": "jojo:Metallica" },
+      { "id": "c", "text": "Bohemian Rhapsody", "image": "images/p6-bohemian-rhapsody.jpg", "imageSource": "jojo:Bohemian Rhapsody" },
+      { "id": "d", "text": "Made in Heaven", "image": "images/p6-made-in-heaven.jpg", "imageSource": "jojo:Made in Heaven" }
+    ],
+    "correct": ["a", "c", "d"],
+    "explanation": "Killer Queen (Part 4), Bohemian Rhapsody (Part 6), and Made in Heaven (Part 6) are all Queen songs. Metallica (Part 5) is named after the heavy metal band Metallica."
+  }
+]

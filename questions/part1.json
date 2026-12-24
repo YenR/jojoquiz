@@ -1,0 +1,333 @@
+[
+  {
+    "id": "p1-01",
+    "parts": [1],
+    "difficulty": 1,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-jonathan.jpg",
+    "imageSource": "jojo:Jonathan Joestar",
+    "question": "What is the name of Jonathan Joestar's loyal Great Dane?",
+    "options": [
+      { "id": "a", "text": "Iggy" },
+      { "id": "b", "text": "Danny" },
+      { "id": "c", "text": "Arnold" },
+      { "id": "d", "text": "Police" }
+    ],
+    "correct": ["b"],
+    "explanation": "Danny was Jonathan's beloved dog and the first victim of Dio's cruelty."
+  },
+  {
+    "id": "p1-02",
+    "parts": [1],
+    "difficulty": 1,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-dio.jpg",
+    "imageSource": "jojo:Dio Brando",
+    "question": "When Baron Zeppeli asks Dio how many lives he has drained to heal his wounds, how does Dio reply?",
+    "options": [
+      { "id": "a", "text": "\"More than the stars in the sky.\"" },
+      { "id": "b", "text": "\"How many breads have you eaten in your life?\"" },
+      { "id": "c", "text": "\"I stopped counting at one hundred.\"" },
+      { "id": "d", "text": "\"Enough to make me a god.\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "It quickly became one of the coldest and most quoted villain lines in anime."
+  },
+  {
+    "id": "p1-03",
+    "parts": [1],
+    "difficulty": 1,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p1-speedwagon.jpg",
+    "explanationImageSource": "jojo:Robert E. O. Speedwagon",
+    "question": "Before becoming Jonathan's loyal ally, what weapon does Speedwagon use on Ogre Street?",
+    "options": [
+      { "id": "a", "text": "A weighted walking cane" },
+      { "id": "b", "text": "Brass knuckles" },
+      { "id": "c", "text": "A bowler hat with spinning razor blades" },
+      { "id": "d", "text": "A hidden pocket derringer" }
+    ],
+    "correct": ["c"],
+    "explanation": "Speedwagon ambushed Jonathan with his razor-rimmed bowler hat, then immediately respected him for holding back his kick."
+  },
+  {
+    "id": "p1-04",
+    "parts": [1],
+    "difficulty": 1,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-stone-mask.jpg",
+    "imageSource": "jojo:Stone Mask",
+    "question": "What triggers the ancient Stone Mask to shoot bone spikes into its wearer's brain?",
+    "options": [
+      { "id": "a", "text": "Direct moonlight" },
+      { "id": "b", "text": "Hamon energy" },
+      { "id": "c", "text": "Contact with blood" },
+      { "id": "d", "text": "Speaking an Aztec incantation" }
+    ],
+    "correct": ["c"],
+    "explanation": "Splashing blood onto the Stone Mask activates its spikes, piercing the skull to create a vampire."
+  },
+  {
+    "id": "p1-05",
+    "parts": [1],
+    "difficulty": 2,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-zeppeli.jpg",
+    "imageSource": "jojo:Will Anthonio Zeppeli",
+    "question": "What animal does Baron Will A. Zeppeli punch to demonstrate Hamon to Jonathan for the first time?",
+    "options": [
+      { "id": "a", "text": "A stray cat" },
+      { "id": "b", "text": "A frog" },
+      { "id": "c", "text": "A rabbit" },
+      { "id": "d", "text": "A crow" }
+    ],
+    "correct": ["b"],
+    "explanation": "Zeppeli sends Hamon harmlessly right through a frog to shatter the rock underneath it."
+  },
+  {
+    "id": "p1-06",
+    "parts": [1],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p1-zeppeli.jpg",
+    "explanationImageSource": "jojo:Will Anthonio Zeppeli",
+    "question": "After Baron Zeppeli sacrifices himself, which iconic piece of his outfit does Speedwagon adopt and wear?",
+    "options": [
+      { "id": "a", "text": "His striped coat" },
+      { "id": "b", "text": "His black-and-white checkered top hat" },
+      { "id": "c", "text": "His silk cravat" },
+      { "id": "d", "text": "His leather gloves" }
+    ],
+    "correct": ["b"],
+    "explanation": "Speedwagon wears Zeppeli's checkered top hat for the rest of Phantom Blood to honor his friend."
+  },
+  {
+    "id": "p1-07",
+    "parts": [1],
+    "difficulty": 2,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What sport do Jonathan Joestar and Dio Brando play together as college stars before their rivalry turns deadly?",
+    "options": [
+      { "id": "a", "text": "Cricket" },
+      { "id": "b", "text": "Fencing" },
+      { "id": "c", "text": "Rugby" },
+      { "id": "d", "text": "Rowing" }
+    ],
+    "correct": ["c"],
+    "explanation": "Both were university rugby stars. Jonathan famously dragged four tacklers down the field like a locomotive."
+  },
+  {
+    "id": "p1-08",
+    "parts": [1],
+    "difficulty": 2,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Which Hamon warrior proudly claims \"No fighter has ever escaped it!\" right before Dio instantly freezes his Thunder Cross Split Attack?",
+    "options": [
+      { "id": "a", "text": "Straizo" },
+      { "id": "b", "text": "Tonpetty" },
+      { "id": "c", "text": "Dire" },
+      { "id": "d", "text": "Will A. Zeppeli" }
+    ],
+    "correct": ["c"],
+    "explanation": "Hyped as the ultimate blend of offense and defense, Dire's signature move lasted about two seconds against Dio."
+  },
+  {
+    "id": "p1-09",
+    "parts": [1],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-bruford.jpg",
+    "imageSource": "jojo:Bruford",
+    "question": "Before Bruford adds a bloody \"P\" to turn it into a two-word motto (\"Luck and Pluck\"), what single word is originally engraved on his sword?",
+    "options": [
+      { "id": "a", "text": "LUCK" },
+      { "id": "b", "text": "PLUCK" },
+      { "id": "c", "text": "HONOR" },
+      { "id": "d", "text": "FATE" }
+    ],
+    "correct": ["a"],
+    "explanation": "Regaining his noble spirit before fading away, Bruford adds a \"P\" in his own blood to pass the sword to Jonathan with \"Luck for the present, and Pluck for the future.\""
+  },
+  {
+    "id": "p1-10",
+    "parts": [1],
+    "difficulty": 3,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-tarkus.jpg",
+    "imageSource": "jojo:Tarkus",
+    "question": "Which real-life 16th-century monarch did the Dark Knights Tarkus and Bruford faithfully serve before being executed?",
+    "options": [
+      { "id": "a", "text": "Queen Elizabeth I" },
+      { "id": "b", "text": "Mary, Queen of Scots" },
+      { "id": "c", "text": "King Henry VIII" },
+      { "id": "d", "text": "Queen Victoria" }
+    ],
+    "correct": ["b"],
+    "explanation": "Both knights were devoted retainers of Mary Stuart (Mary, Queen of Scots) and cursed humanity after Elizabeth I had her executed."
+  },
+  {
+    "id": "p1-11",
+    "parts": [1],
+    "difficulty": 3,
+    "type": "true_false",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "True or False: In Phantom Blood, Dio turns the real-life serial killer Jack the Ripper into a zombie who ambushes Jonathan in a tunnel by bursting out of a horse.",
+    "options": [
+      { "id": "t", "text": "True" },
+      { "id": "f", "text": "False" }
+    ],
+    "correct": ["t"],
+    "explanation": "True! Jonathan defeats him while following Zeppeli's test not to spill a single drop of wine."
+  },
+  {
+    "id": "p1-12",
+    "parts": [1],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-erina.jpg",
+    "imageSource": "jojo:Erina Pendleton",
+    "question": "How does Erina Joestar survive the explosion of the Atlantic steamship at the very end of Phantom Blood?",
+    "options": [
+      { "id": "a", "text": "Speedwagon pulls her into a lifeboat" },
+      { "id": "b", "text": "She hides inside Dio's iron coffin with a rescued baby" },
+      { "id": "c", "text": "She clings to a floating wooden door" },
+      { "id": "d", "text": "Tonpetty rescues her from a passing ship" }
+    ],
+    "correct": ["b"],
+    "explanation": "At Jonathan's urging, a pregnant Erina seals herself and an orphaned baby girl inside Dio's blast-proof coffin and is rescued near the Canary Islands."
+  },
+  {
+    "id": "p1-13",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "According to the fortune-teller Wang Chan, which of Dio Brando's physical features is a sign of \"the devil's own luck\"?",
+    "options": [
+      { "id": "a", "text": "His blond curly hair" },
+      { "id": "b", "text": "Three moles on his left ear" },
+      { "id": "c", "text": "His sharp, fang-like teeth" },
+      { "id": "d", "text": "A scar on his shoulder" }
+    ],
+    "correct": ["b"],
+    "explanation": "Wang Chan points out the three moles on Dio's left earlobe as an omen of terrifying good fortune."
+  },
+  {
+    "id": "p1-14",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What academic subject did Jonathan Joestar study at university?",
+    "options": [
+      { "id": "a", "text": "Medieval History" },
+      { "id": "b", "text": "Archaeology" },
+      { "id": "c", "text": "Forensic Medicine" },
+      { "id": "d", "text": "Classical Literature" }
+    ],
+    "correct": ["b"],
+    "explanation": "After seeing the Stone Mask react to blood as a boy, Jonathan studied archaeology and even wrote his university thesis on the mask."
+  },
+  {
+    "id": "p1-15",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "single",
+    "category": "locations",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p1-windknights-lot.jpg",
+    "imageSource": "jojo:Windknight's Lot",
+    "question": "What is the name of the foggy English town where Dio makes his hideout and Jonathan battles Tarkus and Bruford?",
+    "options": [
+      { "id": "a", "text": "Ogre's Crossing" },
+      { "id": "b", "text": "Windknight's Lot" },
+      { "id": "c", "text": "Raven's Hollow" },
+      { "id": "d", "text": "St. Moritz" }
+    ],
+    "correct": ["b"],
+    "explanation": "Windknight's Lot was once the training ground of Tarkus and Bruford before Dio turned its townsfolk into zombies."
+  },
+  {
+    "id": "p1-16",
+    "parts": [1],
+    "difficulty": 4,
+    "type": "multi_select",
+    "category": "music",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Select ALL Part 1 characters below whose names reference a real-world rock band or musician:",
+    "options": [
+      { "id": "a", "text": "Robert E. O. Speedwagon", "image": "images/p1-speedwagon.jpg", "imageSource": "jojo:Robert E. O. Speedwagon" },
+      { "id": "b", "text": "Will A. Zeppeli", "image": "images/p1-zeppeli.jpg", "imageSource": "jojo:Will Anthonio Zeppeli" },
+      { "id": "c", "text": "Tonpetty", "image": "images/p1-tonpetty.jpg", "imageSource": "jojo:Tonpetty" },
+      { "id": "d", "text": "Dario Brando", "image": "images/p1-dario.jpg", "imageSource": "jojo:Dario Brando" }
+    ],
+    "correct": ["a", "b", "c"],
+    "explanation": "Speedwagon (REO Speedwagon), Zeppeli (Led Zeppelin), and Tonpetty (Tom Petty) are all classic rock references. Dario Brando's last name comes from actor Marlon Brando, not a musician."
+  },
+  {
+    "id": "p1-m1",
+    "parts": [1],
+    "difficulty": 3,
+    "type": "true_false",
+    "category": "lore",
+    "mangaOnly": true,
+    "hidePartHint": false,
+    "image": null,
+    "question": "True or False: In the original Phantom Blood manga, Jonathan Joestar does not actually have the iconic Joestar star birthmark on his neck.",
+    "options": [
+      { "id": "t", "text": "True" },
+      { "id": "f", "text": "False" }
+    ],
+    "correct": ["t"],
+    "explanation": "True! Araki did not introduce the Joestar birthmark until Part 3 (Stardust Crusaders), so the 2012 anime added it retroactively to Jonathan and Joseph."
+  }
+]

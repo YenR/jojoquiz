@@ -1,0 +1,160 @@
+[
+  {
+    "id": "p7a-01",
+    "parts": ["7a"],
+    "difficulty": 1,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Set in 1890 America, what is the massive grand prize offered to the winner of the cross-country Steel Ball Run horse race?",
+    "options": [
+      { "id": "a", "text": "$1 million" },
+      { "id": "b", "text": "$10 million" },
+      { "id": "c", "text": "$50 million" },
+      { "id": "d", "text": "$100 million" }
+    ],
+    "correct": ["c"],
+    "explanation": "Promoter Steven Steel puts up a staggering $50 million grand prize (worth well over a billion dollars today) to draw 3,852 riders from around the world."
+  },
+  {
+    "id": "p7a-02",
+    "parts": ["7a"],
+    "difficulty": 1,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-johnny.jpg",
+    "imageSource": "jojo:Johnny Joestar",
+    "question": "Why does the paralyzed former jockey Johnny Joestar decide to enter the grueling Steel Ball Run race alongside Gyro Zeppeli?",
+    "options": [
+      { "id": "a", "text": "To win back his family's confiscated ranch" },
+      { "id": "b", "text": "Touching Gyro's spinning Steel Ball briefly makes his legs twitch, giving him hope to walk again" },
+      { "id": "c", "text": "Steven Steel personally invited him as a publicity stunt" },
+      { "id": "d", "text": "He wants revenge against Diego Brando for crippling him" }
+    ],
+    "correct": ["b"],
+    "explanation": "After seeing Gyro's Spin technique make him stand for a split second in San Diego, Johnny risks everything to learn the secret of the Steel Balls."
+  },
+  {
+    "id": "p7a-03",
+    "parts": ["7a"],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p7-gyro.jpg",
+    "explanationImageSource": "jojo:Gyro Zeppeli",
+    "question": "Whenever Gyro Zeppeli flashes a cocky grin, what English slogan is engraved across his shiny gold teeth?",
+    "options": [
+      { "id": "a", "text": "\"SPIN! SPIN! SPIN!\"" },
+      { "id": "b", "text": "\"GO! GO! ZEPPELI\"" },
+      { "id": "c", "text": "\"KING OF NAPLES\"" },
+      { "id": "d", "text": "\"EAT MY DUST\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "Gyro's flashy gold grillz spell out \"GO! GO! ZEPPELI\" right across his smile."
+  },
+  {
+    "id": "p7a-04",
+    "parts": ["7a"],
+    "difficulty": 2,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-sandman.jpg",
+    "imageSource": "jojo:Sandman",
+    "question": "Which competitor shocks the crowd in Stage 1 by refusing to ride a horse, instead sprinting across the course entirely on foot?",
+    "options": [
+      { "id": "a", "text": "Pocoloco" },
+      { "id": "b", "text": "Sandman" },
+      { "id": "c", "text": "Mountain Tim" },
+      { "id": "d", "text": "Mrs. Robinson" }
+    ],
+    "correct": ["b"],
+    "explanation": "Using a unique running stride, Sandman keeps pace with champion racehorses and takes 1st place in Stage 1 after Gyro is penalized 20 ranks."
+  },
+  {
+    "id": "p7a-05",
+    "parts": ["7a"],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-gyro.jpg",
+    "imageSource": "jojo:Gyro Zeppeli",
+    "question": "Before traveling to America for the Steel Ball Run, what grim family profession did Gyro Zeppeli hold in the Kingdom of Naples?",
+    "options": [
+      { "id": "a", "text": "Grave robber" },
+      { "id": "b", "text": "Royal executioner and doctor" },
+      { "id": "c", "text": "Bounty hunter" },
+      { "id": "d", "text": "Prison warden" }
+    ],
+    "correct": ["b"],
+    "explanation": "Gyro comes from a line of royal executioners and physicians, and he enters the race hoping a victory will win royal amnesty for a young boy named Marco."
+  },
+  {
+    "id": "p7a-06",
+    "parts": ["7a"],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p7-diego.jpg",
+    "imageSource": "jojo:Diego Brando",
+    "question": "During the Stage 3 Scary Monsters arc in the Rocky Mountains, what bizarre snack does Diego Brando suddenly start chomping on after gaining dinosaur-like traits?",
+    "options": [
+      { "id": "a", "text": "Raw cactus needles" },
+      { "id": "b", "text": "Rocks and pebbles" },
+      { "id": "c", "text": "Pinecones" },
+      { "id": "d", "text": "Horse oats" }
+    ],
+    "correct": ["b"],
+    "explanation": "Just like real dinosaurs that swallowed gastroliths to help grind food in their stomachs, Diego casually munches on rocks while talking."
+  },
+  {
+    "id": "p7a-07",
+    "parts": ["7a"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What are the names of Johnny Joestar's and Gyro Zeppeli's loyal horses?",
+    "options": [
+      { "id": "a", "text": "Silver Bullet and Hey Ya" },
+      { "id": "b", "text": "Slow Dancer and Valkyrie" },
+      { "id": "c", "text": "Crimson Tide and Pegasus" },
+      { "id": "d", "text": "Tusk and Ball Breaker" }
+    ],
+    "correct": ["b"],
+    "explanation": "Johnny rides the aging but fiercely dependable Slow Dancer, while Gyro rides Valkyrie (a Led Zeppelin \"Immigrant Song\" nod)."
+  },
+  {
+    "id": "p7a-08",
+    "parts": ["7a"],
+    "difficulty": 4,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "In Steel Ball Run, what are the mysterious, shifting desert regions in the American West that grant Stand abilities to those who survive crossing them?",
+    "options": [
+      { "id": "a", "text": "Mirage Valleys" },
+      { "id": "b", "text": "Devil's Palms" },
+      { "id": "c", "text": "Cursed Dunes" },
+      { "id": "d", "text": "Saint's Trails" }
+    ],
+    "correct": ["b"],
+    "explanation": "Formed wherever a piece of the Holy Corpse rests, a Devil's Palm tests travelers and awakens Stands in those who make it out alive."
+  }
+]

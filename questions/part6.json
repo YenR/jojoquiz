@@ -1,0 +1,335 @@
+[
+  {
+    "id": "p6-01",
+    "parts": [6],
+    "difficulty": 1,
+    "type": "single",
+    "category": "locations",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-jolyne.jpg",
+    "imageSource": "jojo:Jolyne Cujoh",
+    "question": "What is the name of the maximum-security Florida prison where Jolyne Cujoh is locked up for most of Stone Ocean?",
+    "options": [
+      { "id": "a", "text": "Silver Shark Penitentiary" },
+      { "id": "b", "text": "Green Dolphin Street Prison" },
+      { "id": "c", "text": "Blue Coral State Prison" },
+      { "id": "d", "text": "Golden Palm Facility" }
+    ],
+    "correct": ["b"],
+    "explanation": "Nicknamed \"The Aquarium,\" Green Dolphin Street Prison is named after the classic jazz standard \"On Green Dolphin Street.\""
+  },
+  {
+    "id": "p6-02",
+    "parts": [6],
+    "difficulty": 1,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-ff.jpg",
+    "imageSource": "jojo:Foo Fighters",
+    "question": "What kind of living organism actually makes up the lovable Stand ally Foo Fighters (F.F.)?",
+    "options": [
+      { "id": "a", "text": "A swarm of wasps" },
+      { "id": "b", "text": "A colony of intelligent plankton" },
+      { "id": "c", "text": "A mutated jellyfish" },
+      { "id": "d", "text": "A cluster of deep-sea coral" }
+    ],
+    "correct": ["b"],
+    "explanation": "Given intelligence and a Stand by Whitesnake, Foo Fighters is a colony of plankton inhabiting a prisoner's body and constantly needing water to survive."
+  },
+  {
+    "id": "p6-03",
+    "parts": [6],
+    "difficulty": 1,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "How does Jolyne Cujoh first awaken her Stand, Stone Free, inside prison?",
+    "options": [
+      { "id": "a", "text": "She gets struck by lightning in the prison yard" },
+      { "id": "b", "text": "She pricks her finger on a small arrowhead fragment hidden inside a locket from Jotaro" },
+      { "id": "c", "text": "Enrico Pucci inserts a DISC into her head" },
+      { "id": "d", "text": "She inherits it automatically on her 19th birthday" }
+    ],
+    "correct": ["b"],
+    "explanation": "Jotaro secretly sent her a charm containing a tiny piece of a Stand Arrow so she could protect herself against DIO's followers."
+  },
+  {
+    "id": "p6-04",
+    "parts": [6],
+    "difficulty": 1,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p6-jolyne.jpg",
+    "explanationImageSource": "jojo:Jolyne Cujoh",
+    "question": "What winged creature is tattooed on Jolyne Cujoh's left forearm and appears across the front of her top?",
+    "options": [
+      { "id": "a", "text": "A hummingbird" },
+      { "id": "b", "text": "A butterfly" },
+      { "id": "c", "text": "A dragonfly" },
+      { "id": "d", "text": "A moth" }
+    ],
+    "correct": ["b"],
+    "explanation": "Jolyne's butterfly motif (merged with a dagger on her arm) symbolizes transformation and breaking free from her prison cocoon."
+  },
+  {
+    "id": "p6-05",
+    "parts": [6],
+    "difficulty": 2,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-pucci.jpg",
+    "imageSource": "jojo:Enrico Pucci",
+    "question": "What is main villain Enrico Pucci's official day job at Green Dolphin Street Prison?",
+    "options": [
+      { "id": "a", "text": "Prison warden" },
+      { "id": "b", "text": "Prison chaplain (Catholic priest)" },
+      { "id": "c", "text": "Head psychiatrist" },
+      { "id": "d", "text": "Corrections officer" }
+    ],
+    "correct": ["b"],
+    "explanation": "Working as the prison chaplain gives Pucci free access to almost every wing of the facility while carrying out DIO's plan."
+  },
+  {
+    "id": "p6-06",
+    "parts": [6],
+    "difficulty": 2,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "During the bizarre Heavy Weather arc, what everyday creature does Jolyne admit she is slightly jealous of after learning they can mate with anything they encounter?",
+    "options": [
+      { "id": "a", "text": "Frogs" },
+      { "id": "b", "text": "Snails" },
+      { "id": "c", "text": "Starfish" },
+      { "id": "d", "text": "Butterflies" }
+    ],
+    "correct": ["b"],
+    "explanation": "While everyone around them is turning into snails, Jolyne casually drops one of the funniest out-of-context lines in the entire series."
+  },
+  {
+    "id": "p6-07",
+    "parts": [6],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p6-emporio.jpg",
+    "explanationImageSource": "jojo:Emporio Alnino",
+    "question": "What distinctive sports outfit does the young boy Emporio wear throughout Stone Ocean?",
+    "options": [
+      { "id": "a", "text": "A soccer jersey and shorts" },
+      { "id": "b", "text": "A baseball uniform and cap" },
+      { "id": "c", "text": "A tennis polo and visor" },
+      { "id": "d", "text": "A basketball jersey" }
+    ],
+    "correct": ["b"],
+    "explanation": "Emporio wears a classic pinstriped baseball uniform (inspired by his mother's love of the Chicago Cubs) and is rarely seen without his cap."
+  },
+  {
+    "id": "p6-08",
+    "parts": [6],
+    "difficulty": 2,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What physical objects does Enrico Pucci's Stand, Whitesnake, eject from people's heads to steal their Stands and memories?",
+    "options": [
+      { "id": "a", "text": "Cassette tapes" },
+      { "id": "b", "text": "Compact discs (DISCs)" },
+      { "id": "c", "text": "Polaroid photos" },
+      { "id": "d", "text": "Vinyl records" }
+    ],
+    "correct": ["b"],
+    "explanation": "Whitesnake turns a person's Stand ability and memories into two separate shiny DISCs, leaving victims like Jotaro in a coma until both are returned."
+  },
+  {
+    "id": "p6-09",
+    "parts": [6],
+    "difficulty": 3,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": true,
+    "image": null,
+    "question": "Which Part introduces the recurring philosophical question: \"Do you believe in 'gravity'?\"",
+    "options": [
+      { "id": "a", "text": "Part 3 · Stardust Crusaders" },
+      { "id": "b", "text": "Part 4 · Diamond is Unbreakable" },
+      { "id": "c", "text": "Part 5 · Golden Wind" },
+      { "id": "d", "text": "Part 6 · Stone Ocean" }
+    ],
+    "correct": ["d"],
+    "explanation": "First asked by DIO to Enrico Pucci in Part 6 flashbacks, \"gravity\" becomes Stone Ocean's central metaphor for fate pulling people together."
+  },
+  {
+    "id": "p6-10",
+    "parts": [6],
+    "difficulty": 3,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p6-weather-report.jpg",
+    "explanationImageSource": "jojo:Weather Report",
+    "question": "What distinctive piece of headgear does Weather Report wear in nearly every scene of Stone Ocean?",
+    "options": [
+      { "id": "a", "text": "A wide-brimmed cowboy hat" },
+      { "id": "b", "text": "A tall, fuzzy buffalo-fur hat with small horns" },
+      { "id": "c", "text": "A knit beanie with cloud patches" },
+      { "id": "d", "text": "A leather aviator cap" }
+    ],
+    "correct": ["b"],
+    "explanation": "Weather Report's huge shaggy horned hat was partly inspired by Jamiroquai frontman Jay Kay's famous fuzzy hats from the 1990s."
+  },
+  {
+    "id": "p6-11",
+    "parts": [6],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p6-anasui.jpg",
+    "imageSource": "jojo:Narciso Anasui",
+    "question": "What outrageous question does Narciso Anasui awkwardly try to ask Jotaro Kujo right in the middle of the final life-or-death battle against Pucci?",
+    "options": [
+      { "id": "a", "text": "If he can borrow Star Platinum's DISC" },
+      { "id": "b", "text": "For Jotaro's blessing to marry Jolyne" },
+      { "id": "c", "text": "Why Jotaro never visits Florida" },
+      { "id": "d", "text": "If Jotaro likes his pink hair" }
+    ],
+    "correct": ["b"],
+    "explanation": "Even while gravity is inverting and the universe is on the line, Anasui desperately tries to get Jotaro's permission to propose to Jolyne."
+  },
+  {
+    "id": "p6-12",
+    "parts": [6],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What unusual mathematical habit does Enrico Pucci use whenever he needs to calm down and steady his nerves?",
+    "options": [
+      { "id": "a", "text": "Reciting the digits of Pi" },
+      { "id": "b", "text": "Counting prime numbers" },
+      { "id": "c", "text": "Multiplying powers of two" },
+      { "id": "d", "text": "Counting backwards from 1,000 by sevens" }
+    ],
+    "correct": ["b"],
+    "explanation": "Pucci mutters prime numbers (2, 3, 5, 7, 11, 13...) to himself because they are solitary, indivisible numbers that give him strength."
+  },
+  {
+    "id": "p6-13",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "locations",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Where does Emporio secretly live inside Green Dolphin Street Prison without the guards ever finding him?",
+    "options": [
+      { "id": "a", "text": "Inside a hidden crawlspace beneath the cafeteria" },
+      { "id": "b", "text": "Inside the \"ghost room\" of a prison music room that burned down years earlier" },
+      { "id": "c", "text": "Inside an abandoned lighthouse on the prison beach" },
+      { "id": "d", "text": "Inside the warden's locked attic" }
+    ],
+    "correct": ["b"],
+    "explanation": "Using his Stand, Burning Down the House, Emporio can interact with the lingering \"ghost\" of a piano room destroyed in a past fire."
+  },
+  {
+    "id": "p6-14",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What is Weather Report's shocking true family relationship to the main villain, Enrico Pucci?",
+    "options": [
+      { "id": "a", "text": "He is Pucci's estranged older cousin" },
+      { "id": "b", "text": "They are biological twin brothers" },
+      { "id": "c", "text": "He is Pucci's half-brother" },
+      { "id": "d", "text": "He is Pucci's nephew" }
+    ],
+    "correct": ["b"],
+    "explanation": "Born Domenico Pucci, Weather was swapped at birth with a stillborn baby by a grieving mother, setting off the tragic chain of events that defined both brothers' lives."
+  },
+  {
+    "id": "p6-15",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "In the bittersweet finale of Stone Ocean, after the universe resets without Pucci's influence, what is Jolyne's new counterpart named?",
+    "options": [
+      { "id": "a", "text": "Jolene" },
+      { "id": "b", "text": "Irene" },
+      { "id": "c", "text": "Holly" },
+      { "id": "d", "text": "Clarisse" }
+    ],
+    "correct": ["b"],
+    "explanation": "No longer burdened by the \"JoJo\" curse of fighting DIO's legacy, Jolyne is reborn as Irene, living a happier life alongside counterparts of her friends."
+  },
+  {
+    "id": "p6-16",
+    "parts": [6],
+    "difficulty": 4,
+    "type": "multi_select",
+    "category": "fashion",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Stone Ocean is famous for naming characters after high-fashion houses. Select ALL Part 6 characters below whose names are inspired by real-world fashion brands or designers:",
+    "options": [
+      { "id": "a", "text": "Ermes Costello", "image": "images/p6-ermes.jpg", "imageSource": "jojo:Ermes Costello" },
+      { "id": "b", "text": "Narciso Anasui", "image": "images/p6-anasui.jpg", "imageSource": "jojo:Narciso Anasui" },
+      { "id": "c", "text": "Enrico Pucci", "image": "images/p6-pucci.jpg", "imageSource": "jojo:Enrico Pucci" },
+      { "id": "d", "text": "Jolyne Cujoh", "image": "images/p6-jolyne.jpg", "imageSource": "jojo:Jolyne Cujoh" }
+    ],
+    "correct": ["a", "b", "c"],
+    "explanation": "Ermes (Hermès), Narciso Anasui (Narciso Rodriguez and Anna Sui), and Enrico Pucci (Emilio Pucci) are all luxury fashion references. Jolyne's name comes from Dolly Parton's song \"Jolene\" instead."
+  },
+  {
+    "id": "p6-m1",
+    "parts": [6],
+    "difficulty": 3,
+    "type": "true_false",
+    "category": "characters",
+    "mangaOnly": true,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p6-anasui.jpg",
+    "explanationImageSource": "jojo:Narciso Anasui",
+    "question": "True or False: In his very first manga appearance inside Emporio's ghost room, Narciso Anasui was originally drawn with a feminine appearance before Araki redesigned him as a man.",
+    "options": [
+      { "id": "t", "text": "True" },
+      { "id": "f", "text": "False" }
+    ],
+    "correct": ["t"],
+    "explanation": "True! Anasui debuted looking female in the manga before switching to his familiar male design later on. The anime kept him male from the very start to avoid confusion."
+  }
+]

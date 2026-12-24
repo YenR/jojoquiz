@@ -1,0 +1,319 @@
+[
+  {
+    "id": "p5-01",
+    "parts": [5],
+    "difficulty": 1,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-giorno.jpg",
+    "imageSource": "jojo:Giorno Giovanna",
+    "question": "What is Giorno Giovanna's famous recurring line about his ambition in Italy?",
+    "options": [
+      { "id": "a", "text": "\"I, Giorno Giovanna, will rule Naples.\"" },
+      { "id": "b", "text": "\"I, Giorno Giovanna, have a dream.\"" },
+      { "id": "c", "text": "\"I, Giorno Giovanna, never lose.\"" },
+      { "id": "d", "text": "\"I, Giorno Giovanna, am the golden wind.\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "Giorno's determination to rise through Passione and end its drug trade is anchored by this signature catchphrase."
+  },
+  {
+    "id": "p5-02",
+    "parts": [5],
+    "difficulty": 1,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-mista.jpg",
+    "imageSource": "jojo:Guido Mista",
+    "question": "Which number does gunslinger Guido Mista consider terribly unlucky, refusing to ever pick it or use it?",
+    "options": [
+      { "id": "a", "text": "3" },
+      { "id": "b", "text": "4" },
+      { "id": "c", "text": "7" },
+      { "id": "d", "text": "13" }
+    ],
+    "correct": ["b"],
+    "explanation": "Mista suffers from intense tetraphobia (fear of the number 4), even refusing to take a fourth slice of cake or number one of his Stand bullets 4."
+  },
+  {
+    "id": "p5-03",
+    "parts": [5],
+    "difficulty": 1,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p5-giorno.jpg",
+    "explanationImageSource": "jojo:Giorno Giovanna",
+    "question": "What insect motif appears as three brooches across Giorno Giovanna's jacket?",
+    "options": [
+      { "id": "a", "text": "Butterflies" },
+      { "id": "b", "text": "Ladybugs" },
+      { "id": "c", "text": "Scarabs" },
+      { "id": "d", "text": "Dragonflies" }
+    ],
+    "correct": ["b"],
+    "explanation": "Giorno's three ladybug brooches symbolize life and renewal, fitting his Gold Experience ability (he even turns one into a spare hand)."
+  },
+  {
+    "id": "p5-04",
+    "parts": [5],
+    "difficulty": 1,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "How does Leone Abbacchio \"welcome\" Giorno to Bruno Bucciarati's team during their first lunch together?",
+    "options": [
+      { "id": "a", "text": "He dumps a bowl of spaghetti on Giorno's head" },
+      { "id": "b", "text": "He secretly pours his own urine into Giorno's teacup" },
+      { "id": "c", "text": "He steals Giorno's wallet and passport" },
+      { "id": "d", "text": "He locks Giorno in the restaurant freezer" }
+    ],
+    "correct": ["b"],
+    "explanation": "Giorno drinks the entire cup without blinking, secretly turning one of his teeth into a jellyfish to absorb it."
+  },
+  {
+    "id": "p5-05",
+    "parts": [5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-bucciarati.jpg",
+    "imageSource": "jojo:Bruno Bucciarati",
+    "question": "Right after licking Giorno's cheek on the cable car, what bizarre claim does Bruno Bucciarati make?",
+    "options": [
+      { "id": "a", "text": "\"You smell like a Stand user!\"" },
+      { "id": "b", "text": "\"This taste... is the taste of a liar!\"" },
+      { "id": "c", "text": "\"Your sweat tastes like fear!\"" },
+      { "id": "d", "text": "\"I can taste your Joestar blood!\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "Bucciarati insists he can tell when someone is lying just by tasting the sweat on their face, making for one of the weirdest introductions in the series."
+  },
+  {
+    "id": "p5-06",
+    "parts": [5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p5-fugo.jpg",
+    "explanationImageSource": "jojo:Pannacotta Fugo",
+    "question": "What unusual design feature makes Pannacotta Fugo's suit instantly recognizable (and frequently compared to Swiss cheese)?",
+    "options": [
+      { "id": "a", "text": "Bright yellow polka dots" },
+      { "id": "b", "text": "Large circular holes cut straight through the jacket and pants" },
+      { "id": "c", "text": "Dozens of dangling silver zippers" },
+      { "id": "d", "text": "Torn sleeves held together by safety pins" }
+    ],
+    "correct": ["b"],
+    "explanation": "Fugo's tailored suit is covered in big round cutouts that reveal his patterned undershirt underneath."
+  },
+  {
+    "id": "p5-07",
+    "parts": [5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "While interrogating Mario Zucchero on the yacht to Capri, what bizarre thing do Narancia, Mista, and Fugo suddenly start doing right in front of his hanging head?",
+    "options": [
+      { "id": "a", "text": "Singing an Italian opera" },
+      { "id": "b", "text": "Performing a synchronized dance routine" },
+      { "id": "c", "text": "Playing poker for his clothes" },
+      { "id": "d", "text": "Cooking pasta in front of him" }
+    ],
+    "correct": ["b"],
+    "explanation": "Known lovingly by fans as the \"Torture Dance,\" the trio breaks into a full choreographed routine while sunlight burns Zucchero's eye through a pair of glasses."
+  },
+  {
+    "id": "p5-08",
+    "parts": [5],
+    "difficulty": 2,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-doppio.jpg",
+    "imageSource": "jojo:Vinegar Doppio",
+    "question": "What live animal does Doppio famously pick up and hold to his ear, completely convinced it is a ringing telephone from the Boss?",
+    "options": [
+      { "id": "a", "text": "A pigeon" },
+      { "id": "b", "text": "A frog" },
+      { "id": "c", "text": "A stray cat" },
+      { "id": "d", "text": "A lizard" }
+    ],
+    "correct": ["b"],
+    "explanation": "Doppio hallucinates ringing noises from all kinds of random objects around him (including a frog, a cigarette butt, and an ice cream cone) whenever Diavolo wants to speak to him."
+  },
+  {
+    "id": "p5-09",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-giorno.jpg",
+    "imageSource": "jojo:Giorno Giovanna",
+    "question": "Before his mother remarried and moved to Italy, what was Giorno Giovanna's original Japanese birth name?",
+    "options": [
+      { "id": "a", "text": "Kujo Haruki" },
+      { "id": "b", "text": "Haruno Shiobana" },
+      { "id": "c", "text": "Josuke Brando" },
+      { "id": "d", "text": "Renji Giovanna" }
+    ],
+    "correct": ["b"],
+    "explanation": "Born in Japan as Haruno Shiobana, his name was Italianized to Giorno Giovanna after he moved to Italy as a young boy."
+  },
+  {
+    "id": "p5-10",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p5-trish.jpg",
+    "explanationImageSource": "jojo:Trish Una",
+    "question": "What everyday symbols are printed across Trish Una's pink crop top and skirt?",
+    "options": [
+      { "id": "a", "text": "Musical notes" },
+      { "id": "b", "text": "Math symbols (plus, minus, multiply, and divide)" },
+      { "id": "c", "text": "Tiny hearts and diamonds" },
+      { "id": "d", "text": "Zodiac signs" }
+    ],
+    "correct": ["b"],
+    "explanation": "Trish's iconic outfit is patterned with stylized arithmetic symbols, matching the geometric flair of Part 5's fashion."
+  },
+  {
+    "id": "p5-11",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-polpo.jpg",
+    "imageSource": "jojo:Polpo",
+    "question": "To pass Polpo's initiation test and join the gang Passione, what must Giorno keep lit for 24 straight hours?",
+    "options": [
+      { "id": "a", "text": "A scented candle" },
+      { "id": "b", "text": "A lighter" },
+      { "id": "c", "text": "A cigar" },
+      { "id": "d", "text": "A matchstick" }
+    ],
+    "correct": ["b"],
+    "explanation": "Relighting the flame after it goes out accidentally unleashes Polpo's automatic Stand, Black Sabbath, to test whether the recruit is worthy of a Stand."
+  },
+  {
+    "id": "p5-12",
+    "parts": [5],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "During the chaotic body-swap triggered by Chariot Requiem in Rome, whose body does Guido Mista accidentally end up trapped inside?",
+    "options": [
+      { "id": "a", "text": "Giorno Giovanna's" },
+      { "id": "b", "text": "Trish Una's" },
+      { "id": "c", "text": "Narancia Ghirga's" },
+      { "id": "d", "text": "Bruno Bucciarati's" }
+    ],
+    "correct": ["b"],
+    "explanation": "Mista swaps directly with Trish, leading to plenty of awkward panic while Trish complains about how much Mista's body smells."
+  },
+  {
+    "id": "p5-13",
+    "parts": [5],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p5-doppio.jpg",
+    "imageSource": "jojo:Vinegar Doppio",
+    "question": "Everyone just calls Diavolo's nervous other half \"Doppio,\" but what is his surprisingly kitchen-themed first name?",
+    "options": [
+      { "id": "a", "text": "Pepper" },
+      { "id": "b", "text": "Vinegar" },
+      { "id": "c", "text": "Basil" },
+      { "id": "d", "text": "Olive" }
+    ],
+    "correct": ["b"],
+    "explanation": "His full name is Vinegar Doppio (literally \"Vinegar Double\" in Italian), fitting Part 5's food-naming tradition and his dual personality."
+  },
+  {
+    "id": "p5-14",
+    "parts": [5],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Almost every character in Golden Wind is named after an Italian food or ingredient. What fruit does Narancia Ghirga's first name come from?",
+    "options": [
+      { "id": "a", "text": "Lemon" },
+      { "id": "b", "text": "Orange" },
+      { "id": "c", "text": "Peach" },
+      { "id": "d", "text": "Grape" }
+    ],
+    "correct": ["b"],
+    "explanation": "\"Narancia\" is a play on the Italian word arancia (orange), just like Pannacotta (panna cotta), Risotto, and Prosciutto."
+  },
+  {
+    "id": "p5-15",
+    "parts": [5],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "In the \"Sleeping Slaves\" epilogue arc (set right before Giorno meets the team), whose face does the stone Stand Rolling Stones first carve into itself to predict their fated death?",
+    "options": [
+      { "id": "a", "text": "Giorno Giovanna" },
+      { "id": "b", "text": "Bruno Bucciarati" },
+      { "id": "c", "text": "Guido Mista" },
+      { "id": "d", "text": "Leone Abbacchio" }
+    ],
+    "correct": ["b"],
+    "explanation": "Mista smashes the rock to save Bucciarati, only for the broken stone to reveal the fates of Bucciarati, Abbacchio, and Narancia alike."
+  },
+  {
+    "id": "p5-16",
+    "parts": [5],
+    "difficulty": 4,
+    "type": "multi_select",
+    "category": "music",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Select ALL Part 5 Stands below that are named directly after a real-world rock band (rather than a song or album):",
+    "options": [
+      { "id": "a", "text": "Aerosmith", "image": "images/p5-aerosmith.jpg", "imageSource": "jojo:Aerosmith" },
+      { "id": "b", "text": "Metallica", "image": "images/p5-metallica.jpg", "imageSource": "jojo:Metallica" },
+      { "id": "c", "text": "King Crimson", "image": "images/p5-king-crimson.jpg", "imageSource": "jojo:King Crimson" },
+      { "id": "d", "text": "Sticky Fingers", "image": "images/p5-sticky-fingers.jpg", "imageSource": "jojo:Sticky Fingers" }
+    ],
+    "correct": ["a", "b", "c"],
+    "explanation": "Aerosmith, Metallica, and King Crimson are all famous rock bands. Sticky Fingers is the name of a 1971 album by The Rolling Stones (whose original cover even had a real working zipper on it)."
+  }
+]

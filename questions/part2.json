@@ -1,0 +1,321 @@
+[
+  {
+    "id": "p2-01",
+    "parts": [2],
+    "difficulty": 1,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-joseph.jpg",
+    "imageSource": "jojo:Joseph Joestar",
+    "question": "What is the legendary \"Secret Joestar Family Technique\" that Joseph unveils in New York?",
+    "options": [
+      { "id": "a", "text": "Predicting your opponent's next line" },
+      { "id": "b", "text": "Running away as fast as possible" },
+      { "id": "c", "text": "Pulling out a hidden machine gun" },
+      { "id": "d", "text": "Throwing Hamon-charged clacker balls" }
+    ],
+    "correct": ["b"],
+    "explanation": "Even though Joseph does all four of these in Part 2, his grand \"Secret Joestar Technique\" is simply bolting as fast as his legs can carry him."
+  },
+  {
+    "id": "p2-02",
+    "parts": [2],
+    "difficulty": 1,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "How does Joseph attempt to sneak past the guards at the German base in Mexico to rescue Speedwagon?",
+    "options": [
+      { "id": "a", "text": "Disguised as an officer" },
+      { "id": "b", "text": "Hiding inside a wooden supply crate" },
+      { "id": "c", "text": "Dressed in a pink dress and wig bringing tequila" },
+      { "id": "d", "text": "Pretending to be a traveling magician" }
+    ],
+    "correct": ["c"],
+    "explanation": "\"Tequila Joseph\" is one of the most iconic disguises in the entire series, even if his giant biceps blew his cover instantly."
+  },
+  {
+    "id": "p2-03",
+    "parts": [2],
+    "difficulty": 1,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p2-caesar.jpg",
+    "explanationImageSource": "jojo:Caesar Anthonio Zeppeli",
+    "question": "What signature object does Caesar Anthonio Zeppeli infuse with Hamon to fight his enemies?",
+    "options": [
+      { "id": "a", "text": "Steel clacker balls" },
+      { "id": "b", "text": "Soap bubbles" },
+      { "id": "c", "text": "Playing cards" },
+      { "id": "d", "text": "Wine bottles" }
+    ],
+    "correct": ["b"],
+    "explanation": "Using specially oiled gloves, Caesar launches razor-sharp Bubble Cutters and sunlight-focusing Bubble Lenses."
+  },
+  {
+    "id": "p2-04",
+    "parts": [2],
+    "difficulty": 1,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-kars.jpg",
+    "imageSource": "jojo:Kars",
+    "question": "What priceless gemstone do the Pillar Men hunt throughout Battle Tendency to conquer the sun?",
+    "options": [
+      { "id": "a", "text": "The Crimson Eye" },
+      { "id": "b", "text": "The Red Stone of Aja" },
+      { "id": "c", "text": "The Star of Venice" },
+      { "id": "d", "text": "The Solar Diamond" }
+    ],
+    "correct": ["b"],
+    "explanation": "Slotted into the Stone Mask and struck by light, the flawless Red Stone of Aja (\"Super Aja\") unlocks the Ultimate Lifeform."
+  },
+  {
+    "id": "p2-05",
+    "parts": [2],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p2-caesar.jpg",
+    "explanationImageSource": "jojo:Caesar Anthonio Zeppeli",
+    "question": "What pattern appears on Caesar Zeppeli's iconic headband, which Joseph ties around his own head after Caesar falls?",
+    "options": [
+      { "id": "a", "text": "Black and white checkers" },
+      { "id": "b", "text": "Repeating triangles (chevrons)" },
+      { "id": "c", "text": "Purple stars" },
+      { "id": "d", "text": "Golden lightning bolts" }
+    ],
+    "correct": ["b"],
+    "explanation": "With his last breath, Caesar seals Wamuu's antidote ring and his triangle-patterned headband inside a blood bubble for Joseph."
+  },
+  {
+    "id": "p2-06",
+    "parts": [2],
+    "difficulty": 2,
+    "type": "single",
+    "category": "weapons",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "What real-world retro toy does Joseph turn into a Hamon-charged weapon during his fights against the Pillar Men?",
+    "options": [
+      { "id": "a", "text": "A yo-yo" },
+      { "id": "b", "text": "Clacker balls" },
+      { "id": "c", "text": "A slinky" },
+      { "id": "d", "text": "Spinning tops" }
+    ],
+    "correct": ["b"],
+    "explanation": "Joseph's \"Clacker Volley\" uses heavy steel American clacker balls, which hilariously did not even exist yet in 1938."
+  },
+  {
+    "id": "p2-07",
+    "parts": [2],
+    "difficulty": 2,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p2-stroheim.jpg",
+    "explanationImageSource": "jojo:Rudol von Stroheim",
+    "question": "After being rebuilt as a cyborg, what heavy weapon does Rudol von Stroheim proudly unfold from inside his torso?",
+    "options": [
+      { "id": "a", "text": "A flamethrower" },
+      { "id": "b", "text": "A heavy machine gun" },
+      { "id": "c", "text": "A UV laser cannon" },
+      { "id": "d", "text": "A rocket launcher" }
+    ],
+    "correct": ["b"],
+    "explanation": "Boasting that German science is the finest in the world, Stroheim unveils a rapid-fire abdominal machine gun (later adding UV shoulder cannons)."
+  },
+  {
+    "id": "p2-08",
+    "parts": [2],
+    "difficulty": 2,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-lisa-lisa.jpg",
+    "imageSource": "jojo:Lisa Lisa",
+    "question": "What is Lisa Lisa's true relationship to Joseph Joestar?",
+    "options": [
+      { "id": "a", "text": "His older sister" },
+      { "id": "b", "text": "His aunt" },
+      { "id": "c", "text": "His biological mother" },
+      { "id": "d", "text": "His grandmother's cousin" }
+    ],
+    "correct": ["c"],
+    "explanation": "Lisa Lisa is actually Elizabeth Joestar, the orphaned baby Erina rescued in Part 1, who grew up to marry Joseph's father."
+  },
+  {
+    "id": "p2-09",
+    "parts": [2],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-esidisi.jpg",
+    "imageSource": "jojo:Esidisi",
+    "question": "During his battle with Joseph, what unexpected thing does the terrifying Pillar Man Esidisi do after losing his arm to calm himself down?",
+    "options": [
+      { "id": "a", "text": "Laughs maniacally for a full minute" },
+      { "id": "b", "text": "Bursts into hysterical, bawling tears" },
+      { "id": "c", "text": "Meditates upside down" },
+      { "id": "d", "text": "Bites a lit stick of dynamite" }
+    ],
+    "correct": ["b"],
+    "explanation": "Esidisi suddenly sobs like a toddler to vent his frustration, then snaps right back to stone-cold composure."
+  },
+  {
+    "id": "p2-10",
+    "parts": [2],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-lisa-lisa.jpg",
+    "imageSource": "jojo:Lisa Lisa",
+    "question": "Thanks to lifelong Hamon breathing, Lisa Lisa looks like she is in her twenties. How old is she actually during Battle Tendency?",
+    "options": [
+      { "id": "a", "text": "38" },
+      { "id": "b", "text": "50" },
+      { "id": "c", "text": "62" },
+      { "id": "d", "text": "75" }
+    ],
+    "correct": ["b"],
+    "explanation": "Born in 1888 right before the end of Part 1, Lisa Lisa is 50 years old during Part 2."
+  },
+  {
+    "id": "p2-11",
+    "parts": [2],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-suzi-q.jpg",
+    "imageSource": "jojo:Suzi Q",
+    "question": "Why does Joseph accidentally walk in on his own funeral at the very end of Battle Tendency?",
+    "options": [
+      { "id": "a", "text": "Speedwagon faked his death to fool the press" },
+      { "id": "b", "text": "Suzi Q forgot to send the telegram saying he was alive" },
+      { "id": "c", "text": "He stayed away so he could marry Suzi Q in secret" },
+      { "id": "d", "text": "He wanted to prank Erina" }
+    ],
+    "correct": ["b"],
+    "explanation": "After nursing Joseph back to health and marrying him in Italy, Suzi Q simply forgot to wire the good news back to New York."
+  },
+  {
+    "id": "p2-12",
+    "parts": [2],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-kars.jpg",
+    "imageSource": "jojo:Kars",
+    "question": "Right after becoming the Ultimate Lifeform, what harmless-looking creature does Kars transform his hand into?",
+    "options": [
+      { "id": "a", "text": "A hummingbird" },
+      { "id": "b", "text": "A squirrel" },
+      { "id": "c", "text": "A housecat" },
+      { "id": "d", "text": "A golden beetle" }
+    ],
+    "correct": ["b"],
+    "explanation": "Kars turns his hand into a terrifyingly lethal squirrel that immediately attacks the German soldiers around him."
+  },
+  {
+    "id": "p2-13",
+    "parts": [2],
+    "difficulty": 4,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Lisa Lisa's signature scarf conducts 100% of her Hamon energy. What bizarre material is it woven from?",
+    "options": [
+      { "id": "a", "text": "Spider silk from Tibet" },
+      { "id": "b", "text": "Fibers from 30,000 Satiporoja Beetles" },
+      { "id": "c", "text": "Spun silver dipped in holy water" },
+      { "id": "d", "text": "Hair from ancient Hamon masters" }
+    ],
+    "correct": ["b"],
+    "explanation": "Both Straizo and Lisa Lisa use scarves woven from 30,000 Satiporoja Beetles, acting like a lightning rod for Hamon."
+  },
+  {
+    "id": "p2-14",
+    "parts": [2],
+    "difficulty": 4,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-wamuu.jpg",
+    "imageSource": "jojo:Wamuu",
+    "question": "How many days do Wamuu and Esidisi's poisoned \"Wedding Rings of Death\" give Joseph before they dissolve inside his body?",
+    "options": [
+      { "id": "a", "text": "14 days" },
+      { "id": "b", "text": "21 days" },
+      { "id": "c", "text": "33 days" },
+      { "id": "d", "text": "45 days" }
+    ],
+    "correct": ["c"],
+    "explanation": "Both rings are set to melt in exactly 33 days, setting the ticking clock for Joseph's intense training in Venice."
+  },
+  {
+    "id": "p2-15",
+    "parts": [2],
+    "difficulty": 4,
+    "type": "single",
+    "category": "locations",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p2-air-supplena.jpg",
+    "imageSource": "jojo:Air Supplena Island",
+    "question": "What is the name of Lisa Lisa's private Hamon training island near Venice (home to the oily Hell Climb Pillar)?",
+    "options": [
+      { "id": "a", "text": "Capri Island" },
+      { "id": "b", "text": "Air Supplena Island" },
+      { "id": "c", "text": "Aja Isle" },
+      { "id": "d", "text": "San Giorgio Island" }
+    ],
+    "correct": ["b"],
+    "explanation": "Air Supplena Island is another subtle Araki music nod, named after the soft-rock duo Air Supply."
+  },
+  {
+    "id": "p2-16",
+    "parts": [2],
+    "difficulty": 4,
+    "type": "multi_select",
+    "category": "music",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Select ALL Part 2 characters below whose names reference a classic rock or pop band:",
+    "options": [
+      { "id": "a", "text": "Kars", "image": "images/p2-kars.jpg", "imageSource": "jojo:Kars" },
+      { "id": "b", "text": "Wamuu", "image": "images/p2-wamuu.jpg", "imageSource": "jojo:Wamuu" },
+      { "id": "c", "text": "Esidisi", "image": "images/p2-esidisi.jpg", "imageSource": "jojo:Esidisi" },
+      { "id": "d", "text": "Rudol von Stroheim", "image": "images/p2-stroheim.jpg", "imageSource": "jojo:Rudol von Stroheim" }
+    ],
+    "correct": ["a", "b", "c"],
+    "explanation": "Kars (The Cars), Wamuu (Wham!), and Esidisi (AC/DC) are all music nods. Rudol von Stroheim is named after silent-film director Erich von Stroheim."
+  }
+]

@@ -1,0 +1,320 @@
+[
+  {
+    "id": "p3-01",
+    "parts": [3],
+    "difficulty": 1,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-jotaro.jpg",
+    "imageSource": "jojo:Jotaro Kujo",
+    "question": "What is Jotaro Kujo's trademark exasperated catchphrase throughout Stardust Crusaders?",
+    "options": [
+      { "id": "a", "text": "\"What a drag.\"" },
+      { "id": "b", "text": "\"Good grief.\"" },
+      { "id": "c", "text": "\"Give me a break.\"" },
+      { "id": "d", "text": "\"Not my problem.\"" }
+    ],
+    "correct": ["b"],
+    "explanation": "Whether facing a deadly Stand user or his own grandfather's antics, Jotaro's deadpan \"Good grief\" (\"Yare yare daze\") is his go-to reaction."
+  },
+  {
+    "id": "p3-02",
+    "parts": [3],
+    "difficulty": 1,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-iggy.jpg",
+    "imageSource": "jojo:Iggy",
+    "question": "What snack does the grumpy Boston Terrier Iggy obsessively love to chew on?",
+    "options": [
+      { "id": "a", "text": "Beef jerky" },
+      { "id": "b", "text": "Coffee-flavored gum" },
+      { "id": "c", "text": "Bacon strips" },
+      { "id": "d", "text": "Chocolate biscuits" }
+    ],
+    "correct": ["b"],
+    "explanation": "Iggy refuses to cooperate with anyone unless coffee-flavored gum is involved, and he loves farting right in Polnareff's face after eating it."
+  },
+  {
+    "id": "p3-03",
+    "parts": [3],
+    "difficulty": 1,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Why do Jotaro, Joseph, and their allies have a strict 50-day deadline to reach Egypt and defeat DIO?",
+    "options": [
+      { "id": "a", "text": "DIO's vampire ritual finishes in 50 days" },
+      { "id": "b", "text": "Jotaro's mother Holly is dying from a Stand she cannot control" },
+      { "id": "c", "text": "Joseph's cursed wound will turn fatal in 50 days" },
+      { "id": "d", "text": "The Speedwagon Foundation can only track DIO for 50 days" }
+    ],
+    "correct": ["b"],
+    "explanation": "DIO's return awakened Stands across the Joestar bloodline, and Holly's gentle nature meant her Stand began draining her life force."
+  },
+  {
+    "id": "p3-04",
+    "parts": [3],
+    "difficulty": 1,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p3-dio.jpg",
+    "explanationImageSource": "jojo:DIO",
+    "question": "In the final battle in Cairo, what massive construction vehicle does DIO drop directly onto Jotaro from mid-air?",
+    "options": [
+      { "id": "a", "text": "A wrecking ball" },
+      { "id": "b", "text": "A bulldozer" },
+      { "id": "c", "text": "A road roller" },
+      { "id": "d", "text": "A concrete mixer" }
+    ],
+    "correct": ["c"],
+    "explanation": "Mid time-stop, DIO vanishes and returns from the sky holding an entire road roller just to flatten Jotaro."
+  },
+  {
+    "id": "p3-05",
+    "parts": [3],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p3-kakyoin.jpg",
+    "explanationImageSource": "jojo:Noriaki Kakyoin",
+    "question": "What distinctive pair of earrings does Noriaki Kakyoin wear throughout Stardust Crusaders?",
+    "options": [
+      { "id": "a", "text": "Gold hoops" },
+      { "id": "b", "text": "Red cherries" },
+      { "id": "c", "text": "Emerald teardrops" },
+      { "id": "d", "text": "Miniature sunglasses" }
+    ],
+    "correct": ["b"],
+    "explanation": "Kakyoin wears red cherry earrings, matching his favorite fruit (and his infamous \"rerorerorero\" cherry-rolling habit)."
+  },
+  {
+    "id": "p3-06",
+    "parts": [3],
+    "difficulty": 2,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p3-polnareff.jpg",
+    "explanationImageSource": "jojo:Jean Pierre Polnareff",
+    "question": "What shape are Jean Pierre Polnareff's dangling red earrings?",
+    "options": [
+      { "id": "a", "text": "Tiny fencing swords" },
+      { "id": "b", "text": "Two halves of a broken heart" },
+      { "id": "c", "text": "French fleur-de-lis" },
+      { "id": "d", "text": "Silver stars" }
+    ],
+    "correct": ["b"],
+    "explanation": "Polnareff's dramatic earrings form the two matching halves of a broken heart, fitting his hopeless romantic streak."
+  },
+  {
+    "id": "p3-07",
+    "parts": [3],
+    "difficulty": 2,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Throughout the trip to Egypt, what ordinary everyday location keeps becoming the site of Polnareff's worst ambushes and disasters?",
+    "options": [
+      { "id": "a", "text": "Train dining cars" },
+      { "id": "b", "text": "Public restrooms" },
+      { "id": "c", "text": "Hotel elevators" },
+      { "id": "d", "text": "Souvenir shops" }
+    ],
+    "correct": ["b"],
+    "explanation": "From a pig poking out of a toilet in India to Enya's ambush in Pakistan, Polnareff can never seem to use a bathroom in peace."
+  },
+  {
+    "id": "p3-08",
+    "parts": [3],
+    "difficulty": 2,
+    "type": "single",
+    "category": "lore",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Before the Egyptian God Stand users show up, what theme are the main Stands in Stardust Crusaders named after?",
+    "options": [
+      { "id": "a", "text": "Classic rock albums" },
+      { "id": "b", "text": "Major Arcana Tarot cards" },
+      { "id": "c", "text": "Zodiac constellations" },
+      { "id": "d", "text": "Greek mythological heroes" }
+    ],
+    "correct": ["b"],
+    "explanation": "Avdol even draws Star Platinum's name directly from a Tarot deck when Jotaro first awakens his Stand."
+  },
+  {
+    "id": "p3-09",
+    "parts": [3],
+    "difficulty": 3,
+    "type": "single",
+    "category": "outfits",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p3-dio.jpg",
+    "explanationImageSource": "jojo:DIO",
+    "question": "In Part 3, DIO's iconic yellow outfit is covered in green hearts. What quirky style of footwear completes the look?",
+    "options": [
+      { "id": "a", "text": "Spiked platform boots" },
+      { "id": "b", "text": "Curled-toe elf shoes" },
+      { "id": "c", "text": "Knee-high combat boots" },
+      { "id": "d", "text": "Gold-strapped sandals" }
+    ],
+    "correct": ["b"],
+    "explanation": "Despite radiating pure menace, DIO spends the entire Cairo climax fighting in pointy, curled-toe golden elf shoes."
+  },
+  {
+    "id": "p3-10",
+    "parts": [3],
+    "difficulty": 3,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-darby.jpg",
+    "imageSource": "jojo:Daniel J. D'Arby",
+    "question": "During the high-stakes poker match against Daniel J. D'Arby, what shocking final wager does Jotaro raise to bluff D'Arby into a total meltdown?",
+    "options": [
+      { "id": "a", "text": "His own Stand" },
+      { "id": "b", "text": "His mother Holly's soul" },
+      { "id": "c", "text": "The Speedwagon Foundation's fortune" },
+      { "id": "d", "text": "Joseph's remaining lifespan" }
+    ],
+    "correct": ["b"],
+    "explanation": "Without even looking at his cards, Jotaro casually bets Kakyoin's soul and then his own mother's soul, completely shattering D'Arby's nerves."
+  },
+  {
+    "id": "p3-11",
+    "parts": [3],
+    "difficulty": 3,
+    "type": "single",
+    "category": "quotes",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "After waking up from DIO's blood transfusion, Joseph pranks Jotaro by pretending DIO took over his body. Jotaro tests him by asking who sang the Michael Jackson parody \"Eat It.\" Who does Joseph correctly name?",
+    "options": [
+      { "id": "a", "text": "Elton John" },
+      { "id": "b", "text": "Freddie Mercury" },
+      { "id": "c", "text": "\"Weird Al\" Yankovic" },
+      { "id": "d", "text": "Billy Joel" }
+    ],
+    "correct": ["c"],
+    "explanation": "Joseph immediately shouts \"Weird Al\" Yankovic to prove it is really him, narrowly avoiding a Star Platinum punch to the face."
+  },
+  {
+    "id": "p3-12",
+    "parts": [3],
+    "difficulty": 3,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": "images/p3-avdol.jpg",
+    "imageSource": "jojo:Muhammad Avdol",
+    "question": "Before joining Joseph and Jotaro on the trip to Egypt, what was Muhammad Avdol's day job in Cairo?",
+    "options": [
+      { "id": "a", "text": "Antiques dealer" },
+      { "id": "b", "text": "Fortune teller" },
+      { "id": "c", "text": "Spice merchant" },
+      { "id": "d", "text": "Museum curator" }
+    ],
+    "correct": ["b"],
+    "explanation": "Avdol worked as a fortune teller in Cairo, which is why he carries Tarot cards and understands Stand lore so deeply."
+  },
+  {
+    "id": "p3-13",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "single",
+    "category": "fashion",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "explanationImage": "images/p3-clint-eastwood.jpg",
+    "explanationImageSource": "wiki:Clint Eastwood",
+    "question": "Which legendary Hollywood actor did Hirohiko Araki directly base Jotaro Kujo's stoic demeanor, posture, and straight-brimmed hat on?",
+    "options": [
+      { "id": "a", "text": "Arnold Schwarzenegger" },
+      { "id": "b", "text": "Clint Eastwood" },
+      { "id": "c", "text": "Sylvester Stallone" },
+      { "id": "d", "text": "James Dean" }
+    ],
+    "correct": ["b"],
+    "explanation": "Araki grew up watching Eastwood's Westerns and Dirty Harry films. In 2012 he finally met Clint Eastwood in person and even got a photo of Eastwood doing a Jotaro pose."
+  },
+  {
+    "id": "p3-14",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "single",
+    "category": "characters",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "While hiding out on an island after faking his death, Muhammad Avdol raises chickens. What does he name his three favorites?",
+    "options": [
+      { "id": "a", "text": "Cairo, Giza, and Luxor" },
+      { "id": "b", "text": "Prince, Michael, and Lionel" },
+      { "id": "c", "text": "Star, Moon, and Sun" },
+      { "id": "d", "text": "Elvis, Bowie, and Freddie" }
+    ],
+    "correct": ["b"],
+    "explanation": "Avdol named his chickens Prince, Michael, and Lionel after the pop icons Prince, Michael Jackson, and Lionel Richie."
+  },
+  {
+    "id": "p3-15",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "single",
+    "category": "story",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "With his final strength in Cairo, how does Kakyoin signal the secret of DIO's Stand, The World, to Joseph?",
+    "options": [
+      { "id": "a", "text": "He carves \"TIME\" into a brick wall" },
+      { "id": "b", "text": "He shatters a clock tower with Emerald Splash" },
+      { "id": "c", "text": "He stops Joseph's wristwatch" },
+      { "id": "d", "text": "He points at the rising sun" }
+    ],
+    "correct": ["b"],
+    "explanation": "Seeing the destroyed clock face freeze in place, Joseph realizes DIO's Stand can stop time itself."
+  },
+  {
+    "id": "p3-16",
+    "parts": [3],
+    "difficulty": 4,
+    "type": "multi_select",
+    "category": "music",
+    "mangaOnly": false,
+    "hidePartHint": false,
+    "image": null,
+    "question": "Select ALL Part 3 characters below whose names are inspired by real-world musicians:",
+    "options": [
+      { "id": "a", "text": "Jean Pierre Polnareff", "image": "images/p3-polnareff.jpg", "imageSource": "jojo:Jean Pierre Polnareff" },
+      { "id": "b", "text": "Vanilla Ice", "image": "images/p3-vanilla-ice.jpg", "imageSource": "jojo:Vanilla Ice" },
+      { "id": "c", "text": "Muhammad Avdol", "image": "images/p3-avdol.jpg", "imageSource": "jojo:Muhammad Avdol" },
+      { "id": "d", "text": "Noriaki Kakyoin", "image": "images/p3-kakyoin.jpg", "imageSource": "jojo:Noriaki Kakyoin" }
+    ],
+    "correct": ["a", "b", "c"],
+    "explanation": "Polnareff (Michel Polnareff), Vanilla Ice (Vanilla Ice), and Avdol (Paula Abdul) are all musical nods. Kakyoin is named after a real neighborhood in Araki's hometown of Sendai."
+  }
+]

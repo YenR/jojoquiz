@@ -3,49 +3,63 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bizarre Quiz</title>
+  <title>ジョジョの奇妙なクイズ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Inter:wght@400;500;600;700&family=Shippori+Mincho:wght@700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./style.css" />
 </head>
 <body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Start-screen-only Menacing Easter egg layer -->
+  <div id="menacing-layer" class="menacing-layer" aria-hidden="true">
+    <span class="menacing-glyph g1">ゴ</span>
+    <span class="menacing-glyph g2">ゴ</span>
+    <span class="menacing-glyph g3">ゴ</span>
+    <span class="menacing-glyph g4">ゴ</span>
+    <span class="menacing-glyph g5">ゴ</span>
+    <span class="menacing-glyph g6">ゴ</span>
+  </div>
+
+  <!-- Toast for Easter egg popups -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
   <div class="app-shell">
     <!-- START SCREEN -->
     <main id="screen-start" class="card screen active">
       <div class="accent-bar"></div>
+      <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+      <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+
       <header class="hero">
-        <span class="eyebrow">Interactive Trivia</span>
-        <h1>Bizarre Quiz</h1>
-        <p class="subtitle">Pick which Parts to include. 20 balanced questions per run, untimed, with two 50/50 lifelines.</p>
+        <h1 id="start-title" class="jp-title">ジョジョの奇妙なクイズ</h1>
+        <div class="hero-logo-wrap">
+          <img
+            src="./images/jojo-logo.png"
+            alt="JoJo's Bizarre Adventure"
+            class="hero-logo"
+            onerror="this.parentElement.classList.add('hidden')"
+          />
+        </div>
+        <p class="subtitle">Pick which Parts to include.</p>
       </header>
 
       <section class="panel">
         <div class="panel-header">
           <h2>Included Parts</h2>
-          <div class="quick-actions">
-            <button type="button" id="btn-anime-only" class="text-btn">Anime (1–6)</button>
-            <button type="button" id="btn-all-parts" class="text-btn">All (1–8)</button>
-          </div>
         </div>
         <div id="part-toggles" class="part-grid"></div>
       </section>
 
-      <section class="panel toggle-row">
-        <div>
-          <div class="toggle-title">Include Manga-Only Trivia</div>
-          <div class="toggle-desc">Adds bonus facts &amp; spin-offs not covered in the anime.</div>
-        </div>
-        <label class="switch">
-          <input type="checkbox" id="toggle-manga" />
-          <span class="slider"></span>
-        </label>
-      </section>
-
-      <div id="pool-status" class="pool-status">Loading questions...</div>
+      <div id="start-error" class="start-error hidden"></div>
 
       <div class="start-actions">
-        <button type="button" id="btn-start" class="btn-primary" disabled>Start Quiz</button>
+        <button type="button" id="btn-start" class="btn-start-hero" disabled>
+          <span class="start-star" aria-hidden="true">★</span>
+          <span>Start Quiz</span>
+          <span class="start-star" aria-hidden="true">★</span>
+        </button>
         <button type="button" id="btn-history" class="btn-secondary hidden">Run History</button>
       </div>
     </main>
@@ -55,7 +69,6 @@
       <div id="quiz-accent-bar" class="accent-bar"></div>
 
       <div class="quiz-topbar">
-        <button type="button" id="btn-quit" class="icon-btn" aria-label="Back to menu">✕</button>
         <div class="progress-wrap">
           <div class="progress-meta">
             <span id="q-counter">1 / 20</span>
@@ -72,7 +85,7 @@
 
       <div class="q-badges">
         <span id="q-part-badge" class="badge">Part 1</span>
-        <span id="q-manga-badge" class="badge badge-manga hidden">Manga</span>
+        <span id="q-manga-badge" class="badge badge-manga hidden">Manga Trivia</span>
       </div>
 
       <div id="q-image-wrap" class="q-image-wrap hidden">
@@ -94,22 +107,40 @@
         <p id="feedback-explanation" class="feedback-explanation hidden"></p>
         <button type="button" id="btn-next" class="btn-primary">Next Question →</button>
       </div>
+
+      <!-- Hidden Harvest Easter egg -->
+      <button type="button" id="btn-harvest" class="harvest-btn hidden" aria-label="Hidden Harvest">
+        <img
+          src="./images/easter-harvest.png"
+          alt="Harvest"
+          onerror="this.classList.add('hidden'); this.nextElementSibling.classList.remove('hidden');"
+        />
+        <span class="harvest-fallback hidden" aria-hidden="true">✦</span>
+      </button>
     </main>
 
     <!-- RESULTS SCREEN -->
     <main id="screen-results" class="card screen">
       <div class="accent-bar"></div>
 
+      <!-- Subtle secret star for personal note -->
+      <button type="button" id="btn-secret-star" class="secret-star-btn hidden" aria-label="Secret note">★</button>
+
       <div class="results-header">
         <span class="eyebrow">Run Complete</span>
         <div class="rank-row">
           <div id="res-rank-badge" class="rank-badge">A</div>
           <div>
-            <h2 id="res-rank-title" class="rank-title">Stand Master</h2>
+            <h2 id="res-rank-title" class="rank-title">Stardust Crusader</h2>
             <p id="res-score-line" class="subtitle">16 / 20 Correct (80%)</p>
           </div>
         </div>
       </div>
+
+      <section id="achievements-panel" class="panel hidden">
+        <h3 class="section-label">Achievements Earned</h3>
+        <div id="achievements-list" class="achievements-list"></div>
+      </section>
 
       <section class="panel stand-panel">
         <h3 class="section-label">Stand Parameters</h3>
@@ -146,6 +177,15 @@
       </div>
       <div id="history-list" class="history-list"></div>
       <button type="button" id="btn-clear-history" class="text-btn danger-text">Clear Saved History</button>
+    </div>
+  </div>
+
+  <!-- SECRET NOTE MODAL -->
+  <div id="secret-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-card card secret-modal-card">
+      <div class="secret-modal-star" aria-hidden="true">★</div>
+      <p id="secret-note-text" class="secret-note-text"></p>
+      <button type="button" id="btn-close-secret" class="btn-secondary">Close</button>
     </div>
   </div>
 
