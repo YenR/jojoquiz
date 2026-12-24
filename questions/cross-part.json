@@ -10,7 +10,7 @@
     "image": null,
     "explanationImage": "images/p12-straizo.jpg",
     "explanationImageSource": "jojo:Straizo",
-    "question": "Who actually adopted and raised the orphaned baby girl that Erina saved at the end of Part 1 (who later becomes Lisa Lisa)?",
+    "question": "Who actually adopted and raised the orphaned baby girl that Erina saved at the end of Part 1?",
     "options": [
       { "id": "a", "text": "Erina Joestar" },
       { "id": "b", "text": "Robert E. O. Speedwagon" },
@@ -18,7 +18,7 @@
       { "id": "d", "text": "Baron Will A. Zeppeli" }
     ],
     "correct": ["c"],
-    "explanation": "Erina handed the rescued baby, Elizabeth, over to Straizo, who raised her and trained her in Hamon before she eventually became Joseph's mother, Lisa Lisa."
+    "explanation": "Erina handed the rescued baby, Elizabeth, over to Straizo, who raised her and trained her in Hamon before she eventually became Lisa Lisa."
   },
   {
     "id": "p34-01",
@@ -31,12 +31,12 @@
     "image": null,
     "explanationImage": "images/p34-jotaro-p4.jpg",
     "explanationImageSource": "jojo:Jotaro Kujo",
-    "question": "When Jotaro Kujo returns in Part 4, he swaps his dark Part 3 school uniform for a crisp white coat and hat featuring golden pins of what ocean animal?",
+    "question": "When Jotaro Kujo returns in Part 4, he swaps his dark Part 3 school uniform for a white coat and hat featuring golden pins of what animal?",
     "options": [
-      { "id": "a", "text": "Sharks" },
-      { "id": "b", "text": "Dolphins" },
-      { "id": "c", "text": "Whales" },
-      { "id": "d", "text": "Sea turtles" }
+      { "id": "a", "text": "Shark" },
+      { "id": "b", "text": "Dolphin" },
+      { "id": "c", "text": "Whale" },
+      { "id": "d", "text": "Turtle" }
     ],
     "correct": ["b"],
     "explanation": "Jotaro's Part 4 coat and cap feature dolphin pins (including two dolphins forming a heart on his shoulder), matching his new career as a marine biologist."
@@ -53,8 +53,8 @@
     "question": "Why does Giorno Giovanna have the Joestar star birthmark on his shoulder even though DIO is his biological father?",
     "options": [
       { "id": "a", "text": "DIO painted it on him as a baby" },
-      { "id": "b", "text": "DIO conceived Giorno while using Jonathan Joestar's stolen body" },
-      { "id": "c", "text": "Giorno's mother was a distant Joestar cousin" },
+      { "id": "b", "text": "DIO conceived Giorno while using Jonathan Joestar's body" },
+      { "id": "c", "text": "Giorno's mother was also a Joestar" },
       { "id": "d", "text": "The Stand Arrow burned the star onto his skin" }
     ],
     "correct": ["b"],
@@ -71,7 +71,7 @@
     "image": null,
     "explanationImage": "images/p3-polnareff.jpg",
     "explanationImageSource": "jojo:Jean Pierre Polnareff",
-    "question": "Which fan-favorite ally from Stardust Crusaders makes a surprise return in Golden Wind (and ends up living inside a turtle)?",
+    "question": "Which character from Stardust Crusaders makes a surprise return in Golden Wind towards the end?",
     "options": [
       { "id": "a", "text": "Joseph Joestar" },
       { "id": "b", "text": "Jean Pierre Polnareff" },
@@ -79,7 +79,7 @@
       { "id": "d", "text": "Noriaki Kakyoin" }
     ],
     "correct": ["b"],
-    "explanation": "After losing an eye and both legs fighting Diavolo years earlier, Polnareff returns to help Giorno's team defeat him, with his soul eventually residing inside Coco Jumbo."
+    "explanation": "After losing an eye and both legs fighting Diavolo years earlier, Polnareff returns to help Giorno's team defeat him, with his soul ultimately residing inside a turtle."
   },
   {
     "id": "p456-01",
@@ -91,7 +91,7 @@
     "hidePartHint": false,
     "image": "images/band-queen.jpg",
     "imageSource": "wiki:Queen (band)",
-    "question": "Select ALL Stands below that are named after a song by the rock band shown above (Queen):",
+    "question": "Select ALL Stands below that are named after a song by the rock band shown above:",
     "options": [
       { "id": "a", "text": "Killer Queen", "image": "images/p4-killer-queen.jpg", "imageSource": "jojo:Killer Queen" },
       { "id": "b", "text": "Metallica", "image": "images/p5-metallica.jpg", "imageSource": "jojo:Metallica" },

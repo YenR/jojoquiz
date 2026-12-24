@@ -13,7 +13,7 @@
     "options": [
       { "id": "a", "text": "\"I, Giorno Giovanna, will rule Naples.\"" },
       { "id": "b", "text": "\"I, Giorno Giovanna, have a dream.\"" },
-      { "id": "c", "text": "\"I, Giorno Giovanna, never lose.\"" },
+      { "id": "c", "text": "\"I, Giorno Giovanna, will become a gang boss.\"" },
       { "id": "d", "text": "\"I, Giorno Giovanna, am the golden wind.\"" }
     ],
     "correct": ["b"],
@@ -58,7 +58,7 @@
       { "id": "d", "text": "Dragonflies" }
     ],
     "correct": ["b"],
-    "explanation": "Giorno's three ladybug brooches symbolize life and renewal, fitting his Gold Experience ability (he even turns one into a spare hand)."
+    "explanation": "Giorno's three ladybug brooches symbolize life and renewal, fitting his Gold Experience ability."
   },
   {
     "id": "p5-04",
@@ -69,12 +69,12 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "How does Leone Abbacchio \"welcome\" Giorno to Bruno Bucciarati's team during their first lunch together?",
+    "question": "How does Leone Abbacchio welcome Giorno to Bruno Bucciarati's team during their first lunch together?",
     "options": [
-      { "id": "a", "text": "He dumps a bowl of spaghetti on Giorno's head" },
-      { "id": "b", "text": "He secretly pours his own urine into Giorno's teacup" },
+      { "id": "a", "text": "He buys Giorno a bowl of spaghetti" },
+      { "id": "b", "text": "He pees into Giorno's teacup" },
       { "id": "c", "text": "He steals Giorno's wallet and passport" },
-      { "id": "d", "text": "He locks Giorno in the restaurant freezer" }
+      { "id": "d", "text": "He tells Giorno that he hates him" }
     ],
     "correct": ["b"],
     "explanation": "Giorno drinks the entire cup without blinking, secretly turning one of his teeth into a jellyfish to absorb it."
@@ -89,9 +89,9 @@
     "hidePartHint": false,
     "image": "images/p5-bucciarati.jpg",
     "imageSource": "jojo:Bruno Bucciarati",
-    "question": "Right after licking Giorno's cheek on the cable car, what bizarre claim does Bruno Bucciarati make?",
+    "question": "Right after licking Giorno's face, what claim does Bruno Bucciarati make?",
     "options": [
-      { "id": "a", "text": "\"You smell like a Stand user!\"" },
+      { "id": "a", "text": "\"You taste like a Stand user!\"" },
       { "id": "b", "text": "\"This taste... is the taste of a liar!\"" },
       { "id": "c", "text": "\"Your sweat tastes like fear!\"" },
       { "id": "d", "text": "\"I can taste your Joestar blood!\"" }
@@ -110,10 +110,10 @@
     "image": null,
     "explanationImage": "images/p5-fugo.jpg",
     "explanationImageSource": "jojo:Pannacotta Fugo",
-    "question": "What unusual design feature makes Pannacotta Fugo's suit instantly recognizable (and frequently compared to Swiss cheese)?",
+    "question": "What unusual design feature makes Fugo's suit instantly recognizable?",
     "options": [
       { "id": "a", "text": "Bright yellow polka dots" },
-      { "id": "b", "text": "Large circular holes cut straight through the jacket and pants" },
+      { "id": "b", "text": "Large circular holes cut through the jacket and pants" },
       { "id": "c", "text": "Dozens of dangling silver zippers" },
       { "id": "d", "text": "Torn sleeves held together by safety pins" }
     ],
@@ -129,7 +129,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "While interrogating Mario Zucchero on the yacht to Capri, what bizarre thing do Narancia, Mista, and Fugo suddenly start doing right in front of his hanging head?",
+    "question": "While interrogating Mario Zucchero on the yacht to Capri, what are Narancia, Mista, and Fugo doing right in front of his hanging head?",
     "options": [
       { "id": "a", "text": "Singing an Italian opera" },
       { "id": "b", "text": "Performing a synchronized dance routine" },
@@ -137,7 +137,7 @@
       { "id": "d", "text": "Cooking pasta in front of him" }
     ],
     "correct": ["b"],
-    "explanation": "Known lovingly by fans as the \"Torture Dance,\" the trio breaks into a full choreographed routine while sunlight burns Zucchero's eye through a pair of glasses."
+    "explanation": "Known as the \"Torture Dance,\" the trio breaks into a full choreographed routine while sunlight burns Zucchero's eye through a pair of glasses."
   },
   {
     "id": "p5-08",
@@ -193,12 +193,12 @@
     "question": "What everyday symbols are printed across Trish Una's pink crop top and skirt?",
     "options": [
       { "id": "a", "text": "Musical notes" },
-      { "id": "b", "text": "Math symbols (plus, minus, multiply, and divide)" },
+      { "id": "b", "text": "Math symbols" },
       { "id": "c", "text": "Tiny hearts and diamonds" },
       { "id": "d", "text": "Zodiac signs" }
     ],
     "correct": ["b"],
-    "explanation": "Trish's iconic outfit is patterned with stylized arithmetic symbols, matching the geometric flair of Part 5's fashion."
+    "explanation": "Trish's outfit is patterned with stylized arithmetic symbols (plus, minus, multiply, and divide), matching the geometric flair of Part 5's fashion."
   },
   {
     "id": "p5-11",
@@ -210,15 +210,15 @@
     "hidePartHint": false,
     "image": "images/p5-polpo.jpg",
     "imageSource": "jojo:Polpo",
-    "question": "To pass Polpo's initiation test and join the gang Passione, what must Giorno keep lit for 24 straight hours?",
+    "question": "To pass Polpo's initiation test and join the gang Passione, what must Giorno keep lit for 24 hours?",
     "options": [
-      { "id": "a", "text": "A scented candle" },
+      { "id": "a", "text": "A candle" },
       { "id": "b", "text": "A lighter" },
       { "id": "c", "text": "A cigar" },
       { "id": "d", "text": "A matchstick" }
     ],
     "correct": ["b"],
-    "explanation": "Relighting the flame after it goes out accidentally unleashes Polpo's automatic Stand, Black Sabbath, to test whether the recruit is worthy of a Stand."
+    "explanation": "Relighting the flame after it goes out unleashes Polpo's automatic Stand, Black Sabbath, to test whether the recruit is worthy of a Stand."
   },
   {
     "id": "p5-12",
@@ -229,7 +229,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "During the chaotic body-swap triggered by Chariot Requiem in Rome, whose body does Guido Mista accidentally end up trapped inside?",
+    "question": "During the body-swap triggered by Chariot Requiem in Rome, whose body does Guido Mista accidentally end up trapped inside?",
     "options": [
       { "id": "a", "text": "Giorno Giovanna's" },
       { "id": "b", "text": "Trish Una's" },
@@ -237,7 +237,7 @@
       { "id": "d", "text": "Bruno Bucciarati's" }
     ],
     "correct": ["b"],
-    "explanation": "Mista swaps directly with Trish, leading to plenty of awkward panic while Trish complains about how much Mista's body smells."
+    "explanation": "Mista swaps with Trish, leading to Trish complaining about how much Mista's body smells."
   },
   {
     "id": "p5-13",
@@ -249,15 +249,15 @@
     "hidePartHint": false,
     "image": "images/p5-doppio.jpg",
     "imageSource": "jojo:Vinegar Doppio",
-    "question": "Everyone just calls Diavolo's nervous other half \"Doppio,\" but what is his surprisingly kitchen-themed first name?",
+    "question": "Everyone calls Diavolo's other half \"Doppio,\" but what is his first name?",
     "options": [
-      { "id": "a", "text": "Pepper" },
+      { "id": "a", "text": "Balsamico" },
       { "id": "b", "text": "Vinegar" },
-      { "id": "c", "text": "Basil" },
-      { "id": "d", "text": "Olive" }
+      { "id": "c", "text": "Espresso" },
+      { "id": "d", "text": "Cappuccino" }
     ],
     "correct": ["b"],
-    "explanation": "His full name is Vinegar Doppio (literally \"Vinegar Double\" in Italian), fitting Part 5's food-naming tradition and his dual personality."
+    "explanation": "His full name is Vinegar Doppio (literally \"Vinegar Double\" in Italian)."
   },
   {
     "id": "p5-14",
@@ -276,7 +276,7 @@
       { "id": "d", "text": "Grape" }
     ],
     "correct": ["b"],
-    "explanation": "\"Narancia\" is a play on the Italian word arancia (orange), just like Pannacotta (panna cotta), Risotto, and Prosciutto."
+    "explanation": "\"Narancia\" is a play on the Italian word arancia (orange)."
   },
   {
     "id": "p5-15",
@@ -287,7 +287,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "In the \"Sleeping Slaves\" epilogue arc (set right before Giorno meets the team), whose face does the stone Stand Rolling Stones first carve into itself to predict their fated death?",
+    "question": "In the \"Sleeping Slaves\" epilogue arc of Part 5, whose face does the Stand Rolling Stones first carve into itself to predict their fated death?",
     "options": [
       { "id": "a", "text": "Giorno Giovanna" },
       { "id": "b", "text": "Bruno Bucciarati" },
@@ -306,7 +306,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "Select ALL Part 5 Stands below that are named directly after a real-world rock band (rather than a song or album):",
+    "question": "Select ALL Part 5 Stands below that are named directly after a real-world rock band:",
     "options": [
       { "id": "a", "text": "Aerosmith", "image": "images/p5-aerosmith.jpg", "imageSource": "jojo:Aerosmith" },
       { "id": "b", "text": "Metallica", "image": "images/p5-metallica.jpg", "imageSource": "jojo:Metallica" },
@@ -346,7 +346,7 @@
     "hidePartHint": false,
     "image": "images/p5-sorbet-gelato.jpg",
     "imageSource": "jojo:Sorbet and Gelato",
-    "question": "What were the names of the two La Squadra members whose gruesome deaths at the Boss's hands sparked Risotto Nero's rebellion?",
+    "question": "What were the names of the two Assassin members whose gruesome deaths at the Boss's hands sparked Risotto Nero's rebellion?",
     "options": [
       { "id": "a", "text": "Sorbet and Gelato" },
       { "id": "b", "text": "Tiramisu and Cannoli" },
@@ -386,10 +386,10 @@
     "hidePartHint": false,
     "image": "images/p5-polpo.jpg",
     "imageSource": "jojo:Polpo",
-    "question": "In what bizarre hiding spot on the island of Capri did Polpo stash his 10-billion-lire fortune?",
+    "question": "Where on the island of Capri did Polpo stash his 10-billion-lire fortune?",
     "options": [
       { "id": "a", "text": "Inside a public urinal" },
-      { "id": "b", "text": "Inside a hollow statue in the harbor" },
+      { "id": "b", "text": "Inside a truck in the harbor" },
       { "id": "c", "text": "Under a loose cobblestone in a church" },
       { "id": "d", "text": "Inside an abandoned fishing boat" }
     ],

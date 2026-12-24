@@ -29,12 +29,12 @@
     "hidePartHint": false,
     "image": "images/p6-ff.jpg",
     "imageSource": "jojo:Foo Fighters",
-    "question": "What kind of living organism actually makes up the lovable Stand ally Foo Fighters (F.F.)?",
+    "question": "What kind of organism makes up Foo Fighters (F.F.)?",
     "options": [
       { "id": "a", "text": "A swarm of wasps" },
       { "id": "b", "text": "A colony of intelligent plankton" },
-      { "id": "c", "text": "A mutated jellyfish" },
-      { "id": "d", "text": "A cluster of deep-sea coral" }
+      { "id": "c", "text": "Jellyfish" },
+      { "id": "d", "text": "Little fishies" }
     ],
     "correct": ["b"],
     "explanation": "Given intelligence and a Stand by Whitesnake, Foo Fighters is a colony of plankton inhabiting a prisoner's body and constantly needing water to survive."
@@ -51,7 +51,7 @@
     "question": "How does Jolyne Cujoh first awaken her Stand, Stone Free, inside prison?",
     "options": [
       { "id": "a", "text": "She gets struck by lightning in the prison yard" },
-      { "id": "b", "text": "She pricks her finger on a small arrowhead fragment hidden inside a locket from Jotaro" },
+      { "id": "b", "text": "She pricks her finger on a small arrowhead fragment hidden inside a locket" },
       { "id": "c", "text": "Enrico Pucci inserts a DISC into her head" },
       { "id": "d", "text": "She inherits it automatically on her 19th birthday" }
     ],
@@ -69,12 +69,12 @@
     "image": null,
     "explanationImage": "images/p6-jolyne.jpg",
     "explanationImageSource": "jojo:Jolyne Cujoh",
-    "question": "What winged creature is tattooed on Jolyne Cujoh's left forearm and appears across the front of her top?",
+    "question": "What creature is tattooed on Jolyne Cujoh's left forearm and appears across the front of her top?",
     "options": [
       { "id": "a", "text": "A hummingbird" },
       { "id": "b", "text": "A butterfly" },
       { "id": "c", "text": "A dragonfly" },
-      { "id": "d", "text": "A moth" }
+      { "id": "d", "text": "A dragon" }
     ],
     "correct": ["b"],
     "explanation": "Jolyne's butterfly motif (merged with a dagger on her arm) symbolizes transformation and breaking free from her prison cocoon."
@@ -89,10 +89,10 @@
     "hidePartHint": false,
     "image": "images/p6-pucci.jpg",
     "imageSource": "jojo:Enrico Pucci",
-    "question": "What is main villain Enrico Pucci's official day job at Green Dolphin Street Prison?",
+    "question": "What is Enrico Pucci's official day job at Green Dolphin Street Prison?",
     "options": [
       { "id": "a", "text": "Prison warden" },
-      { "id": "b", "text": "Prison chaplain (Catholic priest)" },
+      { "id": "b", "text": "Prison chaplain" },
       { "id": "c", "text": "Head psychiatrist" },
       { "id": "d", "text": "Corrections officer" }
     ],
@@ -108,7 +108,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "During the bizarre Heavy Weather arc, what everyday creature does Jolyne admit she is slightly jealous of after learning they can mate with anything they encounter?",
+    "question": "What creature does Jolyne admit she is slightly jealous of after learning they can mate with everyone they encounter?",
     "options": [
       { "id": "a", "text": "Frogs" },
       { "id": "b", "text": "Snails" },
@@ -116,7 +116,7 @@
       { "id": "d", "text": "Butterflies" }
     ],
     "correct": ["b"],
-    "explanation": "While everyone around them is turning into snails, Jolyne casually drops one of the funniest out-of-context lines in the entire series."
+    "explanation": "While everyone around her is turning into snails, Jolyne casually drops this line."
   },
   {
     "id": "p6-07",
@@ -129,11 +129,11 @@
     "image": null,
     "explanationImage": "images/p6-emporio.jpg",
     "explanationImageSource": "jojo:Emporio Alnino",
-    "question": "What distinctive sports outfit does the young boy Emporio wear throughout Stone Ocean?",
+    "question": "What outfit does the young boy Emporio wear throughout Stone Ocean?",
     "options": [
-      { "id": "a", "text": "A soccer jersey and shorts" },
-      { "id": "b", "text": "A baseball uniform and cap" },
-      { "id": "c", "text": "A tennis polo and visor" },
+      { "id": "a", "text": "A soccer jersey" },
+      { "id": "b", "text": "A baseball uniform" },
+      { "id": "c", "text": "A tennis polo" },
       { "id": "d", "text": "A basketball jersey" }
     ],
     "correct": ["b"],
@@ -188,7 +188,7 @@
     "image": null,
     "explanationImage": "images/p6-weather-report.jpg",
     "explanationImageSource": "jojo:Weather Report",
-    "question": "What distinctive piece of headgear does Weather Report wear in nearly every scene of Stone Ocean?",
+    "question": "What piece of headgear does Weather Report wear in nearly every scene?",
     "options": [
       { "id": "a", "text": "A wide-brimmed cowboy hat" },
       { "id": "b", "text": "A tall, fuzzy buffalo-fur hat with small horns" },
@@ -208,11 +208,11 @@
     "hidePartHint": false,
     "image": "images/p6-anasui.jpg",
     "imageSource": "jojo:Narciso Anasui",
-    "question": "What outrageous question does Narciso Anasui awkwardly try to ask Jotaro Kujo right in the middle of the final life-or-death battle against Pucci?",
+    "question": "What does Narciso Anasui try to ask Jotaro Kujo right in the middle of the final battle against Pucci?",
     "options": [
       { "id": "a", "text": "If he can borrow Star Platinum's DISC" },
       { "id": "b", "text": "For Jotaro's blessing to marry Jolyne" },
-      { "id": "c", "text": "Why Jotaro never visits Florida" },
+      { "id": "c", "text": "For Jotaro to marry him" },
       { "id": "d", "text": "If Jotaro likes his pink hair" }
     ],
     "correct": ["b"],
@@ -227,7 +227,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "What unusual mathematical habit does Enrico Pucci use whenever he needs to calm down and steady his nerves?",
+    "question": "What habit does Enrico Pucci use whenever he needs to calm down and steady his nerves?",
     "options": [
       { "id": "a", "text": "Reciting the digits of Pi" },
       { "id": "b", "text": "Counting prime numbers" },
@@ -246,10 +246,10 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "Where does Emporio secretly live inside Green Dolphin Street Prison without the guards ever finding him?",
+    "question": "Where does Emporio live inside Green Dolphin Street Prison?",
     "options": [
       { "id": "a", "text": "Inside a hidden crawlspace beneath the cafeteria" },
-      { "id": "b", "text": "Inside the \"ghost room\" of a prison music room that burned down years earlier" },
+      { "id": "b", "text": "Inside the ghost of a prison music room that burned down years earlier" },
       { "id": "c", "text": "Inside an abandoned lighthouse on the prison beach" },
       { "id": "d", "text": "Inside the warden's locked attic" }
     ],
@@ -265,11 +265,11 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "What is Weather Report's shocking true family relationship to the main villain, Enrico Pucci?",
+    "question": "What is Weather Report's true relationship to Enrico Pucci?",
     "options": [
-      { "id": "a", "text": "He is Pucci's estranged older cousin" },
+      { "id": "a", "text": "He is Pucci's father" },
       { "id": "b", "text": "They are biological twin brothers" },
-      { "id": "c", "text": "He is Pucci's half-brother" },
+      { "id": "c", "text": "He is Pucci's son" },
       { "id": "d", "text": "He is Pucci's nephew" }
     ],
     "correct": ["b"],
@@ -284,15 +284,15 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "In the bittersweet finale of Stone Ocean, after the universe resets without Pucci's influence, what is Jolyne's new counterpart named?",
+    "question": "In the finale of Stone Ocean, after the universe resets without Pucci's influence, what is Jolyne's new counterpart named?",
     "options": [
       { "id": "a", "text": "Jolene" },
       { "id": "b", "text": "Irene" },
       { "id": "c", "text": "Holly" },
-      { "id": "d", "text": "Clarisse" }
+      { "id": "d", "text": "Marine" }
     ],
     "correct": ["b"],
-    "explanation": "No longer burdened by the \"JoJo\" curse of fighting DIO's legacy, Jolyne is reborn as Irene, living a happier life alongside counterparts of her friends."
+    "explanation": "No longer burdened by the JoJo curse of fighting DIO's legacy, Jolyne is reborn as Irene, living a happier life alongside counterparts of her friends."
   },
   {
     "id": "p6-16",
@@ -324,7 +324,7 @@
     "image": null,
     "explanationImage": "images/p6-anasui.jpg",
     "explanationImageSource": "jojo:Narciso Anasui",
-    "question": "True or False: In his very first manga appearance inside Emporio's ghost room, Narciso Anasui was originally drawn with a feminine appearance before Araki redesigned him as a man.",
+    "question": "True or False: In his very first manga appearance inside Emporio's ghost room, Narciso Anasui was originally drawn as a woman before Araki redesigned him as a man.",
     "options": [
       { "id": "t", "text": "True" },
       { "id": "f", "text": "False" }
@@ -382,7 +382,7 @@
     "hidePartHint": false,
     "image": "images/p6-rikiel.jpg",
     "imageSource": "jojo:Rikiel",
-    "question": "Which of DIO's three sons in Stone Ocean wears a cow-print jumpsuit and controls the Stand Sky High?",
+    "question": "Which of DIO's sons in Stone Ocean wears a cow-print jumpsuit and controls the Stand Sky High?",
     "options": [
       { "id": "a", "text": "Rikiel" },
       { "id": "b", "text": "Ungalo" },
@@ -390,7 +390,7 @@
       { "id": "d", "text": "Gwess" }
     ],
     "correct": ["a"],
-    "explanation": "Initially crippled by panic attacks, Rikiel gains fierce confidence under Pucci's guidance and uses Sky High to command invisible flying rods."
+    "explanation": "Initially crippled by panic attacks, Rikiel gains confidence under Pucci's guidance and uses Sky High to command invisible flying rods."
   },
   {
     "id": "p6-20",
@@ -404,7 +404,7 @@
     "imageSource": "jojo:Enrico Pucci",
     "explanationImage": "images/p6-green-baby.jpg",
     "explanationImageSource": "jojo:Green Baby",
-    "question": "Which insect is repeated four separate times inside DIO's bizarre 14-phrase password for reaching \"Heaven\"?",
+    "question": "Which insect is repeated four separate times inside DIO's 14-phrase password for reaching \"Heaven\"?",
     "options": [
       { "id": "a", "text": "Rhinoceros beetle" },
       { "id": "b", "text": "Stag beetle" },

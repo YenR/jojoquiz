@@ -9,7 +9,7 @@
     "hidePartHint": false,
     "image": "images/p7-gyro.jpg",
     "imageSource": "jojo:Gyro Zeppeli",
-    "question": "During a campfire break, Gyro tries to invent a smash-hit song for Europe. What ridiculously catchy Italian food chorus does he sing to a baffled Johnny?",
+    "question": "During a campfire break, Gyro tries to invent a smash-hit song. What chorus does he sing to Johnny?",
     "options": [
       { "id": "a", "text": "\"Pasta Carbonara\"" },
       { "id": "b", "text": "\"Pizza Mozzarella\"" },
@@ -17,7 +17,7 @@
       { "id": "d", "text": "\"Lasagna Bolognese\"" }
     ],
     "correct": ["b"],
-    "explanation": "Gyro's nonsensical \"Pizza Mozzarella, rella rella rella\" earworm somehow makes Johnny earnestly say he thinks it will be a huge hit in Europe."
+    "explanation": "Gyro's nonsensical \"Pizza Mozzarella, rella rella rella\" earworm somehow makes Johnny say he thinks it will be a huge hit in Europe."
   },
   {
     "id": "p7m-02",
@@ -29,12 +29,12 @@
     "hidePartHint": false,
     "image": "images/p7-valentine.jpg",
     "imageSource": "jojo:Funny Valentine",
-    "question": "What is the full name of President Funny Valentine's dimension-hopping Stand (shortened to D4C)?",
+    "question": "What is the full name of President Funny Valentine's Stand?",
     "options": [
       { "id": "a", "text": "Dirty Deeds Done Dirt Cheap" },
-      { "id": "b", "text": "Dancing Days Done Deeply Cold" },
+      { "id": "b", "text": "Filthy Acts Done at a Reasonable Price" },
       { "id": "c", "text": "Devils Dance Down Deep Canyons" },
-      { "id": "d", "text": "Double Destiny Dual Crown" }
+      { "id": "d", "text": "Dimes 4 Crimes" }
     ],
     "correct": ["a"],
     "explanation": "Named after the classic AC/DC song and album, D4C lets Valentine slip between parallel universes by pressing himself between any two objects."
@@ -49,7 +49,7 @@
     "hidePartHint": false,
     "image": "images/p7-ringo.jpg",
     "imageSource": "jojo:Ringo Roadagain",
-    "question": "What iconic line does the honorable gunslinger Ringo Roadagain say to welcome challengers into a true duel?",
+    "question": "What iconic line does the gunslinger Ringo Roadagain say to welcome challengers into a duel?",
     "options": [
       { "id": "a", "text": "\"Draw your fate.\"" },
       { "id": "b", "text": "\"Welcome to the True Man's World.\"" },
@@ -68,7 +68,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "To unlock the true power of the Spin in Stage 5, Gyro teaches Johnny to search the natural world around them for what mathematical shape?",
+    "question": "To unlock the true power of the Spin in Stage 5, Gyro teaches Johnny to search the world around them for what shape?",
     "options": [
       { "id": "a", "text": "The Fibonacci Star" },
       { "id": "b", "text": "The Golden Rectangle" },
@@ -92,7 +92,7 @@
     "options": [
       { "id": "a", "text": "Joseph Joestar" },
       { "id": "b", "text": "Jonathan Joestar" },
-      { "id": "c", "text": "Johnathan Steel" },
+      { "id": "c", "text": "Johann Joestar" },
       { "id": "d", "text": "George Joestar" }
     ],
     "correct": ["b"],
@@ -107,10 +107,10 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "In the eerie Sugar Mountain arc, Johnny and Gyro receive priceless treasures and Corpse Parts from a cursed spring, on what strict condition?",
+    "question": "In the Sugar Mountain arc, Johnny and Gyro receive priceless treasures and Corpse Parts from a cursed spring, on what strict condition?",
     "options": [
       { "id": "a", "text": "They cannot speak a single word until sunrise" },
-      { "id": "b", "text": "They must spend or trade away everything they received before sunset (without throwing it away or giving it for free)" },
+      { "id": "b", "text": "They must spend everything they received before sunset without throwing it away or giving it away for free" },
       { "id": "c", "text": "They must ride 100 miles without stopping" },
       { "id": "d", "text": "They must defeat the guardian of the tree in a duel" }
     ],
@@ -147,7 +147,7 @@
     "hidePartHint": false,
     "image": "images/band-acdc.jpg",
     "imageSource": "wiki:AC/DC",
-    "question": "Select ALL JoJo characters or Stands below whose names directly reference the rock band shown above (AC/DC):",
+    "question": "Select ALL JoJo characters or Stands below whose names directly reference the rock band shown above:",
     "options": [
       { "id": "a", "text": "Esidisi", "image": "images/p2-esidisi.jpg", "imageSource": "jojo:Esidisi" },
       { "id": "b", "text": "Dirty Deeds Done Dirt Cheap (D4C)", "image": "images/p7-d4c.jpg", "imageSource": "jojo:Dirty Deeds Done Dirt Cheap" },
@@ -187,7 +187,7 @@
     "hidePartHint": false,
     "image": "images/p7-pork-pie-hat-kid.jpg",
     "imageSource": "jojo:Pork Pie Hat Kid",
-    "question": "What is the name of the bizarre assassin who uses the Stand Wired to dangle hooks through bowls of water in Stage 4?",
+    "question": "What is the name of the assassin who uses the Stand Wired to dangle hooks through bowls of water?",
     "options": [
       { "id": "a", "text": "Pork Pie Hat Kid" },
       { "id": "b", "text": "Eleven Men" },
@@ -228,7 +228,7 @@
     "image": null,
     "explanationImage": "images/p7-pocoloco.jpg",
     "explanationImageSource": "jojo:Pocoloco",
-    "question": "After all the chaos in Manhattan at the very end of Steel Ball Run, which racer officially crosses the finish line in 1st place to win the $50 million prize?",
+    "question": "After all the chaos at the very end of Steel Ball Run, which racer officially crosses the finish line in 1st place to win the $50 million prize?",
     "options": [
       { "id": "a", "text": "Pocoloco" },
       { "id": "b", "text": "Norisuke Higashikata" },

@@ -9,12 +9,12 @@
     "hidePartHint": false,
     "image": "images/p4-josuke.jpg",
     "imageSource": "jojo:Josuke Higashikata",
-    "question": "What is the fastest guaranteed way to send the normally friendly Josuke Higashikata into an unstoppable blind rage?",
+    "question": "What is the fastest way to send Josuke Higashikata into a blind rage?",
     "options": [
-      { "id": "a", "text": "Stealing his lunch" },
+      { "id": "a", "text": "Making fun of his friends" },
       { "id": "b", "text": "Insulting his hairstyle" },
       { "id": "c", "text": "Making fun of his height" },
-      { "id": "d", "text": "Teasing him about his mother" }
+      { "id": "d", "text": "Insulting his mother" }
     ],
     "correct": ["b"],
     "explanation": "Josuke is one of the most laid-back JoJos in the series, unless anyone makes even a slight comment about his pompadour."
@@ -29,12 +29,12 @@
     "hidePartHint": false,
     "image": "images/p4-rohan.jpg",
     "imageSource": "jojo:Rohan Kishibe",
-    "question": "When Highway Star tries to bargain for his life in exchange for Josuke, what blunt line does Rohan Kishibe famously deliver?",
+    "question": "When Highway Star tries to bargain in exchange for Josuke, what line does Rohan Kishibe famously deliver?",
     "options": [
-      { "id": "a", "text": "\"Try me.\"" },
+      { "id": "a", "text": "\"Kill yourself.\"" },
       { "id": "b", "text": "\"But I refuse.\"" },
-      { "id": "c", "text": "\"Not happening.\"" },
-      { "id": "d", "text": "\"Drop dead.\"" }
+      { "id": "c", "text": "\"Not today.\"" },
+      { "id": "d", "text": "\"I do not think so.\"" }
     ],
     "correct": ["b"],
     "explanation": "Rohan's proud \"But I refuse.\" (\"Daga kotowaru.\", often shortened to \"I refuse.\" in subtitles) is one of the most quoted and memed lines in all of JoJo."
@@ -49,15 +49,15 @@
     "hidePartHint": false,
     "image": "images/p4-tonio.jpg",
     "imageSource": "jojo:Tonio Trussardi",
-    "question": "Why does Josuke panic when Okuyasu starts crying buckets, shedding giant balls of dead skin, and popping out a bad tooth at Trattoria Trussardi?",
+    "question": "Why does Josuke panic when Okuyasu starts crying, shedding skin, and popping out a tooth at Trattoria Trussardi?",
     "options": [
       { "id": "a", "text": "He thinks Okuyasu is allergic to mozzarella" },
       { "id": "b", "text": "He thinks chef Tonio is poisoning them with an enemy Stand" },
-      { "id": "c", "text": "He thinks they ate spoiled shellfish" },
+      { "id": "c", "text": "He is jealous because he did not get cured" },
       { "id": "d", "text": "He thinks Okuyasu is faking it to dodge the bill" }
     ],
     "correct": ["b"],
-    "explanation": "It turns out Tonio is completely harmless and simply uses his Stand, Pearl Jam, to make ridiculously healthy Italian food."
+    "explanation": "It turns out Tonio is completely harmless and simply uses his Stand, Pearl Jam, to make healthy Italian food."
   },
   {
     "id": "p4-04",
@@ -71,8 +71,8 @@
     "imageSource": "jojo:Yoshikage Kira",
     "question": "What unsettling obsession drives Morioh's quiet, unassuming salaryman, Yoshikage Kira?",
     "options": [
-      { "id": "a", "text": "Collecting people's eyes" },
-      { "id": "b", "text": "Severed women's hands" },
+      { "id": "a", "text": "Sandwiches" },
+      { "id": "b", "text": "Women's hands" },
       { "id": "c", "text": "Stealing antique watches" },
       { "id": "d", "text": "Preserving human voices" }
     ],
@@ -90,15 +90,15 @@
     "image": null,
     "explanationImage": "images/p4-josuke.jpg",
     "explanationImageSource": "jojo:Josuke Higashikata",
-    "question": "Josuke decorates his dark school uniform jacket with gold pins. Which pair of large symbols sits on the left and right sides of his chest?",
+    "question": "Josuke decorates his school uniform jacket with gold pins. Which pair of large symbols sits on the left and right sides of his chest?",
     "options": [
-      { "id": "a", "text": "A lightning bolt and a crown" },
+      { "id": "a", "text": "A lightning bolt and a heart" },
       { "id": "b", "text": "A heart and a peace sign" },
-      { "id": "c", "text": "A star and a horseshoe" },
-      { "id": "d", "text": "A skull and a rose" }
+      { "id": "c", "text": "A skull and a lightning bolt" },
+      { "id": "d", "text": "A skull and a peace sign" }
     ],
     "correct": ["b"],
-    "explanation": "Josuke wears a heart and a peace sign on his chest (plus smaller hearts and a Prince-inspired anchor on his collar), reflecting his kind-hearted nature."
+    "explanation": ""
   },
   {
     "id": "p4-06",
@@ -111,11 +111,11 @@
     "image": null,
     "explanationImage": "images/p4-kira.jpg",
     "explanationImageSource": "jojo:Yoshikage Kira",
-    "question": "What distinctive repeating pattern is printed across Yoshikage Kira's signature purple necktie?",
+    "question": "What repeating pattern is printed across Yoshikage Kira's signature purple necktie?",
     "options": [
       { "id": "a", "text": "Tiny pocket watches" },
       { "id": "b", "text": "Cat-eared skulls" },
-      { "id": "c", "text": "Golden roses" },
+      { "id": "c", "text": "Chess-board pattern" },
       { "id": "d", "text": "Black chess pieces" }
     ],
     "correct": ["b"],
@@ -132,12 +132,12 @@
     "image": null,
     "explanationImage": "images/p4-rohan.jpg",
     "explanationImageSource": "jojo:Rohan Kishibe",
-    "question": "Even though Rohan Kishibe constantly swaps into new high-fashion outfits, what artist-themed earrings does he wear in every appearance?",
+    "question": "Even though Rohan Kishibe constantly swaps into new high-fashion outfits, what earrings does he wear in every appearance?",
     "options": [
       { "id": "a", "text": "Tiny paintbrushes" },
       { "id": "b", "text": "Fountain pen nibs" },
       { "id": "c", "text": "Miniature scissors" },
-      { "id": "d", "text": "Rolled-up manga scrolls" }
+      { "id": "d", "text": "Cherries" }
     ],
     "correct": ["b"],
     "explanation": "Alongside his serrated green headband, Rohan's gold fountain pen-nib earrings are his permanent signature accessory."
@@ -151,7 +151,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "What is Josuke Higashikata's surprisingly awkward family relationship to Jotaro Kujo?",
+    "question": "What is Josuke Higashikata's family relationship to Jotaro Kujo?",
     "options": [
       { "id": "a", "text": "Josuke is Jotaro's younger cousin" },
       { "id": "b", "text": "Josuke is Jotaro's uncle" },
@@ -159,7 +159,7 @@
       { "id": "d", "text": "Josuke is Jotaro's nephew" }
     ],
     "correct": ["b"],
-    "explanation": "Because Josuke is Joseph Joestar's illegitimate son, the 16-year-old high schooler is technically the uncle of 28-year-old Jotaro!"
+    "explanation": "Because Josuke is Joseph Joestar's illegitimate son, the 16-year-old high schooler is technically the uncle of 28-year-old Jotaro."
   },
   {
     "id": "p4-09",
@@ -172,7 +172,7 @@
     "image": null,
     "explanationImage": "images/p4-okuyasu.jpg",
     "explanationImageSource": "jojo:Okuyasu Nijimura",
-    "question": "What currency symbols and bold English word decorate Okuyasu Nijimura's custom school uniform?",
+    "question": "What currency symbols and bold English word decorate Okuyasu Nijimura's school uniform?",
     "options": [
       { "id": "a", "text": "A crown, a star, and \"KING\"" },
       { "id": "b", "text": "Dollar signs, yen signs, and \"BILLION\"" },
@@ -192,7 +192,7 @@
     "hidePartHint": false,
     "image": "images/p4-shigechi.jpg",
     "imageSource": "jojo:Shigekiyo Yangu",
-    "question": "What is the name of the Morioh bakery whose lunch bag triggers the fateful mix-up between Shigechi and Yoshikage Kira?",
+    "question": "What is the name of the Morioh bakery whose lunch bag triggers the mix-up between Shigechi and Yoshikage Kira?",
     "options": [
       { "id": "a", "text": "Morioh Boulangerie" },
       { "id": "b", "text": "St. Gentleman" },
@@ -211,12 +211,12 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "During his famous \"quiet life\" monologue, what nightly routine does Yoshikage Kira say he always does before going to bed at 11 PM?",
+    "question": "During his \"quiet life\" monologue, what nightly routine does Yoshikage Kira say he always does before going to bed at 11 PM?",
     "options": [
       { "id": "a", "text": "Reads the newspaper and drinks green tea" },
       { "id": "b", "text": "Drinks a glass of warm milk and does 20 minutes of stretches" },
       { "id": "c", "text": "Listens to vinyl records and writes in a diary" },
-      { "id": "d", "text": "Takes a cold shower and polishes his shoes" }
+      { "id": "d", "text": "Takes a cold shower and takes care of his hands" }
     ],
     "correct": ["b"],
     "explanation": "Kira insists this exact routine lets him sleep \"just like a baby,\" waking up without any fatigue or stress."
@@ -231,7 +231,7 @@
     "hidePartHint": false,
     "image": "images/p4-mikitaka.jpg",
     "imageSource": "jojo:Mikitaka Hazekura",
-    "question": "What everyday sound gives the self-proclaimed alien Mikitaka Hazekura terrible hives and makes him lose control of his shapeshifting?",
+    "question": "What everyday sound gives the (self-proclaimed) alien Mikitaka Hazekura skin issues and makes him lose control of his shapeshifting?",
     "options": [
       { "id": "a", "text": "Barking dogs" },
       { "id": "b", "text": "Sirens" },
@@ -239,7 +239,7 @@
       { "id": "d", "text": "Clapping hands" }
     ],
     "correct": ["b"],
-    "explanation": "Any siren (like an ambulance or fire truck) triggers Mikitaka's bizarre allergy, nearly blowing his disguise as Josuke's loaded dice."
+    "explanation": "Any siren (like an ambulance or fire truck) triggers Mikitaka's allergy."
   },
   {
     "id": "p4-13",
@@ -269,7 +269,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "What is the name of Yoshikage Kira's first murder victim, whose ghost guards Morioh's hidden alley alongside her dog Arnold?",
+    "question": "What is the name of Yoshikage Kira's first murder victim?",
     "options": [
       { "id": "a", "text": "Yukako Yamagishi" },
       { "id": "b", "text": "Reimi Sugimoto" },
@@ -288,7 +288,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "Why does Josuke wear his signature pompadour hairstyle and defend it so fiercely?",
+    "question": "Why does Josuke wear his signature hairstyle and defend it so fiercely?",
     "options": [
       { "id": "a", "text": "His grandfather wore the exact same cut" },
       { "id": "b", "text": "A bloodied teenage stranger with that hairstyle saved him during a snowstorm when he was a sick child" },
@@ -328,7 +328,7 @@
     "image": null,
     "explanationImage": "images/p4-rohan.jpg",
     "explanationImageSource": "jojo:Rohan Kishibe",
-    "question": "Which luxury Italian fashion house collaborated with Hirohiko Araki for an official Rohan Kishibe manga one-shot?",
+    "question": "Which luxury fashion house collaborated with Hirohiko Araki for an official Rohan Kishibe manga one-shot?",
     "options": [
       { "id": "a", "text": "Prada" },
       { "id": "b", "text": "Versace" },
@@ -368,7 +368,7 @@
     "hidePartHint": false,
     "image": "images/p4-toyohiro.jpg",
     "imageSource": "jojo:Toyohiro Kanedaichi",
-    "question": "What is the name of the self-sufficient loner who lives permanently inside the abandoned electrical tower Stand Super Fly?",
+    "question": "What is the name of the self-sufficient loner who lives inside the abandoned electrical tower Stand Super Fly?",
     "options": [
       { "id": "a", "text": "Toyohiro Kanedaichi" },
       { "id": "b", "text": "Terunosuke Miyamoto" },
@@ -376,7 +376,7 @@
       { "id": "d", "text": "Toshikazu Hazamada" }
     ],
     "correct": ["a"],
-    "explanation": "Toyohiro built an entire cozy lifestyle high up on the transmission tower, growing vegetables and collecting rainwater because leaving turns him into metal."
+    "explanation": "Toyohiro built an entire cozy lifestyle high up on the transmission tower, growing vegetables and collecting rainwater."
   },
   {
     "id": "p4-19",
@@ -388,7 +388,7 @@
     "hidePartHint": false,
     "image": "images/p4-ken-oyanagi.jpg",
     "imageSource": "jojo:Ken Oyanagi",
-    "question": "What is the name of the young boy who challenges Rohan Kishibe to a high-stakes Rock-Paper-Scissors match using Boy II Man?",
+    "question": "What is the name of the young boy who challenges Rohan Kishibe to a Rock-Paper-Scissors match?",
     "options": [
       { "id": "a", "text": "Ken Oyanagi" },
       { "id": "b", "text": "Hayato Kawajiri" },

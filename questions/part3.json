@@ -9,7 +9,7 @@
     "hidePartHint": false,
     "image": "images/p3-jotaro.jpg",
     "imageSource": "jojo:Jotaro Kujo",
-    "question": "What is Jotaro Kujo's trademark exasperated catchphrase throughout Stardust Crusaders?",
+    "question": "What is Jotaro Kujo's trademark catchphrase?",
     "options": [
       { "id": "a", "text": "\"What a drag.\"" },
       { "id": "b", "text": "\"Good grief.\"" },
@@ -17,7 +17,7 @@
       { "id": "d", "text": "\"Not my problem.\"" }
     ],
     "correct": ["b"],
-    "explanation": "Whether facing a deadly Stand user or his own grandfather's antics, Jotaro's deadpan \"Good grief\" (\"Yare yare daze\") is his go-to reaction."
+    "explanation": "Whether facing a Stand user or his own grandfather's antics, Jotaro's \"Good grief\" (\"Yare yare daze\") is his go-to reaction."
   },
   {
     "id": "p3-02",
@@ -29,7 +29,7 @@
     "hidePartHint": false,
     "image": "images/p3-iggy.jpg",
     "imageSource": "jojo:Iggy",
-    "question": "What snack does the grumpy Boston Terrier Iggy obsessively love to chew on?",
+    "question": "What snack does the Boston Terrier Iggy love to chew on?",
     "options": [
       { "id": "a", "text": "Beef jerky" },
       { "id": "b", "text": "Coffee-flavored gum" },
@@ -51,7 +51,7 @@
     "question": "Why do Jotaro, Joseph, and their allies have a strict 50-day deadline to reach Egypt and defeat DIO?",
     "options": [
       { "id": "a", "text": "DIO's vampire ritual finishes in 50 days" },
-      { "id": "b", "text": "Jotaro's mother Holly is dying from a Stand she cannot control" },
+      { "id": "b", "text": "Jotaro's mother Holly is dying and does not have more time" },
       { "id": "c", "text": "Joseph's cursed wound will turn fatal in 50 days" },
       { "id": "d", "text": "The Speedwagon Foundation can only track DIO for 50 days" }
     ],
@@ -69,12 +69,12 @@
     "image": null,
     "explanationImage": "images/p3-dio.jpg",
     "explanationImageSource": "jojo:DIO",
-    "question": "In the final battle in Cairo, what massive construction vehicle does DIO drop directly onto Jotaro from mid-air?",
+    "question": "In the final battle in Cairo, what does DIO drop onto Jotaro?",
     "options": [
       { "id": "a", "text": "A wrecking ball" },
       { "id": "b", "text": "A bulldozer" },
       { "id": "c", "text": "A road roller" },
-      { "id": "d", "text": "A concrete mixer" }
+      { "id": "d", "text": "A tractor" }
     ],
     "correct": ["c"],
     "explanation": "Mid time-stop, DIO vanishes and returns from the sky holding an entire road roller just to flatten Jotaro."
@@ -90,7 +90,7 @@
     "image": null,
     "explanationImage": "images/p3-kakyoin.jpg",
     "explanationImageSource": "jojo:Noriaki Kakyoin",
-    "question": "What distinctive pair of earrings does Noriaki Kakyoin wear throughout Stardust Crusaders?",
+    "question": "What earrings does Noriaki Kakyoin wear throughout Stardust Crusaders?",
     "options": [
       { "id": "a", "text": "Gold hoops" },
       { "id": "b", "text": "Red cherries" },
@@ -98,7 +98,7 @@
       { "id": "d", "text": "Miniature sunglasses" }
     ],
     "correct": ["b"],
-    "explanation": "Kakyoin wears red cherry earrings, matching his favorite fruit (and his infamous \"rerorerorero\" cherry-rolling habit)."
+    "explanation": "Kakyoin wears red cherry earrings, matching his favorite fruit (and his \"rerorerorero\" cherry-rolling habit)."
   },
   {
     "id": "p3-06",
@@ -111,15 +111,15 @@
     "image": null,
     "explanationImage": "images/p3-polnareff.jpg",
     "explanationImageSource": "jojo:Jean Pierre Polnareff",
-    "question": "What shape are Jean Pierre Polnareff's dangling red earrings?",
+    "question": "What shape are Jean Pierre Polnareff's earrings?",
     "options": [
       { "id": "a", "text": "Tiny fencing swords" },
       { "id": "b", "text": "Two halves of a broken heart" },
-      { "id": "c", "text": "French fleur-de-lis" },
+      { "id": "c", "text": "French bread" },
       { "id": "d", "text": "Silver stars" }
     ],
     "correct": ["b"],
-    "explanation": "Polnareff's dramatic earrings form the two matching halves of a broken heart, fitting his hopeless romantic streak."
+    "explanation": "Polnareff's earrings form the two matching halves of a broken heart, fitting his hopeless romantic streak."
   },
   {
     "id": "p3-07",
@@ -130,12 +130,12 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "Throughout the trip to Egypt, what ordinary everyday location keeps becoming the site of Polnareff's worst ambushes and disasters?",
+    "question": "Throughout the trip to Egypt, what location keeps becoming the site of Polnareff's worst disasters?",
     "options": [
-      { "id": "a", "text": "Train dining cars" },
-      { "id": "b", "text": "Public restrooms" },
-      { "id": "c", "text": "Hotel elevators" },
-      { "id": "d", "text": "Souvenir shops" }
+      { "id": "a", "text": "Trains" },
+      { "id": "b", "text": "Restrooms" },
+      { "id": "c", "text": "Showers" },
+      { "id": "d", "text": "Beds" }
     ],
     "correct": ["b"],
     "explanation": "From a pig poking out of a toilet in India to Enya's ambush in Pakistan, Polnareff can never seem to use a bathroom in peace."
@@ -154,7 +154,7 @@
       { "id": "a", "text": "Classic rock albums" },
       { "id": "b", "text": "Major Arcana Tarot cards" },
       { "id": "c", "text": "Zodiac constellations" },
-      { "id": "d", "text": "Greek mythological heroes" }
+      { "id": "d", "text": "Greek Gods" }
     ],
     "correct": ["b"],
     "explanation": "Avdol even draws Star Platinum's name directly from a Tarot deck when Jotaro first awakens his Stand."
@@ -170,7 +170,7 @@
     "image": null,
     "explanationImage": "images/p3-dio.jpg",
     "explanationImageSource": "jojo:DIO",
-    "question": "In Part 3, DIO's iconic yellow outfit is covered in green hearts. What quirky style of footwear completes the look?",
+    "question": "In Part 3, DIO's iconic yellow outfit is covered in green hearts. What style of footwear completes the look?",
     "options": [
       { "id": "a", "text": "Spiked platform boots" },
       { "id": "b", "text": "Curled-toe elf shoes" },
@@ -190,11 +190,11 @@
     "hidePartHint": false,
     "image": "images/p3-darby.jpg",
     "imageSource": "jojo:Daniel J. D'Arby",
-    "question": "During the high-stakes poker match against Daniel J. D'Arby, what shocking final wager does Jotaro raise to bluff D'Arby into a total meltdown?",
+    "question": "During the high-stakes poker match against Daniel J. D'Arby, what final wager does Jotaro raise to bluff D'Arby into a total meltdown?",
     "options": [
       { "id": "a", "text": "His own Stand" },
       { "id": "b", "text": "His mother Holly's soul" },
-      { "id": "c", "text": "The Speedwagon Foundation's fortune" },
+      { "id": "c", "text": "Kakyoin's body" },
       { "id": "d", "text": "Joseph's remaining lifespan" }
     ],
     "correct": ["b"],
@@ -250,7 +250,7 @@
     "image": null,
     "explanationImage": "images/p3-clint-eastwood.jpg",
     "explanationImageSource": "wiki:Clint Eastwood",
-    "question": "Which legendary Hollywood actor did Hirohiko Araki directly base Jotaro Kujo's stoic demeanor, posture, and straight-brimmed hat on?",
+    "question": "Which Hollywood actor did Hirohiko Araki base Jotaro Kujo's stoic demeanor, posture, and straight-brimmed hat on?",
     "options": [
       { "id": "a", "text": "Arnold Schwarzenegger" },
       { "id": "b", "text": "Clint Eastwood" },
@@ -327,7 +327,7 @@
     "hidePartHint": false,
     "image": "images/p3-sherry.jpg",
     "imageSource": "jojo:Sherry Polnareff",
-    "question": "What is the first name of Jean Pierre Polnareff's murdered younger sister, whom he spends half of Stardust Crusaders trying to avenge?",
+    "question": "What is the first name of Jean Pierre Polnareff's murdered younger sister?",
     "options": [
       { "id": "a", "text": "Sherry" },
       { "id": "b", "text": "Claire" },
@@ -367,7 +367,7 @@
     "hidePartHint": false,
     "image": "images/p3-nukesaku.jpg",
     "imageSource": "jojo:Nukesaku",
-    "question": "What is the name of the bumbling vampire with a woman's face on the back of his head whom DIO later stuffs inside his own coffin as a trap?",
+    "question": "What is the name of the vampire with a woman's face on the back of his head whom DIO later stuffs inside his own coffin as a trap?",
     "options": [
       { "id": "a", "text": "Nukesaku" },
       { "id": "b", "text": "Kenny G" },
@@ -375,7 +375,7 @@
       { "id": "d", "text": "Steely Dan" }
     ],
     "correct": ["a"],
-    "explanation": "Hoping to ambush the Crusaders inside DIO's mansion, Nukesaku is effortlessly beaten and later used by DIO as a cruel decoy inside his coffin."
+    "explanation": "Hoping to ambush the Crusaders inside DIO's mansion, Nukesaku is effortlessly beaten and later used by DIO as a decoy inside his coffin."
   },
   {
     "id": "p3-20",

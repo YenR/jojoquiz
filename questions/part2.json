@@ -9,15 +9,15 @@
     "hidePartHint": false,
     "image": "images/p2-joseph.jpg",
     "imageSource": "jojo:Joseph Joestar",
-    "question": "What is the legendary \"Secret Joestar Family Technique\" that Joseph unveils in New York?",
+    "question": "What is the \"Secret Joestar Family Technique\" that Joseph unveils in New York?",
     "options": [
       { "id": "a", "text": "Predicting your opponent's next line" },
       { "id": "b", "text": "Running away as fast as possible" },
       { "id": "c", "text": "Pulling out a hidden machine gun" },
-      { "id": "d", "text": "Throwing Hamon-charged clacker balls" }
+      { "id": "d", "text": "Pretending to be dead" }
     ],
     "correct": ["b"],
-    "explanation": "Even though Joseph does all four of these in Part 2, his grand \"Secret Joestar Technique\" is simply bolting as fast as his legs can carry him."
+    "explanation": "Even though Joseph does all four of these in Part 2, his \"Secret Joestar Technique\" is simply running away as fast as his legs can carry him."
   },
   {
     "id": "p2-02",
@@ -31,9 +31,9 @@
     "question": "How does Joseph attempt to sneak past the guards at the German base in Mexico to rescue Speedwagon?",
     "options": [
       { "id": "a", "text": "Disguised as an officer" },
-      { "id": "b", "text": "Hiding inside a wooden supply crate" },
-      { "id": "c", "text": "Dressed in a pink dress and wig bringing tequila" },
-      { "id": "d", "text": "Pretending to be a traveling magician" }
+      { "id": "b", "text": "Hiding inside a cardboard box" },
+      { "id": "c", "text": "Dressed in a pink dress and a wig" },
+      { "id": "d", "text": "Pretending to be a traveling salesman" }
     ],
     "correct": ["c"],
     "explanation": "\"Tequila Joseph\" is one of the most iconic disguises in the entire series, even if his giant biceps blew his cover instantly."
@@ -95,7 +95,7 @@
       { "id": "a", "text": "Black and white checkers" },
       { "id": "b", "text": "Repeating triangles (chevrons)" },
       { "id": "c", "text": "Purple stars" },
-      { "id": "d", "text": "Golden lightning bolts" }
+      { "id": "d", "text": "Red lightning bolts" }
     ],
     "correct": ["b"],
     "explanation": "With his last breath, Caesar seals Wamuu's antidote ring and his triangle-patterned headband inside a blood bubble for Joseph."
@@ -109,7 +109,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "What real-world retro toy does Joseph turn into a Hamon-charged weapon during his fights against the Pillar Men?",
+    "question": "What toy does Joseph turn into a Hamon-charged weapon during his fights against the Pillar Men?",
     "options": [
       { "id": "a", "text": "A yo-yo" },
       { "id": "b", "text": "Clacker balls" },
@@ -117,7 +117,7 @@
       { "id": "d", "text": "Spinning tops" }
     ],
     "correct": ["b"],
-    "explanation": "Joseph's \"Clacker Volley\" uses heavy steel American clacker balls, which hilariously did not even exist yet in 1938."
+    "explanation": "Joseph's \"Clacker Volley\" uses heavy steel American clacker balls, which actually did not even exist yet in 1938."
   },
   {
     "id": "p2-07",
@@ -154,8 +154,8 @@
     "options": [
       { "id": "a", "text": "His older sister" },
       { "id": "b", "text": "His aunt" },
-      { "id": "c", "text": "His biological mother" },
-      { "id": "d", "text": "His grandmother's cousin" }
+      { "id": "c", "text": "His mother" },
+      { "id": "d", "text": "His grandmother" }
     ],
     "correct": ["c"],
     "explanation": "Lisa Lisa is actually Elizabeth Joestar, the orphaned baby Erina rescued in Part 1, who grew up to marry Joseph's father."
@@ -170,12 +170,12 @@
     "hidePartHint": false,
     "image": "images/p2-esidisi.jpg",
     "imageSource": "jojo:Esidisi",
-    "question": "During his battle with Joseph, what unexpected thing does the terrifying Pillar Man Esidisi do after losing his arm to calm himself down?",
+    "question": "During his battle with Joseph, what does the Pillar Man Esidisi do after losing his arm to calm himself down?",
     "options": [
-      { "id": "a", "text": "Laughs maniacally for a full minute" },
-      { "id": "b", "text": "Bursts into hysterical, bawling tears" },
-      { "id": "c", "text": "Meditates upside down" },
-      { "id": "d", "text": "Bites a lit stick of dynamite" }
+      { "id": "a", "text": "Laugh maniacally" },
+      { "id": "b", "text": "Burst into hysterical tears" },
+      { "id": "c", "text": "Meditate upside down" },
+      { "id": "d", "text": "Kick a puppy" }
     ],
     "correct": ["b"],
     "explanation": "Esidisi suddenly sobs like a toddler to vent his frustration, then snaps right back to stone-cold composure."
@@ -192,10 +192,10 @@
     "imageSource": "jojo:Lisa Lisa",
     "question": "Thanks to lifelong Hamon breathing, Lisa Lisa looks like she is in her twenties. How old is she actually during Battle Tendency?",
     "options": [
-      { "id": "a", "text": "38" },
+      { "id": "a", "text": "42" },
       { "id": "b", "text": "50" },
       { "id": "c", "text": "62" },
-      { "id": "d", "text": "75" }
+      { "id": "d", "text": "55" }
     ],
     "correct": ["b"],
     "explanation": "Born in 1888 right before the end of Part 1, Lisa Lisa is 50 years old during Part 2."
@@ -238,7 +238,7 @@
       { "id": "d", "text": "A golden beetle" }
     ],
     "correct": ["b"],
-    "explanation": "Kars turns his hand into a terrifyingly lethal squirrel that immediately attacks the German soldiers around him."
+    "explanation": "Kars turns his hand into a lethal squirrel that immediately attacks the German soldiers around him."
   },
   {
     "id": "p2-13",
@@ -249,10 +249,10 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "Lisa Lisa's signature scarf conducts 100% of her Hamon energy. What bizarre material is it woven from?",
+    "question": "Lisa Lisa's signature scarf conducts 100% of her Hamon energy. What material is it woven from?",
     "options": [
       { "id": "a", "text": "Spider silk from Tibet" },
-      { "id": "b", "text": "Fibers from 30,000 Satiporoja Beetles" },
+      { "id": "b", "text": "Fibers from Satiporoja Beetles" },
       { "id": "c", "text": "Spun silver dipped in holy water" },
       { "id": "d", "text": "Hair from ancient Hamon masters" }
     ],
@@ -271,10 +271,10 @@
     "imageSource": "jojo:Wamuu",
     "question": "How many days do Wamuu and Esidisi's poisoned \"Wedding Rings of Death\" give Joseph before they dissolve inside his body?",
     "options": [
-      { "id": "a", "text": "14 days" },
+      { "id": "a", "text": "27 days" },
       { "id": "b", "text": "21 days" },
       { "id": "c", "text": "33 days" },
-      { "id": "d", "text": "45 days" }
+      { "id": "d", "text": "30 days" }
     ],
     "correct": ["c"],
     "explanation": "Both rings are set to melt in exactly 33 days, setting the ticking clock for Joseph's intense training in Venice."
@@ -289,7 +289,7 @@
     "hidePartHint": false,
     "image": "images/p2-air-supplena.jpg",
     "imageSource": "jojo:Air Supplena Island",
-    "question": "What is the name of Lisa Lisa's private Hamon training island near Venice (home to the oily Hell Climb Pillar)?",
+    "question": "What is the name of Lisa Lisa's private Hamon training island near Venice?",
     "options": [
       { "id": "a", "text": "Capri Island" },
       { "id": "b", "text": "Air Supplena Island" },
@@ -350,7 +350,7 @@
     "hidePartHint": false,
     "image": "images/p2-mario-zeppeli.jpg",
     "imageSource": "jojo:Mario Zeppeli",
-    "question": "What is the first name of Caesar Zeppeli's father, who unknowingly sacrificed himself to save Caesar from the Pillar Men's stone trap in Rome?",
+    "question": "What is the first name of Caesar Zeppeli's father, who sacrificed himself to save Caesar from the Pillar Men's stone trap in Rome?",
     "options": [
       { "id": "a", "text": "Mario" },
       { "id": "b", "text": "Marco" },
@@ -392,7 +392,7 @@
     "imageSource": "jojo:Kars",
     "explanationImage": "images/p2-vulcano-island.jpg",
     "explanationImageSource": "wiki:Vulcano",
-    "question": "Which real Italian volcanic island erupts during the climax of Battle Tendency, blasting Ultimate Kars into outer space?",
+    "question": "Which real Italian volcanic island erupts during the climax of Battle Tendency, blasting Kars into outer space?",
     "options": [
       { "id": "a", "text": "Vulcano Island" },
       { "id": "b", "text": "Mount Vesuvius" },

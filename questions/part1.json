@@ -7,9 +7,9 @@
     "category": "characters",
     "mangaOnly": false,
     "hidePartHint": false,
-    "image": "images/p1-jonathan.jpg",
-    "imageSource": "jojo:Jonathan Joestar",
-    "question": "What is the name of Jonathan Joestar's loyal Great Dane?",
+    "image": "images/danny.jpg",
+    "imageSource": "jojo:Danny",
+    "question": "What is the name of Jonathan Joestar's Great Dane?",
     "options": [
       { "id": "a", "text": "Iggy" },
       { "id": "b", "text": "Danny" },
@@ -34,10 +34,10 @@
       { "id": "a", "text": "\"More than the stars in the sky.\"" },
       { "id": "b", "text": "\"How many breads have you eaten in your life?\"" },
       { "id": "c", "text": "\"I stopped counting at one hundred.\"" },
-      { "id": "d", "text": "\"Enough to make me a god.\"" }
+      { "id": "d", "text": "\"Do you count the ants you have stepped on?\"" }
     ],
     "correct": ["b"],
-    "explanation": "It quickly became one of the coldest and most quoted villain lines in anime."
+    "explanation": ""
   },
   {
     "id": "p1-03",
@@ -50,12 +50,12 @@
     "image": null,
     "explanationImage": "images/p1-speedwagon.jpg",
     "explanationImageSource": "jojo:Robert E. O. Speedwagon",
-    "question": "Before becoming Jonathan's loyal ally, what weapon does Speedwagon use on Ogre Street?",
+    "question": "Before becoming Jonathan's ally, what weapon does Speedwagon use on Ogre Street?",
     "options": [
       { "id": "a", "text": "A weighted walking cane" },
       { "id": "b", "text": "Brass knuckles" },
       { "id": "c", "text": "A bowler hat with spinning razor blades" },
-      { "id": "d", "text": "A hidden pocket derringer" }
+      { "id": "d", "text": "A boomerang" }
     ],
     "correct": ["c"],
     "explanation": "Speedwagon ambushed Jonathan with his razor-rimmed bowler hat, then immediately respected him for holding back his kick."
@@ -95,7 +95,7 @@
       { "id": "a", "text": "A stray cat" },
       { "id": "b", "text": "A frog" },
       { "id": "c", "text": "A rabbit" },
-      { "id": "d", "text": "A crow" }
+      { "id": "d", "text": "A slug" }
     ],
     "correct": ["b"],
     "explanation": "Zeppeli sends Hamon harmlessly right through a frog to shatter the rock underneath it."
@@ -111,11 +111,11 @@
     "image": null,
     "explanationImage": "images/p1-zeppeli.jpg",
     "explanationImageSource": "jojo:Will Anthonio Zeppeli",
-    "question": "After Baron Zeppeli sacrifices himself, which iconic piece of his outfit does Speedwagon adopt and wear?",
+    "question": "After Baron Zeppeli sacrifices himself, which piece of his outfit does Speedwagon adopt and wear?",
     "options": [
       { "id": "a", "text": "His striped coat" },
-      { "id": "b", "text": "His black-and-white checkered top hat" },
-      { "id": "c", "text": "His silk cravat" },
+      { "id": "b", "text": "His checkered top hat" },
+      { "id": "c", "text": "His headband" },
       { "id": "d", "text": "His leather gloves" }
     ],
     "correct": ["b"],
@@ -130,15 +130,15 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "What sport do Jonathan Joestar and Dio Brando play together as college stars before their rivalry turns deadly?",
+    "question": "What sport do Jonathan Joestar and Dio Brando play together as college stars?",
     "options": [
       { "id": "a", "text": "Cricket" },
       { "id": "b", "text": "Fencing" },
       { "id": "c", "text": "Rugby" },
-      { "id": "d", "text": "Rowing" }
+      { "id": "d", "text": "Boxing" }
     ],
     "correct": ["c"],
-    "explanation": "Both were university rugby stars. Jonathan famously dragged four tacklers down the field like a locomotive."
+    "explanation": ""
   },
   {
     "id": "p1-08",
@@ -149,7 +149,7 @@
     "mangaOnly": false,
     "hidePartHint": false,
     "image": null,
-    "question": "Which Hamon warrior proudly claims \"No fighter has ever escaped it!\" right before Dio instantly freezes his Thunder Cross Split Attack?",
+    "question": "Which Hamon warrior proudly claims \"No fighter has ever escaped it!\" right before Dio freezes his Thunder Cross Split Attack?",
     "options": [
       { "id": "a", "text": "Straizo" },
       { "id": "b", "text": "Tonpetty" },
@@ -169,12 +169,12 @@
     "hidePartHint": false,
     "image": "images/p1-bruford.jpg",
     "imageSource": "jojo:Bruford",
-    "question": "Before Bruford adds a bloody \"P\" to turn it into a two-word motto (\"Luck and Pluck\"), what single word is originally engraved on his sword?",
+    "question": "Before Bruford adds a bloody letter to turn it into a two-word motto, what single word is originally engraved on his sword?",
     "options": [
       { "id": "a", "text": "LUCK" },
       { "id": "b", "text": "PLUCK" },
-      { "id": "c", "text": "HONOR" },
-      { "id": "d", "text": "FATE" }
+      { "id": "c", "text": "CLUCK" },
+      { "id": "d", "text": "YUCK" }
     ],
     "correct": ["a"],
     "explanation": "Regaining his noble spirit before fading away, Bruford adds a \"P\" in his own blood to pass the sword to Jonathan with \"Luck for the present, and Pluck for the future.\""
@@ -226,7 +226,7 @@
     "hidePartHint": false,
     "image": "images/p1-erina.jpg",
     "imageSource": "jojo:Erina Pendleton",
-    "question": "How does Erina Joestar survive the explosion of the Atlantic steamship at the very end of Phantom Blood?",
+    "question": "How does Erina Joestar survive the explosion of the Atlantic steamship at the end of Phantom Blood?",
     "options": [
       { "id": "a", "text": "Speedwagon pulls her into a lifeboat" },
       { "id": "b", "text": "She hides inside Dio's iron coffin with a rescued baby" },
@@ -268,7 +268,7 @@
     "options": [
       { "id": "a", "text": "Medieval History" },
       { "id": "b", "text": "Archaeology" },
-      { "id": "c", "text": "Forensic Medicine" },
+      { "id": "c", "text": "English and American Studies" },
       { "id": "d", "text": "Classical Literature" }
     ],
     "correct": ["b"],
@@ -340,12 +340,12 @@
     "hidePartHint": false,
     "image": "images/p1-poco.jpg",
     "imageSource": "jojo:Poco",
-    "question": "What is the name of the brave little boy from Windknight's Lot who crawls through a tiny opening to unlock the iron chamber door during Jonathan's fight with Tarkus?",
+    "question": "What is the name of the little boy from Windknight's Lot who crawls through a tiny opening to unlock the iron chamber door during Jonathan's fight with Tarkus?",
     "options": [
       { "id": "a", "text": "Poco" },
-      { "id": "b", "text": "Leo" },
-      { "id": "c", "text": "Toby" },
-      { "id": "d", "text": "Kip" }
+      { "id": "b", "text": "Sand" },
+      { "id": "c", "text": "Tobi" },
+      { "id": "d", "text": "Smokey" }
     ],
     "correct": ["a"],
     "explanation": "Poco overcomes his fear to sneak into the chamber and save Jonathan, earning Baron Zeppeli's praise for his courage."
@@ -360,7 +360,7 @@
     "hidePartHint": false,
     "image": "images/p1-doobie.jpg",
     "imageSource": "jojo:Doobie",
-    "question": "What is the name of the grotesque zombie in Dio's castle who hides venomous snakes inside a burlap sack over his head?",
+    "question": "What is the name of the zombie in Dio's castle who hides venomous snakes inside a burlap sack over his head?",
     "options": [
       { "id": "a", "text": "Doobie" },
       { "id": "b", "text": "Adams" },
@@ -368,7 +368,7 @@
       { "id": "d", "text": "Page" }
     ],
     "correct": ["a"],
-    "explanation": "Doobie (named after The Doobie Brothers) attacks Poco's sister in Dio's castle before Jonathan defeats him with Hamon."
+    "explanation": "Doobie (named after The Doobie Brothers) attacks a woman in Dio's castle before Jonathan defeats him with Hamon."
   },
   {
     "id": "p1-19",
@@ -382,13 +382,13 @@
     "imageSource": "jojo:Will Anthonio Zeppeli",
     "question": "Before learning Hamon in Tibet, how did Baron Will A. Zeppeli lose his father?",
     "options": [
-      { "id": "a", "text": "His father put on the Stone Mask aboard a research ship and turned into a vampire" },
+      { "id": "a", "text": "His father put on the Stone Mask and turned into a vampire" },
       { "id": "b", "text": "Dio murdered him in London" },
       { "id": "c", "text": "He fell off a cliff during an archaeological dig in Mexico" },
       { "id": "d", "text": "He died of illness after touching a cursed artifact" }
     ],
     "correct": ["a"],
-    "explanation": "His father slaughtered the entire research crew as a vampire before disintegrating in the morning sun, leaving young Will as the sole survivor."
+    "explanation": "His father slaughtered the entire research crew of his ship before disintegrating in the morning sun, leaving young Will as the sole survivor."
   },
   {
     "id": "p1-20",

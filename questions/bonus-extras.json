@@ -31,7 +31,7 @@
     "imageSource": "jojo:Smokey Brown",
     "question": "Everyone knows the pickpocket boy Joseph befriends in New York as \"Smokey,\" who later becomes a mayor in Georgia. What is his last name?",
     "options": [
-      { "id": "a", "text": "Smith" },
+      { "id": "a", "text": "Black" },
       { "id": "b", "text": "Brown" },
       { "id": "c", "text": "Green" },
       { "id": "d", "text": "Jackson" }
@@ -57,26 +57,6 @@
     ],
     "correct": ["b"],
     "explanation": "Sadao Kujo is a jazz saxophonist whose name references real-life Japanese jazz saxophonist Sadao Watanabe."
-  },
-  {
-    "id": "name-p3b",
-    "parts": [3],
-    "difficulty": 3,
-    "type": "single",
-    "category": "characters",
-    "mangaOnly": false,
-    "hidePartHint": false,
-    "image": "images/p3-forever.jpg",
-    "imageSource": "jojo:Forever",
-    "question": "The cigarette-smoking, magazine-reading orangutan who captains the giant freighter Stand Strength actually has a name. What is it?",
-    "options": [
-      { "id": "a", "text": "Forever" },
-      { "id": "b", "text": "Monkey" },
-      { "id": "c", "text": "Captain" },
-      { "id": "d", "text": "Silver" }
-    ],
-    "correct": ["a"],
-    "explanation": "The orangutan's name is Forever, making him one of the strangest Stand users in Stardust Crusaders."
   },
   {
     "id": "name-p4",
@@ -108,7 +88,7 @@
     "hidePartHint": false,
     "image": "images/p5-coco-jumbo.jpg",
     "imageSource": "jojo:Coco Jumbo",
-    "question": "What is the official name of the key-carrying Passione turtle whose Stand, Mr. President, hides Bucciarati's team inside a cozy furnished room?",
+    "question": "What is the name of the key-carrying turtle whose Stand, Mr. President, hides Bucciarati's team inside a cozy furnished room?",
     "options": [
       { "id": "a", "text": "Tarta" },
       { "id": "b", "text": "Coco Jumbo" },
@@ -131,9 +111,9 @@
     "question": "Before losing his memories and going solely by his Stand's name, Weather Report was raised under what adoptive name?",
     "options": [
       { "id": "a", "text": "Wes Bluemarine" },
-      { "id": "b", "text": "West Coast" },
-      { "id": "c", "text": "Wesley Storm" },
-      { "id": "d", "text": "Walter Marine" }
+      { "id": "b", "text": "Wes Coast" },
+      { "id": "c", "text": "Wes Snipes" },
+      { "id": "d", "text": "Wes Crusher" }
     ],
     "correct": ["a"],
     "explanation": "Born Domenico Pucci, he grew up as Wes Bluemarine after being secretly swapped at birth (referencing the Italian fashion brand Blumarine)."
@@ -148,15 +128,15 @@
     "hidePartHint": false,
     "image": "images/p5-fugo.jpg",
     "imageSource": "jojo:Pannacotta Fugo",
-    "question": "Like most Golden Wind characters, Fugo's first name is an Italian dish. What kind of food is panna cotta?",
+    "question": "What does Fugo's first name actually reference?",
     "options": [
-      { "id": "a", "text": "A creamy tomato pasta sauce" },
-      { "id": "b", "text": "A sweetened cream pudding dessert" },
-      { "id": "c", "text": "A cured pork sausage" },
-      { "id": "d", "text": "A crispy fried rice ball" }
+      { "id": "a", "text": "A tomato pasta sauce" },
+      { "id": "b", "text": "A cream pudding dessert" },
+      { "id": "c", "text": "A puffer fish" },
+      { "id": "d", "text": "A rock band" }
     ],
     "correct": ["b"],
-    "explanation": "Panna cotta literally means \"cooked cream\" in Italian and is a classic chilled pudding dessert."
+    "explanation": "His full name is Pannacotta Fugo. Panna cotta literally means \"cooked cream\" in Italian and is a classic chilled pudding dessert."
   },
   {
     "id": "food-p5b",
@@ -168,12 +148,12 @@
     "hidePartHint": false,
     "image": "images/p5-prosciutto.jpg",
     "imageSource": "jojo:Prosciutto",
-    "question": "Assassination squad partners Prosciutto and Pesci fight Bruno's team aboard the speeding train to Florence. What do their names mean in Italian?",
+    "question": "Prosciutto and Pesci fight Bruno's team aboard the train to Florence. What do their names mean in Italian?",
     "options": [
       { "id": "a", "text": "Cheese and bread" },
       { "id": "b", "text": "Ham and fish" },
       { "id": "c", "text": "Garlic and pepper" },
-      { "id": "d", "text": "Wine and ice" }
+      { "id": "d", "text": "Meat and vegetables" }
     ],
     "correct": ["b"],
     "explanation": "Prosciutto is dry-cured Italian ham, and Pesci is the plural of pesce (fish)."
@@ -188,7 +168,7 @@
     "hidePartHint": false,
     "image": "images/p5-ghiaccio.jpg",
     "imageSource": "jojo:Ghiaccio",
-    "question": "The hot-tempered assassin Ghiaccio uses the freezing Stand White Album to skate across Venice's highway. Fittingly, what does \"ghiaccio\" mean in Italian?",
+    "question": "The assassin Ghiaccio uses the Stand White Album to skate across Venice's highway. What does \"ghiaccio\" mean in Italian?",
     "options": [
       { "id": "a", "text": "Snow" },
       { "id": "b", "text": "Ice" },
@@ -196,7 +176,7 @@
       { "id": "d", "text": "Mint" }
     ],
     "correct": ["b"],
-    "explanation": "Ghiaccio literally translates to \"ice,\" matching both his freezing Stand and his ironic habit of flying into boiling rages over idioms."
+    "explanation": "Ghiaccio literally translates to \"ice,\" matching his freezing Stand."
   },
   {
     "id": "stand-id-p3a",
